@@ -8,7 +8,6 @@ import toast from 'react-hot-toast';
 import { useRouter } from 'next/navigation';
 import { trackConversion } from '@/lib/gtag';
 import Layout from '@/components/Layout';
-import SwissHero from '@/components/SwissHero';
 import {
   MapPin,
   Phone,
@@ -166,64 +165,16 @@ export default function ContactClient({ locale }: { locale: string }) {
 
   return (
     <Layout>
-      {/* Hero Section */}
-      <SwissHero
-        badge={t('contact.title')}
-        title={t('contact.title')}
-        subtitle={t('contact.subtitle')}
-        right={
-          <img
-            src="/Gallary/6.jpeg"
-            alt={t('contact.title')}
-            className="w-full h-[340px] md:h-[420px] object-cover"
-          />
-        }
-      />
-
-      {/* Contact Info Cards */}
-      <section className="section-padding bg-swiss-section">
-        <div className="container-max">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {contactInfo.map((info, index) => {
-              const IconComponent = info.icon;
-              return (
-                <div key={index} className="card p-6 text-center space-y-4">
-                  <div className={`w-12 h-12 ${info.color} bg-current bg-opacity-10 rounded-full flex items-center justify-center mx-auto`}>
-                    <IconComponent className={`w-6 h-6 ${info.color}`} />
-                  </div>
-                  <h3 className="text-lg font-semibold text-swiss-text">
-                    {info.title}
-                  </h3>
-                  <div className="space-y-1">
-                    {info.details.map((detail, detailIndex) => (
-                      <p key={detailIndex} className="text-swiss-body">
-                        {info.action && detailIndex === 0 ? (
-                          <a onClick={info.action.startsWith('tel:') ? trackPhoneClick : info.action.startsWith('mailto:') ? trackEmailClick : undefined} href={info.action} className="hover:text-swiss-text transition-colors">
-                            {detail}
-                          </a>
-                        ) : (
-                          detail
-                        )}
-                      </p>
-                    ))}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Main Content */}
+      {/* Main Content (Send Message Section) */}
       <section className="section-padding">
         <div className="container-max">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <div className="space-y-8">
               <div>
-                <h2 className="text-3xl font-bold text-swiss-text mb-4">
+                <h1 className="text-3xl font-bold text-swiss-text mb-4">
                   {t('contact.form.title')}
-                </h2>
+                </h1>
                 <p className="text-swiss-body">
                   {t('contact.form.subtitle')}
                 </p>
@@ -435,6 +386,40 @@ export default function ContactClient({ locale }: { locale: string }) {
                 </p>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Info Cards */}
+      <section className="section-padding bg-swiss-section border-t border-swiss-border">
+        <div className="container-max">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {contactInfo.map((info, index) => {
+              const IconComponent = info.icon;
+              return (
+                <div key={index} className="card p-6 text-center space-y-4">
+                  <div className={`w-12 h-12 ${info.color} bg-current bg-opacity-10 rounded-full flex items-center justify-center mx-auto`}>
+                    <IconComponent className={`w-6 h-6 ${info.color}`} />
+                  </div>
+                  <h3 className="text-lg font-semibold text-swiss-text">
+                    {info.title}
+                  </h3>
+                  <div className="space-y-1">
+                    {info.details.map((detail, detailIndex) => (
+                      <p key={detailIndex} className="text-swiss-body">
+                        {info.action && detailIndex === 0 ? (
+                          <a onClick={info.action.startsWith('tel:') ? trackPhoneClick : info.action.startsWith('mailto:') ? trackEmailClick : undefined} href={info.action} className="hover:text-swiss-text transition-colors">
+                            {detail}
+                          </a>
+                        ) : (
+                          detail
+                        )}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
