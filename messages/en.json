@@ -31,7 +31,7 @@
     "login": "Login",
     "language": "Language",
     "gallery": "Gallery",
-    "householdHelping": "Household Help"
+    "householdHelping": "Household Help & Cleaner"
   },
   "home": {
     "services": {
@@ -44,7 +44,7 @@
       "viewAll": "View all services",
       "customSolution": "Need a custom solution? We tailor our service to your needs.",
       "houseCleaning": {
-        "title": "Move-out & End-of-Tenancy Cleaning",
+        "title": "Move-out Cleaning",
         "description": "Comprehensive house cleaning services for residential properties with attention to every detail"
       },
       "apartmentCleaning": {
@@ -80,7 +80,7 @@
         "description": "Specialized restaurant and kitchen cleaning with hygiene standards"
       },
       "medicalCleaning": {
-        "title": "Medical Practice Cleaning",
+        "title": "Pharmacy & Medical Practice Cleaning (Hygiene)",
         "description": "Hygienic cleaning for medical practices and clinics"
       },
       "constructionCleaning": {
@@ -100,7 +100,7 @@
         "description": "Combined moving service with final cleaning and handover guarantee"
       },
       "householdHelping": {
-        "title": "Household Cleaning",
+        "title": "Household Help & Cleaner",
         "description": "Professional household assistance including cleaning, cooking, laundry, shopping, and care services"
       },
       "umzugsreinigung": {
@@ -126,6 +126,14 @@
       "umzug": {
         "title": "Moving",
         "description": "Complete moving services with an experienced crew"
+      },
+      "maintenanceCleaning": {
+        "title": "Maintenance Cleaning (Regular)",
+        "description": "Scheduled cleaning for offices, stairwells, commercial properties, and shared spaces."
+      },
+      "shopRetail": {
+        "title": "Shop / Retail Area Cleaning",
+        "description": "Spotless presentation for retail stores, boutiques, shop windows, displays, and checkout areas."
       }
     },
     "hero": {
@@ -295,7 +303,7 @@
         "umzug_title": "Moving & Transport",
         "entsorgung_title": "Disposal & Clearance",
         "facility_title": "Property Maintenance",
-        "haushalt_title": "Household Help",
+        "haushalt_title": "Household Help & Cleaner",
         "contact_title": "Individual Request",
         "contact": "Direct message, special requests, or individual questions without a form",
         "contactBtn": "Contact Us",
@@ -487,6 +495,18 @@
         "Möbelmontage",
         "Professional furniture protection",
         "Schweizweite Umzüge"
+      ],
+      "maintenanceCleaning": [
+        "Weekly or multi-weekly cleaning schedules",
+        "Offices, stairwells & common areas",
+        "Thorough kitchen & sanitary care",
+        "Dedicated staff & quality checks"
+      ],
+      "shopRetail": [
+        "Streak-free shop windows & glass fronts",
+        "Sales floor, shelf & display care",
+        "Checkout counters, reception & backrooms",
+        "Flexible cleaning outside store hours"
       ]
     },
     "title": "Our Services",
@@ -1893,7 +1913,7 @@
         "step1Title": "STEP 1 – CLEANING & FREQUENCY",
         "supportType": "What kind of support do you need?",
         "supportTypes": {
-          "householdHelp": "Household help (daily support / assistance)",
+          "householdHelp": "Household Help & Cleaner",
           "maintenanceCleaning": "Maintenance cleaning (regular)",
           "combination": "Combination"
         },

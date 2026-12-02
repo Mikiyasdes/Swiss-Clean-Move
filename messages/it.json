@@ -31,7 +31,7 @@
     "login": "Login",
     "language": "Lingua",
     "gallery": "Galleria",
-    "householdHelping": "Aiuto domestico"
+    "householdHelping": "Aiuto domestico & Donna delle pulizie"
   },
   "home": {
     "services": {
@@ -44,7 +44,7 @@
       "viewAll": "Visualizza tutti i servizi",
       "customSolution": "Hai bisogno di una soluzione personalizzata? Adattiamo il nostro servizio alle vostre esigenze.",
       "houseCleaning": {
-        "title": "Pulizie di trasloco & fine locazione",
+        "title": "Pulizia di trasloco",
         "description": "Servizi completi di pulizia della casa per immobili residenziali con attenzione ad ogni dettaglio"
       },
       "apartmentCleaning": {
@@ -52,7 +52,7 @@
         "description": "Servizi professionali di pulizia degli appartamenti compresa la pulizia finale con garanzia di consegna"
       },
       "stairwellCleaning": {
-        "title": "Pulizia del servizio della struttura",
+        "title": "Pulizia scale e condomini",
         "description": "Manutenzione regolare e pulizia approfondita dei vani scala dell'edificio e delle aree comuni"
       },
       "officeCleaning": {
@@ -80,11 +80,11 @@
         "description": "Pulizia specializzata di ristoranti e cucine con norme igieniche"
       },
       "medicalCleaning": {
-        "title": "Pulizia dello studio medico",
+        "title": "Pulizia di farmacie e studi medici (pulizia igienica)",
         "description": "Pulizia igienica per studi medici e cliniche"
       },
       "constructionCleaning": {
-        "title": "Pulizia della costruzione",
+        "title": "Pulizia di fine cantiere",
         "description": "Pulizie post-costruzione e ristrutturazione per una consegna senza polvere"
       },
       "propertyMaintenance": {
@@ -100,7 +100,7 @@
         "description": "Trasloco e pulizia finale coordinati con garanzia di consegna"
       },
       "householdHelping": {
-        "title": "Aiuto domestico",
+        "title": "Aiuto domestico & Donna delle pulizie",
         "description": "Assistenza domestica professionale, compresi servizi di pulizia, cucina, lavanderia, spesa e assistenza"
       },
       "umzugsreinigung": {
@@ -126,6 +126,14 @@
       "umzug": {
         "title": "Trasloco",
         "description": "Servizi completi di trasloco con team esperto"
+      },
+      "maintenanceCleaning": {
+        "title": "Pulizia di manutenzione (regolare)",
+        "description": "Pulizia regolare di uffici, studi, vani scale e locali commerciali secondo un piano fisso."
+      },
+      "shopRetail": {
+        "title": "Pulizia negozi / aree vendita",
+        "description": "Pulizia impeccabile per boutique, negozi, vetrine, scaffali e zone cassa."
       }
     },
     "hero": {
@@ -295,7 +303,7 @@
         "umzug_title": "Trasloco & Trasporto",
         "entsorgung_title": "Smaltimento & Sgombero",
         "facility_title": "Custodia & Facility Service",
-        "haushalt_title": "Aiuto domestico",
+        "haushalt_title": "Aiuto domestico & Donna delle pulizie",
         "contact_title": "Richiesta individuale",
         "contact": "Messaggio diretto, richieste speciali o domande senza modulo",
         "contactBtn": "Contattaci",
@@ -487,6 +495,18 @@
         "Möbelmontaggio",
         "Protezione professionale dei mobili",
         "Schweizweite Umzüge"
+      ],
+      "maintenanceCleaning": [
+        "Interventi settimanali o più volte a settimana",
+        "Uffici, scale & aree comuni",
+        "Cura igienica di bagni & cucine",
+        "Team dedicati & controllo qualità"
+      ],
+      "shopRetail": [
+        "Vetrine & superfici in vetro senza aloni",
+        "Cura di pavimenti, scaffali & espositori",
+        "Zone cassa, accoglienza & magazzini",
+        "Orari flessibili prima o dopo l’apertura"
       ]
     },
     "title": "I nostri servizi",
@@ -1893,7 +1913,7 @@
         "step1Title": "FASE 1 – PULIZIA E FREQUENZA",
         "supportType": "Di che tipo di supporto hai bisogno?",
         "supportTypes": {
-          "householdHelp": "Aiuto domestico (supporto/assistenza quotidiana)",
+          "householdHelp": "Aiuto domestico & Donna delle pulizie",
           "maintenanceCleaning": "Pulizia di manutenzione (regolare)",
           "combination": "Combinazione"
         },

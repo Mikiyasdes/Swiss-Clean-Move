@@ -171,9 +171,9 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardCards: [
         {
           id: 'cleaning',
-          title: 'Umzugsreinigung',
+          title: 'Reinigung',
           badge: 'Qualität',
-          desc: 'Gründliche Ausführung & sorgfältige Übergabe',
+          desc: 'Umzugs-, Unterhalts-, Fenster-, Gastro- & Spezialreinigung',
           featured: true,
         },
         {
@@ -181,12 +181,6 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           title: 'Umzug & Transport',
           badge: 'Versichert',
           desc: 'Privat-, Firmen- & Spezialtransporte',
-        },
-        {
-          id: 'window',
-          title: 'Fensterreinigung',
-          badge: 'Streifenfrei',
-          desc: 'Fenster, Glasfassaden, Wintergärten & Storen',
         },
         {
           id: 'disposal',
@@ -202,7 +196,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         },
         {
           id: 'household',
-          title: 'Haushaltshilfe',
+          title: 'Haushaltshilfe & Putzfrau',
           badge: 'Diskret',
           desc: 'Regelmässige private Reinigung & Hilfe',
         },
@@ -322,7 +316,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           id: 'household',
           category: 'cleaning',
           badge: 'Privathaushalte',
-          title: 'Haushaltshilfe',
+          title: 'Haushaltshilfe & Putzfrau',
           desc: 'Regelmässige Wohnungsreinigung, Bügelservice und Unterstützung im Alltag mit festen, vertrauenswürdigen Fachkräften.',
           bullets: [
             'Wöchentlicher oder 14-täglicher Rhythmus',
@@ -348,7 +342,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       typeLabel: 'Dienstleistungs-Typ:',
       categories: {
         reinigung: {
-          tabLabel: 'Umzugsreinigung',
+          tabLabel: 'Reinigung',
           s1Title: 'Zimmeranzahl:',
           s1Ticks: ['1 Zimmer', '2.5', '3.5', '4.5', '6+ Zimmer'],
           s2Title: 'Wohnfläche (ca. m²):',
@@ -398,7 +392,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           unitLabel: 'Geschätzte Monatspauschale ab',
         },
         haushalt: {
-          tabLabel: 'Haushaltshilfe',
+          tabLabel: 'Haushaltshilfe & Putzfrau',
           s1Title: 'Einsatzdauer (Stunden):',
           s1Ticks: ['3 Std.', '4.5 Std.', '6 Std.', '7 Std.', '8 Std.'],
           s2Title: 'Rhythmus pro Monat:',
@@ -489,9 +483,9 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardCards: [
         {
           id: 'cleaning',
-          title: 'Nettoyage de fin de bail',
+          title: 'Nettoyage',
           badge: 'Qualité',
-          desc: 'Travail approfondi & remise des clés sereine',
+          desc: 'Fin de bail, entretien courant, vitres, gastro & plus',
           featured: true,
         },
         {
@@ -499,12 +493,6 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           title: 'Déménagement & Transport',
           badge: 'Assuré',
           desc: 'Déménagements privés, entreprises & spéciaux',
-        },
-        {
-          id: 'window',
-          title: 'Nettoyage de vitres',
-          badge: 'Sans traces',
-          desc: 'Fenêtres, vérandas, vitrines & stores',
         },
         {
           id: 'disposal',
@@ -520,7 +508,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         },
         {
           id: 'household',
-          title: 'Aide ménagère',
+          title: 'Aide ménagère & Femme de ménage',
           badge: 'Discret',
           desc: 'Nettoyage régulier et soutien à domicile',
         },
@@ -640,7 +628,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           id: 'household',
           category: 'cleaning',
           badge: 'Ménages privés',
-          title: 'Aide ménagère',
+          title: 'Aide ménagère & Femme de ménage',
           desc: 'Entretien régulier d’appartement, repassage et aide quotidienne avec du personnel fixe et de confiance.',
           bullets: [
             'Rythme hebdomadaire ou bimensuel',
@@ -666,7 +654,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       typeLabel: 'Type de service :',
       categories: {
         reinigung: {
-          tabLabel: 'Nettoyage fin de bail',
+          tabLabel: 'Nettoyage',
           s1Title: 'Nombre de pièces :',
           s1Ticks: ['1 pièce', '2.5', '3.5', '4.5', '6+ pièces'],
           s2Title: 'Surface (env. m²) :',
@@ -716,7 +704,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           unitLabel: 'Forfait mensuel dès',
         },
         haushalt: {
-          tabLabel: 'Aide ménagère',
+          tabLabel: 'Aide ménagère & Femme de ménage',
           s1Title: 'Durée (heures) :',
           s1Ticks: ['3 h', '4.5 h', '6 h', '7 h', '8 h'],
           s2Title: 'Fréquence par mois :',
@@ -807,9 +795,9 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardCards: [
         {
           id: 'cleaning',
-          title: 'Pulizia di fine locazione',
+          title: 'Pulizia',
           badge: 'Qualità',
-          desc: 'Pulizia accurata & consegna senza pensieri',
+          desc: 'Fine locazione, manutenzione, vetri, gastro & altro',
           featured: true,
         },
         {
@@ -817,12 +805,6 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           title: 'Trasloco & Trasporto',
           badge: 'Assicurato',
           desc: 'Traslochi privati, aziendali & speciali',
-        },
-        {
-          id: 'window',
-          title: 'Pulizia vetri e finestre',
-          badge: 'Senza aloni',
-          desc: 'Finestre, giardini d’inverno, vetrine & lamelle',
         },
         {
           id: 'disposal',
@@ -838,7 +820,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         },
         {
           id: 'household',
-          title: 'Aiuto domestico',
+          title: 'Aiuto domestico & Donna delle pulizie',
           badge: 'Discreto',
           desc: 'Pulizia regolare privata & assistenza',
         },
@@ -958,7 +940,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           id: 'household',
           category: 'cleaning',
           badge: 'Economia domestica',
-          title: 'Aiuto domestico',
+          title: 'Aiuto domestico & Donna delle pulizie',
           desc: 'Pulizia regolare dell’abitazione, stireria e supporto quotidiano con personale fisso di fiducia.',
           bullets: [
             'Ritmo settimanale o bisettimanale',
@@ -984,7 +966,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       typeLabel: 'Tipo di servizio:',
       categories: {
         reinigung: {
-          tabLabel: 'Pulizia fine locazione',
+          tabLabel: 'Pulizia',
           s1Title: 'Numero di locali:',
           s1Ticks: ['1 loc.', '2.5', '3.5', '4.5', '6+ loc.'],
           s2Title: 'Superficie (ca. m²):',
@@ -1034,7 +1016,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           unitLabel: 'Forfait mensile da',
         },
         haushalt: {
-          tabLabel: 'Aiuto domestico',
+          tabLabel: 'Aiuto domestico & Colf',
           s1Title: 'Durata (ore):',
           s1Ticks: ['3 h', '4.5 h', '6 h', '7 h', '8 h'],
           s2Title: 'Frequenza mensile:',
@@ -1125,9 +1107,9 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardCards: [
         {
           id: 'cleaning',
-          title: 'End-of-Lease Cleaning',
+          title: 'Cleaning',
           badge: 'Quality',
-          desc: 'Thorough execution & careful handover',
+          desc: 'Move-out, maintenance, windows, gastro & more',
           featured: true,
         },
         {
@@ -1135,12 +1117,6 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           title: 'Moving & Transport',
           badge: 'Insured',
           desc: 'Private, commercial & special transports',
-        },
-        {
-          id: 'window',
-          title: 'Window Cleaning',
-          badge: 'Streak-free',
-          desc: 'Windows, conservatories, storefronts & blinds',
         },
         {
           id: 'disposal',
@@ -1156,7 +1132,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         },
         {
           id: 'household',
-          title: 'Household Help',
+          title: 'Household Help & Cleaner',
           badge: 'Discreet',
           desc: 'Regular private cleaning & home support',
         },
@@ -1276,7 +1252,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           id: 'household',
           category: 'cleaning',
           badge: 'Private Homes',
-          title: 'Household Help',
+          title: 'Household Help & Cleaner',
           desc: 'Regular apartment cleaning, ironing service, and everyday support with dedicated, trustworthy staff.',
           bullets: [
             'Weekly or bi-weekly schedule',
@@ -1302,7 +1278,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       typeLabel: 'Service Type:',
       categories: {
         reinigung: {
-          tabLabel: 'End-of-Lease Clean',
+          tabLabel: 'Cleaning',
           s1Title: 'Number of Rooms:',
           s1Ticks: ['1 Room', '2.5', '3.5', '4.5', '6+ Rooms'],
           s2Title: 'Living Area (approx. m²):',
@@ -1352,7 +1328,7 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
           unitLabel: 'Estimated monthly rate from',
         },
         haushalt: {
-          tabLabel: 'Household Help',
+          tabLabel: 'Household Help & Cleaner',
           s1Title: 'Duration (Hours):',
           s1Ticks: ['3 hrs', '4.5 hrs', '6 hrs', '7 hrs', '8 hrs'],
           s2Title: 'Frequency per Month:',

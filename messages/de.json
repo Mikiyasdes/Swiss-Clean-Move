@@ -18,7 +18,7 @@
     "login": "Anmelden",
     "language": "Sprache",
     "gallery": "Galerie",
-    "householdHelping": "Haushaltshilfe"
+    "householdHelping": "Haushaltshilfe & Putzfrau"
   },
   "home": {
     "services": {
@@ -31,7 +31,7 @@
       "viewAll": "Alle Services ansehen",
       "customSolution": "Sie benötigen eine individuelle Lösung? Wir passen unseren Service an Ihre Bedürfnisse an.",
       "houseCleaning": {
-        "title": "Umzugsreinigung & Endreinigung",
+        "title": "Umzugsreinigung",
         "description": "Gründliche Wohnungs- und Hausreinigung mit Abnahmegarantie für eine stressfreie Übergabe"
       },
       "apartmentCleaning": {
@@ -67,7 +67,7 @@
         "description": "Spezialisierte Reinigung für Restaurants und Küchen mit Hygienestandards"
       },
       "medicalCleaning": {
-        "title": "Praxisreinigung",
+        "title": "Apotheken- & Praxisreinigung (Hygienereinigung)",
         "description": "Hygienische Reinigung für Arztpraxen und Kliniken"
       },
       "constructionCleaning": {
@@ -111,8 +111,16 @@
         "description": "Komplette Umzugsdienstleistungen mit erfahrenem Team"
       },
       "householdHelping": {
-        "title": "Haushaltshilfe",
+        "title": "Haushaltshilfe & Putzfrau",
         "description": "Professionelle Haushaltshilfe inkl. Reinigung, Kochen, Wäsche, Einkaufen und Betreuungsdienste"
+      },
+      "maintenanceCleaning": {
+        "title": "Unterhaltsreinigung (regelmässig)",
+        "description": "Regelmässige Büro-, Praxis-, Treppenhaus- und Gewerbereinigung nach festem Reinigungsplan."
+      },
+      "shopRetail": {
+        "title": "Laden- / Verkaufsflächenreinigung",
+        "description": "Repräsentative Sauberkeit für Boutiquen, Geschäfte, Schaufenster, Regale und Kassenbereiche."
       }
     },
     "hero": {
@@ -282,7 +290,7 @@
         "umzug_title": "Umzug & Transport",
         "entsorgung_title": "Entsorgung & Räumung",
         "facility_title": "Hauswartung & Gebäudeunterhalt",
-        "haushalt_title": "Haushaltshilfe",
+        "haushalt_title": "Haushaltshilfe & Putzfrau",
         "contact_title": "Individuelle Anfrage",
         "contact": "Direkte Nachricht, Spezialwünsche oder persönliche Fragen ohne Formular",
         "contactBtn": "Kontaktieren",
@@ -474,6 +482,18 @@
         "Kochen und Mahlzeiten vorbereiten",
         "Tier- und Pflanzenpflege",
         "Seniorenbetreuung und Besorgungen"
+      ],
+      "maintenanceCleaning": [
+        "Wöchentliche oder mehrmals wöchentliche Einsätze",
+        "Büros, Treppenhäuser & Gemeinschaftszonen",
+        "Gründliche Sanitär- & Küchenpflege",
+        "Feste Reinigungsteams & Qualitätskontrolle"
+      ],
+      "shopRetail": [
+        "Streifenfreie Schaufenster & Glasflächen",
+        "Boden-, Regal- & Auslagenpflege",
+        "Kassen-, Empfangs- & Lagerbereiche",
+        "Flexible Reinigung vor oder nach Öffnungszeiten"
       ]
     },
     "title": "Unsere Dienstleistungen",
@@ -2271,7 +2291,7 @@
         "step1Title": "SCHRITT 1 – REINIGUNG & HÄUFIGKEIT",
         "supportType": "Welche Art von Unterstützung benötigen Sie?",
         "supportTypes": {
-          "householdHelp": "Haushaltshilfe (alltägliche Unterstützung / Betreuung)",
+          "householdHelp": "Haushaltshilfe & Putzfrau",
           "maintenanceCleaning": "Unterhaltsreinigung (regelmäßig)",
           "combination": "Kombination"
         },

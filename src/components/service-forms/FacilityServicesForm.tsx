@@ -1,32 +1,48 @@
 import React from 'react';
 import { FormStepProps, FI, FR, FC, SH } from '../FormControls';
 
-export function FacilityServicesForm({ step, d, set, tl, v, arrHas, toggleArr, ImageUpload, isAdmin }: FormStepProps) {
+interface FacilityServicesFormProps extends FormStepProps {
+  hideServiceSelector?: boolean;
+}
+
+export function FacilityServicesForm({
+  step,
+  d,
+  set,
+  tl,
+  v,
+  arrHas,
+  toggleArr,
+  ImageUpload,
+  isAdmin,
+  hideServiceSelector = false,
+}: FacilityServicesFormProps) {
   const selectedService = v('facilityServiceType');
 
   switch (step) {
     case 0:
       return (
         <div>
-          <SH>{tl('wizard.facilityServices.step1Title')}</SH>
+          {!hideServiceSelector && (
+            <>
+              <SH>{tl('wizard.facilityServices.step1Title')}</SH>
 
-          {/* Which service do you need? */}
-          <FR
-            label={tl('wizard.facilityServices.whichService')}
-            value={v('facilityServiceType')}
-            onChange={v => set('facilityServiceType', v)}
-            options={[
-              { value: 'maintenanceCleaning', label: tl('wizard.facilityServices.serviceTypes.maintenanceCleaning') },
-              { value: 'propertyMaintenance', label: tl('wizard.facilityServices.serviceTypes.propertyMaintenance') },
-              { value: 'facilityServices', label: tl('wizard.facilityServices.serviceTypes.facilityServices') },
-              { value: 'constructionCleaning', label: tl('wizard.facilityServices.serviceTypes.constructionCleaning') },
-              { value: 'specialCleaning', label: tl('wizard.facilityServices.serviceTypes.specialCleaning') },
-              { value: 'gastronomyCleaning', label: tl('wizard.facilityServices.serviceTypes.gastronomyCleaning') },
-              { value: 'pharmacyMedical', label: tl('wizard.facilityServices.serviceTypes.pharmacyMedical') },
-              { value: 'shopRetail', label: tl('wizard.facilityServices.serviceTypes.shopRetail') },
-              { value: 'combination', label: tl('wizard.facilityServices.serviceTypes.combination') },
-            ]}
-          />
+              {/* Which service do you need? */}
+              <FR
+                label={tl('wizard.facilityServices.whichService')}
+                value={v('facilityServiceType')}
+                onChange={v => set('facilityServiceType', v)}
+                options={[
+                  { value: 'propertyMaintenance', label: tl('wizard.facilityServices.serviceTypes.propertyMaintenance') },
+                  { value: 'facilityServices', label: tl('wizard.facilityServices.serviceTypes.facilityServices') },
+                  { value: 'constructionCleaning', label: tl('wizard.facilityServices.serviceTypes.constructionCleaning') },
+                  { value: 'specialCleaning', label: tl('wizard.facilityServices.serviceTypes.specialCleaning') },
+                  { value: 'shopRetail', label: tl('wizard.facilityServices.serviceTypes.shopRetail') },
+                  { value: 'combination', label: tl('wizard.facilityServices.serviceTypes.combination') },
+                ]}
+              />
+            </>
+          )}
 
           {/* Preferred start / appointment */}
           <SH>{tl('wizard.facilityServices.preferredStart')}</SH>

@@ -160,14 +160,17 @@ export default function HomeHero({ locale, copy }: HomeHeroProps) {
 
             {/* 2-Column Interactive Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 auto-rows-fr gap-3">
-              {copy.wizardCards.map((card) => {
+              {copy.wizardCards.map((card, idx) => {
                 const Icon = WIZARD_ICONS[card.id];
                 const href = getServiceOfferHref(locale, card.id);
+                const isOddLastCard = copy.wizardCards.length % 2 === 1 && idx === copy.wizardCards.length - 1;
                 return (
                   <Link
                     key={card.id}
                     href={href}
                     className={`w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 rounded-xl transition-all duration-300 bg-white hover:shadow-md group ${
+                      isOddLastCard ? 'sm:col-span-2' : ''
+                    } ${
                       card.featured
                         ? 'border border-[#E31E24]/25 hover:bg-[#FFE9EA]/70 hover:border-[#E31E24]'
                         : 'border border-[#E6E8EC] hover:bg-[#F7F9FB] hover:border-[#001f3f]'

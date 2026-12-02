@@ -12,13 +12,18 @@ import {
   Wrench,
   Trash2,
   Truck,
+  Package,
+  Sparkles,
+  LayoutGrid,
+  HeartPulse,
+  Hammer,
+  Store,
   CheckCircle,
   Clock,
   Calendar,
   Shield,
   Star,
   ArrowRight,
-
 } from 'lucide-react';
 
 export default function ServicesPage({ params: { locale } }: { params: { locale: string } }) {
@@ -32,8 +37,27 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
       description: t('home.services.houseCleaning.description'),
       features: t.raw('services.features.houseCleaning'),
       pricing: t('services.pricing.houseCleaning'),
-      color: 'bg-blue-500',
-      gradient: 'from-blue-500 to-blue-600'
+      formHref: `/${locale}/form?service=house-cleaning`,
+      href: `/${locale}/reinigungsfirma-biel-bienne`,
+    },
+    {
+      id: 'relocation',
+      icon: Truck,
+      title: t('home.services.relocation.title'),
+      description: t('home.services.relocation.description'),
+      features: t.raw('services.features.relocation'),
+      pricing: t('services.pricing.relocation'),
+      formHref: `/${locale}/form?service=relocation`,
+      href: `/${locale}/umzugsfirma-biel-bienne`,
+    },
+    {
+      id: 'comboService',
+      icon: Package,
+      title: t('home.services.comboService.title'),
+      description: t('home.services.comboService.description'),
+      features: t.raw('services.features.comboService'),
+      pricing: t('services.pricingUnits.byArrangement'),
+      formHref: `/${locale}/form?service=combo`,
     },
     {
       id: 'facilityServices',
@@ -42,19 +66,8 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
       description: t('home.services.facilityServices.description'),
       features: t.raw('services.features.facilityServices'),
       pricing: t('services.pricingUnits.byArrangement'),
-      color: 'bg-emerald-500',
-      gradient: 'from-emerald-500 to-emerald-600',
-      href: `/${locale}/hauswartung-biel-bienne`
-    },
-    {
-      id: 'comboService',
-      icon: Truck,
-      title: t('home.services.comboService.title'),
-      description: t('home.services.comboService.description'),
-      features: t.raw('services.features.comboService'),
-      pricing: t('services.pricingUnits.byArrangement'),
-      color: 'bg-indigo-700',
-      gradient: 'from-indigo-700 to-indigo-800'
+      formHref: `/${locale}/form?service=facility-services`,
+      href: `/${locale}/hauswartung-biel-bienne`,
     },
     {
       id: 'householdHelping',
@@ -63,10 +76,96 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
       description: t('home.services.householdHelping.description'),
       features: t.raw('services.features.householdHelping'),
       pricing: t('services.pricing.householdHelping'),
-      color: 'bg-emerald-500',
-      gradient: 'from-emerald-500 to-emerald-600',
-      href: `/${locale}/haushaltshilfe-biel-bienne`
-    }
+      formHref: `/${locale}/form?service=household-helping`,
+      href: `/${locale}/haushaltshilfe-biel-bienne`,
+    },
+    {
+      id: 'maintenanceCleaning',
+      icon: Sparkles,
+      title: t('home.services.maintenanceCleaning.title'),
+      description: t('home.services.maintenanceCleaning.description'),
+      features: t.raw('services.features.maintenanceCleaning'),
+      pricing: t('services.pricing.officeCleaning'),
+      formHref: `/${locale}/form?service=house-cleaning`,
+      href: `/${locale}/unterhaltsreinigung-biel-bienne`,
+    },
+    {
+      id: 'windowCleaning',
+      icon: LayoutGrid,
+      title: t('home.services.windowCleaning.title'),
+      description: t('home.services.windowCleaning.description'),
+      features: t.raw('services.features.windowCleaning'),
+      pricing: t('services.pricing.windowCleaning'),
+      formHref: `/${locale}/form?service=window-cleaning`,
+      href: `/${locale}/fensterreinigung-biel-bienne`,
+    },
+    {
+      id: 'disposal',
+      icon: Trash2,
+      title: t('home.services.disposal.title'),
+      description: t('home.services.disposal.description'),
+      features: t.raw('services.features.disposal'),
+      pricing: t('services.pricing.disposal'),
+      formHref: `/${locale}/form?service=disposal`,
+      href: `/${locale}/entsorgung-biel-bienne`,
+    },
+    {
+      id: 'gastronomyCleaning',
+      icon: UtensilsCrossed,
+      title: t('home.services.gastronomyCleaning.title'),
+      description: t('home.services.gastronomyCleaning.description'),
+      features: t.raw('services.features.gastronomyCleaning'),
+      pricing: t('services.pricingUnits.byArrangement'),
+      formHref: `/${locale}/form?service=gastronomy-cleaning`,
+      href: `/${locale}/gastronomie-reinigung-biel-bienne`,
+    },
+    {
+      id: 'medicalCleaning',
+      icon: HeartPulse,
+      title: t('home.services.medicalCleaning.title'),
+      description: t('home.services.medicalCleaning.description'),
+      features: t.raw('services.features.medicalCleaning'),
+      pricing: t('services.pricingUnits.byArrangement'),
+      formHref: `/${locale}/form?service=medical-cleaning`,
+    },
+    {
+      id: 'constructionCleaning',
+      icon: Hammer,
+      title: t('home.services.constructionCleaning.title'),
+      description: t('home.services.constructionCleaning.description'),
+      features: t.raw('services.features.constructionCleaning'),
+      pricing: t('services.pricingUnits.byArrangement'),
+      formHref: `/${locale}/form?service=construction-cleaning`,
+      href: `/${locale}/baureinigung-biel-bienne`,
+    },
+    {
+      id: 'officeCleaning',
+      icon: Briefcase,
+      title: t('home.services.officeCleaning.title'),
+      description: t('home.services.officeCleaning.description'),
+      features: t.raw('services.features.officeCleaning'),
+      pricing: t('services.pricing.officeCleaning'),
+      formHref: `/${locale}/form?service=house-cleaning`,
+      href: `/${locale}/bueroreinigung-biel-bienne`,
+    },
+    {
+      id: 'shopRetail',
+      icon: Store,
+      title: t('home.services.shopRetail.title'),
+      description: t('home.services.shopRetail.description'),
+      features: t.raw('services.features.shopRetail'),
+      pricing: t('services.pricingUnits.byArrangement'),
+      formHref: `/${locale}/form?service=facility-services`,
+    },
+    {
+      id: 'specialCleaning',
+      icon: Sparkles,
+      title: t('home.services.specialCleaning.title'),
+      description: t('home.services.specialCleaning.description'),
+      features: t.raw('services.features.specialCleaning'),
+      pricing: t('services.pricingUnits.byArrangement'),
+      formHref: `/${locale}/form?service=special-cleaning`,
+    },
   ];
 
   const benefits = [
@@ -115,11 +214,11 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
             {services.map((service, index) => {
               const IconComponent = service.icon;
               return (
-                <div key={service.id} id={service.id} className="card overflow-hidden">
+                <div key={service.id} id={service.id} className="card overflow-hidden flex flex-col">
                   {/* Service Header */}
                   <div className="bg-white p-6 border-b border-swiss-border">
                     <div className="flex items-center space-x-4">
-                      <div className="w-12 h-12 bg-swiss-gray-50 border border-swiss-border rounded-xl flex items-center justify-center">
+                      <div className="w-12 h-12 bg-swiss-gray-50 border border-swiss-border rounded-xl flex items-center justify-center flex-shrink-0">
                         <IconComponent className="w-6 h-6 text-swiss-body" />
                       </div>
                       <div>
@@ -132,11 +231,11 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
                   </div>
 
                   {/* Service Content */}
-                  <div className="p-6 space-y-6">
+                  <div className="p-6 space-y-6 flex-1 flex flex-col">
                     <p className="text-swiss-body">{service.description}</p>
 
                     {/* Features */}
-                    <div>
+                    <div className="flex-1">
                       <h4 className="font-semibold text-swiss-text mb-3">{t('services.featuresTitle')}:</h4>
                       <ul className="space-y-2">
                         {Array.isArray(service.features) ? service.features.map((feature: string, featureIndex: number) => (
@@ -154,14 +253,23 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
                     </div>
 
                     {/* CTA */}
-                    <div className="pt-4 border-t border-swiss-border">
+                    <div className="pt-4 border-t border-swiss-border flex flex-wrap items-center justify-between gap-3">
                       <Link
-                        href={(service as any).href || `/${locale}/free-offer`}
-                        className="inline-flex items-center space-x-2 text-swiss-red hover:text-swiss-red/80 font-medium transition-colors"
+                        href={service.formHref}
+                        className="inline-flex items-center space-x-2 text-swiss-red hover:text-swiss-red/80 font-semibold transition-colors"
                       >
-                        <span>{(service as any).href ? t('common.learnMore') : t('common.requestFreeQuote')}</span>
+                        <span>{t('common.requestFreeQuote')}</span>
                         <ArrowRight className="w-4 h-4" />
                       </Link>
+                      {service.href && (
+                        <Link
+                          href={service.href}
+                          className="inline-flex items-center space-x-1.5 text-sm text-swiss-body hover:text-swiss-text font-medium transition-colors"
+                        >
+                          <span>{t('common.learnMore')}</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      )}
                     </div>
                   </div>
                 </div>

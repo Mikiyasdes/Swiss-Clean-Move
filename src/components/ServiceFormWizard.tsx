@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState, useRef } from 'react'
+import { useCallback, useMemo, useState, useRef, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import { useTranslations } from 'next-intl'
 import toast from 'react-hot-toast'
@@ -16,7 +16,7 @@ import { DisposalForm } from './service-forms/ServiceFormsPart2'
 import { RelocationForm, HouseholdHelpingForm, ComboServiceForm } from './service-forms/ServiceFormsPart3'
 import { UnifiedMovingCleaningForm } from './service-forms/UnifiedMovingCleaningForm'
 import { FacilityServicesForm } from './service-forms/FacilityServicesForm'
-import { FormStepProps } from './FormControls'
+import { FormStepProps, FR, SH } from './FormControls'
 
 export type ServiceSlug =
   | 'house-cleaning' | 'window-cleaning'
@@ -28,8 +28,24 @@ export type ServiceSlug =
   | 'final-cleaning' | 'gastronomy-cleaning' | 'medical-cleaning'
   | 'construction-cleaning' | 'special-cleaning'
 
+const CLEANING_FACILITY_SUBTYPES = new Set([
+  'maintenanceCleaning',
+  'gastronomyCleaning',
+  'pharmacyMedical',
+  'shopRetail',
+  'specialCleaning',
+])
+
 // Legacy slugs that should use facility-services form
 const facilityLegacySlugs = ['stairwell-cleaning', 'final-cleaning', 'gastronomy-cleaning', 'medical-cleaning', 'construction-cleaning', 'special-cleaning'];
+
+const legacyFacilityTypeMap: Record<string, string> = {
+  'gastronomy-cleaning': 'gastronomyCleaning',
+  'medical-cleaning': 'pharmacyMedical',
+  'construction-cleaning': 'constructionCleaning',
+  'special-cleaning': 'specialCleaning',
+  'stairwell-cleaning': 'maintenanceCleaning',
+};
 
 function isFacilityService(s: ServiceSlug): boolean {
   return s === 'facility-services' || facilityLegacySlugs.includes(s);
@@ -46,17 +62,40 @@ function getStepCount(s: ServiceSlug): number {
 
 export default function ServiceFormWizard({ service, serviceName, locale, isAdmin }: { service: ServiceSlug; serviceName: string; locale: string; isAdmin?: boolean }) {
   const t = useTranslations('serviceForm')
+  const rootT = useTranslations()
   const router = useRouter()
+  const tl = useCallback((key: string) => { try { return t(key) } catch { return key } }, [t])
   const [step, setStep] = useState(0)
   const [busy, setBusy] = useState(false)
-  const [d, setD] = useState<Record<string, any>>({})
+  const [d, setD] = useState<Record<string, any>>(() => {
+    const preselectedFacility = legacyFacilityTypeMap[service];
+    return preselectedFacility ? { facilityServiceType: preselectedFacility } : {};
+  })
   const [images, setImages] = useState<File[]>([])
   const fileInputRef = useRef<HTMLInputElement>(null)
-  
-  const isUnified = ['relocation', 'house-cleaning', 'combo'].includes(service);
+
+  const cleaningSubType = service === 'house-cleaning' ? ((d.cleaningSubType as string) || 'umzugsreinigung') : '';
+
+  useEffect(() => {
+    if (service !== 'house-cleaning') return;
+    if (CLEANING_FACILITY_SUBTYPES.has(cleaningSubType) && d.facilityServiceType !== cleaningSubType) {
+      setD(p => ({ ...p, facilityServiceType: cleaningSubType }));
+    }
+  }, [service, cleaningSubType, d.facilityServiceType]);
+
+  const isUnified =
+    service === 'relocation' ||
+    service === 'combo' ||
+    (service === 'house-cleaning' && cleaningSubType === 'umzugsreinigung');
   const reqType = (d.requestType as string) || (service === 'combo' ? 'combo' : service === 'relocation' ? 'moving' : 'cleaning');
-  
+
   const baseSteps = useMemo(() => {
+    if (service === 'house-cleaning') {
+      if (cleaningSubType === 'householdHelping') return 5;
+      if (cleaningSubType === 'windowCleaning') return 4;
+      if (CLEANING_FACILITY_SUBTYPES.has(cleaningSubType)) return 2;
+      return 6;
+    }
     if (isUnified) {
       if (reqType === 'moving') return 5;
       if (reqType === 'cleaning') return 6;
@@ -66,7 +105,36 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
     // old logic fallback:
     const isCombo = d.desiredService === 'moving-and-cleaning';
     return getStepCount(service) + (isCombo ? 3 : 0);
-  }, [isUnified, reqType, service, d.desiredService]);
+  }, [isUnified, reqType, service, cleaningSubType, d.desiredService]);
+
+  const cleaningSubTypeOptions = useMemo(() => [
+    { value: 'umzugsreinigung', label: rootT('home.services.houseCleaning.title'), slug: 'house-cleaning' },
+    { value: 'maintenanceCleaning', label: tl('wizard.facilityServices.serviceTypes.maintenanceCleaning'), slug: 'maintenance-cleaning' },
+    { value: 'windowCleaning', label: rootT('home.services.windowCleaning.title'), slug: 'window-cleaning' },
+    { value: 'householdHelping', label: rootT('home.services.householdHelping.title'), slug: 'household-helping' },
+    { value: 'gastronomyCleaning', label: tl('wizard.facilityServices.serviceTypes.gastronomyCleaning'), slug: 'gastronomy-cleaning' },
+    { value: 'pharmacyMedical', label: tl('wizard.facilityServices.serviceTypes.pharmacyMedical'), slug: 'medical-cleaning' },
+    { value: 'shopRetail', label: tl('wizard.facilityServices.serviceTypes.shopRetail'), slug: 'facility-services' },
+    { value: 'specialCleaning', label: tl('wizard.facilityServices.serviceTypes.specialCleaning'), slug: 'special-cleaning' },
+  ], [rootT, tl]);
+
+  const activeServiceMeta = useMemo(() => {
+    if (service === 'house-cleaning') {
+      const match = cleaningSubTypeOptions.find((o) => o.value === cleaningSubType) || cleaningSubTypeOptions[0];
+      return { label: match.label, slug: match.slug };
+    }
+    return { label: serviceName, slug: service };
+  }, [service, serviceName, cleaningSubType, cleaningSubTypeOptions]);
+
+  const handleCleaningSubTypeChange = (nextVal: string) => {
+    setD((p) => {
+      const next: Record<string, any> = { ...p, cleaningSubType: nextVal };
+      if (CLEANING_FACILITY_SUBTYPES.has(nextVal)) {
+        next.facilityServiceType = nextVal;
+      }
+      return next;
+    });
+  };
 
   const totalSteps = useMemo(() => baseSteps + (isAdmin ? 1 : 0), [baseSteps, isAdmin])
   
@@ -81,8 +149,6 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
     const s = new Set(a); if (s.has(val)) s.delete(val); else s.add(val)
     set(key, Array.from(s))
   }
-
-  const tl = (key: string) => { try { return t(key) } catch { return key } }
 
   const validate = (): boolean => {
     if (isAdmin && step === totalSteps - 1) {
@@ -245,10 +311,10 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
         const lName = nameParts.length > 1 ? nameParts[nameParts.length - 1] : (nameParts[0] || '');
 
         const payload = {
-          serviceName,
-          formType: service,
-          service: service,
-          services: [service],
+          serviceName: activeServiceMeta.label,
+          formType: activeServiceMeta.slug,
+          service: activeServiceMeta.slug,
+          services: [activeServiceMeta.slug],
           locale,
           firstName: fName,
           lastName: lName,
@@ -433,7 +499,39 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
 
     // Determine which step and form to render
     let actualFormProps = { ...formProps };
-    
+
+    if (service === 'house-cleaning') {
+      const cleaningSelector = step === 0 ? (
+        <div className="mb-6 pb-4 border-b border-swiss-border">
+          <SH>{tl('wizard.facilityServices.step1Title')}</SH>
+          <FR
+            label={tl('wizard.facilityServices.whichService')}
+            value={cleaningSubType}
+            onChange={handleCleaningSubTypeChange}
+            options={cleaningSubTypeOptions.map(({ value, label }) => ({ value, label }))}
+          />
+        </div>
+      ) : null;
+
+      let formContent: React.ReactNode = null;
+      if (cleaningSubType === 'householdHelping') {
+        formContent = <HouseholdHelpingForm {...actualFormProps} />;
+      } else if (cleaningSubType === 'windowCleaning') {
+        formContent = <MaintenanceCleaningForm {...actualFormProps} service="window-cleaning" />;
+      } else if (CLEANING_FACILITY_SUBTYPES.has(cleaningSubType)) {
+        formContent = <FacilityServicesForm {...actualFormProps} hideServiceSelector />;
+      } else {
+        formContent = <UnifiedMovingCleaningForm {...actualFormProps} />;
+      }
+
+      return (
+        <>
+          {cleaningSelector}
+          {formContent}
+        </>
+      );
+    }
+
     // Facility Services form (new unified form + legacy redirects)
     if (isFacilityService(service)) {
        return <FacilityServicesForm {...actualFormProps} />;
@@ -461,7 +559,6 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
     }
 
     switch (service) {
-      case 'house-cleaning': 
       case 'window-cleaning': 
         return <MaintenanceCleaningForm {...actualFormProps} />
       case 'disposal': return <DisposalForm {...actualFormProps} />
@@ -474,7 +571,7 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
     <div className="max-w-2xl mx-auto">
       <div className="mb-8">
         <div className="flex items-center justify-between mb-3">
-          <h2 className="text-xl font-bold text-swiss-text">{serviceName}</h2>
+          <h2 className="text-xl font-bold text-swiss-text">{activeServiceMeta.label}</h2>
           <span className="text-sm font-medium text-swiss-body">{`${step + 1} / ${totalSteps}`}</span>
         </div>
         <div className="w-full bg-swiss-gray-100 rounded-full h-2">

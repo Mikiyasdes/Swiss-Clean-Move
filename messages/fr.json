@@ -18,7 +18,7 @@
     "login": "Se connecter",
     "language": "Langue",
     "gallery": "Galerie",
-    "householdHelping": "Aide ménagère"
+    "householdHelping": "Aide ménagère & Femme de ménage"
   },
   "home": {
     "services": {
@@ -31,7 +31,7 @@
       "viewAll": "Voir tous les services",
       "customSolution": "Besoin d'une solution sur mesure ? Nous adaptons notre service à vos besoins.",
       "houseCleaning": {
-        "title": "Nettoyage de déménagement & fin de bail",
+        "title": "Nettoyage de déménagement",
         "description": "Services complets de nettoyage de maison pour les propriétés résidentielles avec une attention à chaque détail"
       },
       "apartmentCleaning": {
@@ -91,7 +91,7 @@
         "description": "Nettoyage spécialisé pour restaurants et cuisines selon les normes d'hygiène"
       },
       "medicalCleaning": {
-        "title": "Nettoyage de cabinet médical",
+        "title": "Nettoyage cabinets médicaux & pharmacies (hygiène)",
         "description": "Nettoyage hygiénique pour cabinets médicaux et cliniques"
       },
       "constructionCleaning": {
@@ -111,8 +111,16 @@
         "description": "Service combiné de déménagement avec nettoyage final et garantie de reprise"
       },
       "householdHelping": {
-        "title": "Aide ménagère",
+        "title": "Aide ménagère & Femme de ménage",
         "description": "Assistance ménagère professionnelle incluant nettoyage, cuisine, lessive, courses et services de soins"
+      },
+      "maintenanceCleaning": {
+        "title": "Nettoyage d'entretien (régulier)",
+        "description": "Nettoyage régulier de bureaux, cabinets, cages d’escalier et locaux commerciaux selon un plan fixe."
+      },
+      "shopRetail": {
+        "title": "Nettoyage de surfaces de vente / magasins",
+        "description": "Propreté soignée pour boutiques, magasins, vitrines, rayons et zones de caisse."
       }
     },
     "hero": {
@@ -282,7 +290,7 @@
         "umzug_title": "Déménagement & Transport",
         "entsorgung_title": "Débarras & Vidage",
         "facility_title": "Conciergerie & Facility Service",
-        "haushalt_title": "Aide ménagère",
+        "haushalt_title": "Aide ménagère & Femme de ménage",
         "contact_title": "Demande personnalisée",
         "contact": "Message direct, souhaits particuliers ou questions sans formulaire",
         "contactBtn": "Nous contacter",
@@ -474,6 +482,18 @@
         "Möbelmontage",
         "Protection professionnelle du mobilier",
         "Schweizweite Umzüge"
+      ],
+      "maintenanceCleaning": [
+        "Interventions hebdomadaires ou multi-hebdomadaires",
+        "Bureaux, cages d’escalier & zones communes",
+        "Entretien soigné des sanitaires & cuisines",
+        "Équipes dédiées & contrôle qualité"
+      ],
+      "shopRetail": [
+        "Vitrines & surfaces vitrées sans traces",
+        "Entretien des sols, rayons & présentoirs",
+        "Zones de caisse, accueil & réserves",
+        "Horaires flexibles hors heures d’ouverture"
       ]
     },
     "title": "Nos Services",
@@ -2271,7 +2291,7 @@
         "step1Title": "ÉTAPE 1 – NETTOYAGE & FRÉQUENCE",
         "supportType": "De quel type de soutien avez-vous besoin ?",
         "supportTypes": {
-          "householdHelp": "Aide ménagère (soutien quotidien / assistance)",
+          "householdHelp": "Aide ménagère & Femme de ménage",
           "maintenanceCleaning": "Nettoyage d'entretien (régulier)",
           "combination": "Combinaison"
         },
