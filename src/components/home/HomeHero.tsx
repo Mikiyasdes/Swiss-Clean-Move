@@ -86,56 +86,43 @@ export default function HomeHero({ locale, copy }: HomeHeroProps) {
       className="relative w-full py-8 sm:py-12 md:py-16 lg:py-20 overflow-hidden bg-[#F8F9FA] border-b border-[#E6E8EC] z-20"
       aria-label="SwissCleanMove Service Wizard"
     >
-      {/* Right-Side Hero Visual (Desktop Only, Slow Brand Slideshow with Smooth Fade Mask) */}
-      <div className="hidden lg:block absolute right-0 top-0 bottom-0 w-full md:w-1/2 lg:w-[48%] h-full overflow-hidden pointer-events-none">
-        <div
-          className="relative h-full w-full"
-          style={{
-            maskImage: 'linear-gradient(to right, transparent 0%, black 25%, black 100%)',
-            WebkitMaskImage: 'linear-gradient(to right, transparent 0%, black 25%, black 100%)',
-          }}
-        >
-          {HERO_SLIDES.map((slide, idx) =>
-            brokenSlides[idx] ? null : (
-              <img
-                key={slide.src}
-                src={fallbackSrcs[idx] || slide.src}
-                alt={slide.alt}
-                loading={idx < 2 ? 'eager' : 'lazy'}
-                onError={() => handleImgError(idx, slide.fallback)}
-                className={`absolute inset-0 h-full w-full object-cover object-center scale-105 transition-opacity duration-[2000ms] ease-in-out ${
-                  idx === slideIdx ? 'opacity-95' : 'opacity-0'
-                }`}
-              />
-            )
-          )}
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-[#F8F9FA]/80 via-transparent to-transparent"></div>
+      {/* Full-Bleed Background Slideshow (Visible on all viewports) */}
+      <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">
+        {HERO_SLIDES.map((slide, idx) =>
+          brokenSlides[idx] ? null : (
+            <img
+              key={slide.src}
+              src={fallbackSrcs[idx] || slide.src}
+              alt={slide.alt}
+              loading={idx < 2 ? 'eager' : 'lazy'}
+              onError={() => handleImgError(idx, slide.fallback)}
+              className={`absolute inset-0 h-full w-full object-cover object-center scale-105 transition-opacity duration-[2000ms] ease-in-out ${
+                idx === slideIdx ? 'opacity-100' : 'opacity-0'
+              }`}
+            />
+          )
+        )}
+        {/* Subtle Translucent Veil so Background Photos Shine Through Clearly */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/55 via-white/30 to-white/65"></div>
       </div>
 
-      {/* Left Gradient Overlay for Text Contrast */}
-      <div
-        className="hidden lg:block absolute inset-0 bg-gradient-to-r from-white via-[#F8F9FA]/92 to-transparent pointer-events-none"
-        style={{ width: '58%' }}
-      ></div>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="max-w-2xl text-left">
+        <div className="max-w-3xl mx-auto text-center">
           {/* Header Info & Headline */}
-          <div className="mb-5">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#001f3f]/20 bg-white px-3.5 py-1 text-xs font-bold text-[#001f3f] shadow-soft mb-3">
+          <div className="mb-6 sm:mb-8 flex flex-col items-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#001f3f]/20 bg-white/95 px-3.5 py-1 text-xs font-bold text-[#001f3f] shadow-soft mb-4">
               <span className="w-2 h-2 rounded-full bg-[#E31E24] animate-pulse"></span>
               <span>{copy.topBadge}</span>
             </div>
 
-            {/* Relative H1 Container with Starburst Seal */}
-            <div className="relative">
-              <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-[#001f3f] font-heading tracking-tight leading-[1.18] break-words pr-28 sm:pr-36">
+            {/* Relative Centered H1 Container with Floating Starburst Seal */}
+            <div className="relative w-full flex flex-col items-center">
+              <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-[#001f3f] font-heading tracking-tight leading-[1.18] break-words max-w-2xl mx-auto drop-shadow-[0_2px_14px_rgba(255,255,255,0.95)]">
                 {copy.title}
               </h1>
 
-              {/* Starburst Seal */}
-              <div className="absolute right-0 -top-2 sm:-top-5 w-24 h-24 sm:w-28 sm:h-28 text-white -rotate-12 flex items-center justify-center shrink-0 drop-shadow-md hover:rotate-0 transition-transform duration-300 cursor-default select-none">
+              {/* Starburst Seal (Top-right accent on md+, compact pill on mobile so H1 stays centered) */}
+              <div className="mt-3 md:mt-0 md:absolute md:-right-4 lg:-right-12 md:-top-5 w-20 h-20 sm:w-24 sm:h-24 text-white -rotate-12 flex items-center justify-center shrink-0 drop-shadow-md hover:rotate-0 transition-transform duration-300 cursor-default select-none">
                 <svg viewBox="0 0 100 100" className="absolute inset-0 w-full h-full" aria-hidden="true">
                   <polygon
                     points="50,2 59,12 73,8 79,21 92,23 88,37 98,50 88,63 92,77 79,79 73,92 59,88 50,98 41,88 27,92 21,79 8,77 12,63 2,50 12,37 8,23 21,21 27,8 41,12"
@@ -145,7 +132,7 @@ export default function HomeHero({ locale, copy }: HomeHeroProps) {
                     strokeLinejoin="round"
                   />
                 </svg>
-                <span className="relative z-10 px-1 text-[0.62rem] sm:text-[0.72rem] font-extrabold leading-tight text-center tracking-tight text-white uppercase">
+                <span className="relative z-10 px-1 text-[0.55rem] sm:text-[0.65rem] font-extrabold leading-tight text-center tracking-tight text-white uppercase">
                   {copy.sealLines[0]}
                   <br />
                   {copy.sealLines[1]}
@@ -155,13 +142,13 @@ export default function HomeHero({ locale, copy }: HomeHeroProps) {
               </div>
             </div>
 
-            <p className="text-[#5A5F66] text-sm sm:text-base lg:text-lg mt-3 leading-relaxed font-normal">
+            <p className="text-[#001f3f] text-sm sm:text-base lg:text-lg mt-3 leading-relaxed font-semibold max-w-2xl mx-auto drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)]">
               {copy.subtitle}
             </p>
           </div>
 
           {/* "SERVICE WÄHLEN" Card Container */}
-          <div className="rounded-2xl border border-[#E6E8EC] bg-white p-3.5 sm:p-5 mb-5 shadow-card transition-all">
+          <div className="rounded-2xl border border-[#E6E8EC] bg-white/95 backdrop-blur-md p-3.5 sm:p-5 mb-5 shadow-card transition-all text-left">
             <div className="flex items-center justify-between mb-3.5 pb-2.5 border-b border-slate-100">
               <h2 className="text-xs sm:text-sm font-extrabold text-[#001f3f] tracking-wider uppercase font-heading flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#E31E24]"></span> {copy.wizardTitle}
@@ -232,7 +219,7 @@ export default function HomeHero({ locale, copy }: HomeHeroProps) {
           </div>
 
           {/* Trust Reassurance Box */}
-          <div className="bg-white rounded-xl p-4 sm:p-5 flex flex-col gap-3 border border-[#E6E8EC] shadow-soft">
+          <div className="bg-white/95 backdrop-blur-md rounded-xl p-4 sm:p-5 flex flex-col gap-3 border border-[#E6E8EC] shadow-soft text-left">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-[#001f3f] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                 <ShieldCheck className="w-5 h-5" />
@@ -267,7 +254,7 @@ export default function HomeHero({ locale, copy }: HomeHeroProps) {
           </div>
 
           {/* Google Rating & Phone Micro-bar */}
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 px-1 text-xs text-[#6C757D]">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 px-3 py-2 rounded-xl bg-white/85 backdrop-blur-sm border border-[#E6E8EC]/80 text-xs text-[#6C757D]">
             <div className="flex items-center gap-2">
               <div className="flex items-center text-[#FBBC05] gap-0.5">
                 <Star className="w-3.5 h-3.5 fill-current" />
