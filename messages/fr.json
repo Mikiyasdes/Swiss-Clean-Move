@@ -31,7 +31,7 @@
       "viewAll": "Voir tous les services",
       "customSolution": "Besoin d'une solution sur mesure ? Nous adaptons notre service à vos besoins.",
       "houseCleaning": {
-        "title": "Nettoyage de déménagement & nettoyage de fin de bail avec garantie de remise",
+        "title": "Nettoyage de déménagement & fin de bail",
         "description": "Services complets de nettoyage de maison pour les propriétés résidentielles avec une attention à chaque détail"
       },
       "apartmentCleaning": {
@@ -107,7 +107,7 @@
         "description": "Nettoyages spécialisés pour des besoins uniques"
       },
       "comboService": {
-        "title": "Nettoyage",
+        "title": "Offre combinée (Déménagement & Nettoyage)",
         "description": "Service combiné de déménagement avec nettoyage final et garantie de reprise"
       },
       "householdHelping": {
@@ -949,7 +949,7 @@
       "functionalText": "Ces cookies permettent au site web de fournir des fonctionnalités améliorées et une personnalisation, comme la mémorisation de vos paramètres de langue.",
       "manageText": "Vous pouvez modifier vos paramètres de cookies dans votre navigateur à tout moment. Cependant, veuillez noter que la désactivation de certains cookies peut affecter la fonctionnalité de notre site web."
     },
-    "datenschutz": "Privacy Policy"
+    "datenschutz": "Politique de confidentialité"
   },
   "gallery": {
     "badge": "Résultats Réels",
@@ -2998,7 +2998,8 @@
           "approfondi": "nettoyage approfondi requis",
           "disinfection": "Désinfection requise",
           "foodSensitve": "Zone alimentaire sensible",
-          "documentation": "Documentation / Protocole nécessaire"
+          "documentation": "Documentation / Protocole nécessaire",
+          "thorough": "Nettoyage approfondi requis"
         },
         "interval": "Intervalle",
         "intervals": {
@@ -3098,7 +3099,8 @@
           "wasteDisposal": "Élimination des déchets",
           "laundry": "Laundry",
           "consumables": "Consumables",
-          "approfondi": "approfondi"
+          "approfondi": "approfondi",
+          "thorough": "Approfondi"
         },
         "desiredStart": "Début souhaité",
         "nameContact": "Nom du contact"
@@ -4097,7 +4099,8 @@
     "admin": {
       "finalizingProjectSetup": "Finalisation du projet"
     },
-    "Household Helping": "Aide ménagère"
+    "Household Helping": "Aide ménagère",
+    "Household Cleaning": "Aide ménagère"
   },
   "priceCalculator": {
     "title": "Calculateur de prix",
@@ -5347,9 +5350,9 @@
     "requestFreeQuote": "Demander un devis gratuit",
     "getFreeQuote": "Obtenir un devis gratuit",
     "freeQuote": "Devis gratuit",
-    "yes": "Yes",
-    "no": "No",
-    "notSpecified": "Not specified"
+    "yes": "Oui",
+    "no": "Non",
+    "notSpecified": "Non spécifié"
   },
   "regions": {
     "title": "Régions de Service",
@@ -13584,17 +13587,17 @@
     "offer": "Offer"
   },
   "sections": {
-    "chargingAddress": "Charging address",
-    "address": "Address",
-    "unloadingAddress": "Unloading address",
-    "special": "Special",
-    "miscellaneous": "Miscellaneous",
-    "apartmentDetails": "Apartment details"
+    "chargingAddress": "Adresse de chargement",
+    "address": "Adresse",
+    "unloadingAddress": "Adresse de déchargement",
+    "special": "Spécial",
+    "miscellaneous": "Divers",
+    "apartmentDetails": "Détails du logement"
   },
   "toasts": {
-    "submitted": "Form submitted successfully!",
-    "submitFailed": "Failed to submit form",
-    "submitFailedRetry": "Failed to submit form. Please try again."
+    "submitted": "Formulaire envoyé avec succès !",
+    "submitFailed": "Échec de l’envoi du formulaire",
+    "submitFailedRetry": "Échec de l’envoi du formulaire. Veuillez réessayer."
   },
   "fields": {
     "salutation": {
@@ -13747,9 +13750,9 @@
     }
   },
   "buttons": {
-    "close": "Close",
-    "submitting": "Submitting...",
-    "submit": "Submit"
+    "close": "Fermer",
+    "submitting": "Envoi en cours...",
+    "submit": "Envoyer"
   },
   "components": {
     "serviceForm": {
@@ -14069,5 +14072,6 @@
     "yourPartnerIn": "Votre partenaire à {region}",
     "contactUsNow": "Contactez-nous maintenant pour un devis gratuit et sans engagement.",
     "requestQuoteBtn": "Demander un devis gratuit"
-  }
+  },
+  "Household Cleaning": "Aide ménagère"
 }

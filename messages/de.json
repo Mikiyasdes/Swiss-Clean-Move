@@ -767,7 +767,7 @@
     },
     "form": {
       "personalInfo": "Persönliche Informationen",
-      "serviceDetails": "Service Details",
+      "serviceDetails": "Servicedetails",
       "propertyType": "Immobilientyp",
       "rooms": "Anzahl Zimmer",
       "area": "Fläche (m²)",
@@ -2998,7 +2998,8 @@
           "gründliche": "gründliche Reinigung erforderlich",
           "disinfection": "Desinfektion erforderlich",
           "foodSensitve": "Lebensmittelbereich sensibel",
-          "documentation": "Dokumentation / Protokoll nötig"
+          "documentation": "Dokumentation / Protokoll nötig",
+          "thorough": "Gründliche Reinigung erforderlich"
         },
         "interval": "Intervall",
         "intervals": {
@@ -3098,7 +3099,8 @@
           "wasteDisposal": "Abfallentsorgung",
           "laundry": "Laundry",
           "consumables": "Consumables",
-          "gründliche": "gründliche"
+          "gründliche": "gründliche",
+          "thorough": "Gründlich"
         },
         "desiredStart": "Gewünschter Start",
         "nameContact": "Name Kontakt"
@@ -4097,7 +4099,8 @@
     "admin": {
       "finalizingProjectSetup": "Projektabschluss"
     },
-    "Household Helping": "Haushaltshilfe"
+    "Household Helping": "Haushaltshilfe",
+    "Household Cleaning": "Haushaltshilfe"
   },
   "priceCalculator": {
     "title": "Preisrechner",
@@ -5347,9 +5350,9 @@
     "requestFreeQuote": "Kostenloses Angebot anfordern",
     "getFreeQuote": "Kostenloses Angebot erhalten",
     "freeQuote": "Kostenloses Angebot",
-    "yes": "Yes",
-    "no": "No",
-    "notSpecified": "Not specified"
+    "yes": "Ja",
+    "no": "Nein",
+    "notSpecified": "Nicht angegeben"
   },
   "regions": {
     "title": "Serviceregionen",
@@ -13575,17 +13578,17 @@
     "offer": "Offer"
   },
   "sections": {
-    "chargingAddress": "Charging address",
-    "address": "Address",
-    "unloadingAddress": "Unloading address",
-    "special": "Special",
-    "miscellaneous": "Miscellaneous",
-    "apartmentDetails": "Apartment details"
+    "chargingAddress": "Ladeadresse",
+    "address": "Adresse",
+    "unloadingAddress": "Entladeadresse",
+    "special": "Spezial",
+    "miscellaneous": "Diverses",
+    "apartmentDetails": "Wohnungsdetails"
   },
   "toasts": {
-    "submitted": "Form submitted successfully!",
-    "submitFailed": "Failed to submit form",
-    "submitFailedRetry": "Failed to submit form. Please try again."
+    "submitted": "Formular erfolgreich gesendet!",
+    "submitFailed": "Formular konnte nicht gesendet werden",
+    "submitFailedRetry": "Formular konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
   },
   "fields": {
     "salutation": {
@@ -13738,9 +13741,9 @@
     }
   },
   "buttons": {
-    "close": "Close",
-    "submitting": "Submitting...",
-    "submit": "Submit"
+    "close": "Schliessen",
+    "submitting": "Wird gesendet...",
+    "submit": "Absenden"
   },
   "components": {
     "serviceForm": {
@@ -14072,5 +14075,6 @@
     "yourPartnerIn": "Ihr Partner in {region}",
     "contactUsNow": "Kontaktieren Sie uns jetzt für eine kostenlose und unverbindliche Offerte.",
     "requestQuoteBtn": "Kostenlose Offerte anfordern"
-  }
+  },
+  "Household Cleaning": "Haushaltshilfe"
 }

@@ -14,8 +14,8 @@
     "yes": "SÌ",
     "no": "NO",
     "notSpecified": "Non specificato",
-    "readMore": "Weiterlesen",
-    "getQuote": "Angebot",
+    "readMore": "Leggi di più",
+    "getQuote": "Preventivo",
     "contactUs": "Contatto"
   },
   "navigation": {
@@ -24,7 +24,7 @@
     "services": "Servizi",
     "regions": "Regioni",
     "pricing": "Prezzi",
-    "faq": "Domande frequenti",
+    "faq": "FAQ",
     "freeOffer": "Richiedi un preventivo",
     "contact": "Contatti",
     "legal": "Avviso legale",
@@ -36,7 +36,7 @@
   "home": {
     "services": {
       "facilityServices": {
-        "title": "Servizi della struttura",
+        "title": "Portineria & Manutenzione",
         "description": "Soluzioni complete di pulizia per tutti i tipi di proprietà e attività commerciali."
       },
       "title": "Scopri i nostri servizi e richiedi un preventivo gratuito",
@@ -44,7 +44,7 @@
       "viewAll": "Visualizza tutti i servizi",
       "customSolution": "Hai bisogno di una soluzione personalizzata? Adattiamo il nostro servizio alle vostre esigenze.",
       "houseCleaning": {
-        "title": "Pulizie di trasloco e di fine locazione con garanzia di consegna",
+        "title": "Pulizie di trasloco & fine locazione",
         "description": "Servizi completi di pulizia della casa per immobili residenziali con attenzione ad ogni dettaglio"
       },
       "apartmentCleaning": {
@@ -68,11 +68,11 @@
         "description": "Servizi professionali di pulizia vetri per immobili residenziali e commerciali"
       },
       "relocation": {
-        "title": "Trasporto + trasloco",
+        "title": "Trasloco & Trasporto",
         "description": "Servizi di trasloco completi con team esperto e attrezzature professionali"
       },
       "disposal": {
-        "title": "Disposizione",
+        "title": "Smaltimento & Sgombero",
         "description": "Servizi professionali di smaltimento di mobili, articoli per la casa e materiali di scarto"
       },
       "gastronomyCleaning": {
@@ -96,36 +96,36 @@
         "description": "Pulizie specializzate per esigenze e situazioni uniche"
       },
       "comboService": {
-        "title": "Pulizia",
-        "description": "Servizio di trasloco combinato con pulizia finale e garanzia di consegna"
+        "title": "Offerta Combinata (Trasloco & Pulizia)",
+        "description": "Trasloco e pulizia finale coordinati con garanzia di consegna"
       },
       "householdHelping": {
         "title": "Aiuto domestico",
         "description": "Assistenza domestica professionale, compresi servizi di pulizia, cucina, lavanderia, spesa e assistenza"
       },
       "umzugsreinigung": {
-        "title": "Umzugsreinigung",
-        "description": "Finitura professionale per le stanze e le case con garanzia di garanzia"
+        "title": "Pulizia di trasloco",
+        "description": "Pulizia finale professionale per appartamenti e case con garanzia di consegna"
       },
       "gastronomie": {
-        "title": "Gastronomia Reinigung",
-        "description": "Reinigung specializzato per ristoranti e aziende gastronomiche"
+        "title": "Pulizia gastronomia",
+        "description": "Pulizia specializzata per ristoranti e strutture gastronomiche"
       },
       "buero": {
-        "title": "Büro Reinigung",
-        "description": "Ufficio di presidenza regolare e professionale per un campo di lavoro professionale"
+        "title": "Pulizia uffici",
+        "description": "Pulizia regolare e accurata degli uffici per un ambiente di lavoro professionale"
       },
       "hauswartung": {
-        "title": "Hauswartung",
-        "description": "Umfassende Hauswartungsdienstleistungen für Immobilien"
+        "title": "Portineria & Manutenzione",
+        "description": "Servizi completi di portineria e manutenzione per immobili"
       },
       "entsorgung": {
-        "title": "Entsorgung",
-        "description": "Fachgerechte Entsorgung von Möbeln und Haushaltsgegenständen"
+        "title": "Smaltimento",
+        "description": "Smaltimento professionale di mobili e oggetti domestici"
       },
       "umzug": {
-        "title": "Umzug",
-        "description": "Komplette Umzugsdienstleistungen mit erfahrenem Team"
+        "title": "Trasloco",
+        "description": "Servizi completi di trasloco con team esperto"
       }
     },
     "hero": {
@@ -756,7 +756,7 @@
     }
   },
   "freeOffer": {
-    "servicesTitle": "I nostri servizi e la nostra forma",
+    "servicesTitle": "I nostri servizi e moduli",
     "servicesDescription": "Seleziona il servizio specifico a cui sei interessato. Verrai reindirizzato all'apposito modulo di richiesta.",
     "title": "Richiedi un preventivo",
     "subtitle": "Richiedi un preventivo non vincolante per trasloco, pulizia e servizi di manutenzione – disponibili in tutta la Svizzera.",
@@ -850,7 +850,7 @@
         "adresse": "Indirizzo",
         "details": "Dettagli",
         "extras": "Extra",
-        "offerte": "Citazione"
+        "offerte": "Preventivo"
       },
       "consultation": {
         "title": "Consulenza personale",
@@ -877,7 +877,7 @@
   "legal": {
     "title": "Avviso legale",
     "subtitle": "Importanti informazioni legali e politica sulla privacy",
-    "datenschutz": "politica sulla riservatezza",
+    "datenschutz": "Informativa sulla privacy",
     "impressum": {
       "address": "Indirizzo",
       "phone": "Telefono",
@@ -888,10 +888,10 @@
       "liabilityText1": "I contenuti delle nostre pagine sono stati creati con la massima cura. Tuttavia, non possiamo garantire l’accuratezza, la completezza e la tempestività dei contenuti.",
       "liabilityText2": "Come fornitore di servizi, siamo responsabili dei nostri contenuti su queste pagine secondo le leggi generali. Tuttavia, non siamo obbligati a monitorare le informazioni di terzi trasmesse o memorizzate o a indagare su circostanze che indicano attività illegali.",
       "copyrightText": "I contenuti e le opere create dai gestori del sito su queste pagine sono soggetti al diritto d'autore svizzero. La riproduzione, la modifica, la distribuzione e qualsiasi tipo di sfruttamento al di fuori dei limiti della legge sul diritto d'autore richiedono il consenso scritto del rispettivo autore o creatore.",
-      "companyInfo": "Informazioni dettagliate",
-      "legalInfo": "Rechtliche Angaben",
-      "liability": "Haftungsausschluss",
-      "copyright": "Urheberrecht",
+      "companyInfo": "Informazioni aziendali",
+      "legalInfo": "Informazioni legali",
+      "liability": "Esclusione di responsabilità",
+      "copyright": "Diritti d'autore",
       "companyName": "Nome dell'azienda",
       "vatStatus": "Non soggetto a IVA",
       "owner": "Titolare / responsabile"
@@ -952,10 +952,10 @@
       "manageText": "Puoi modificare le impostazioni dei cookie nel tuo browser in qualsiasi momento. Tuttavia, tieni presente che la disattivazione di alcuni cookie potrebbe compromettere la funzionalità del nostro sito web."
     },
     "navigation": {
-      "impressum": "Impronta",
-      "datenschutz": "Datenschutz",
-      "agb": "AGB",
-      "cookies": "Cookie Richtlinie"
+      "impressum": "Note legali",
+      "datenschutz": "Privacy",
+      "agb": "Condizioni generali",
+      "cookies": "Politica sui cookie"
     },
     "sections": {
       "impressum": "Note legali",
@@ -1003,7 +1003,7 @@
     "contact": "Contatto",
     "legal": "Legale",
     "followUs": "Seguici",
-    "copyright": "©{year}SwissCleanMove. Tutti i diritti riservati.",
+    "copyright": "© {year} SwissCleanMove. Tutti i diritti riservati.",
     "madeInSwitzerland": "Prodotto in Svizzera",
     "acceptanceGuarantee": "",
     "regional": "Servizi regionali (Seeland)"
@@ -2801,7 +2801,8 @@
           "approfondita": "pulizia approfondita richiesta",
           "disinfection": "Necessaria la disinfezione",
           "foodSensitve": "Area alimentare sensibile",
-          "documentation": "Documentazione/protocollo necessari"
+          "documentation": "Documentazione/protocollo necessari",
+          "thorough": "Pulizia approfondita richiesta"
         },
         "interval": "Intervallo",
         "intervals": {
@@ -2901,7 +2902,8 @@
           "wasteDisposal": "Smaltimento dei rifiuti",
           "laundry": "Lavanderia",
           "consumables": "Materiali di consumo",
-          "approfondita": "approfondita"
+          "approfondita": "approfondita",
+          "thorough": "Approfondita"
         },
         "desiredStart": "Inizio desiderato",
         "nameContact": "Nome Contatto"
@@ -4110,7 +4112,8 @@
     "admin": {
       "finalizingProjectSetup": "Finalizzazione del progetto"
     },
-    "Household Helping": "Aiuto domestico"
+    "Household Helping": "Aiuto domestico",
+    "Household Cleaning": "Aiuto domestico"
   },
   "phone": {
     "label": "Numero di telefono"
@@ -4144,7 +4147,7 @@
     "offer": "Offerta"
   },
   "sections": {
-    "chargingAddress": "Indirizzo di ricarica",
+    "chargingAddress": "Indirizzo di carico",
     "address": "Indirizzo",
     "unloadingAddress": "Indirizzo di scarico",
     "special": "Speciale",
@@ -5915,7 +5918,7 @@
   },
   "regions": {
     "title": "Regioni di servizio",
-    "subtitle": "SwissCleanMove fornisce servizi professionali di Umzug, Reinigung e Facility Services a Biel/Bienne, Berna, Zurigo e in der ganzen Schweiz.",
+    "subtitle": "SwissCleanMove offre servizi professionali di trasloco, pulizia e manutenzione stabili a Biel/Bienne, Berna, Zurigo e in tutta la Svizzera.",
     "coverageAreas": "Le nostre aree di copertura",
     "citiesCount": "Oltre 50 città",
     "citiesDesc": "Serviamo oltre 50 città in tutta la Svizzera",
@@ -13780,12 +13783,12 @@
       "movingCompany": "Azienda di traslochi",
       "maintenanceCleaning": "Pulizia di manutenzione",
       "windowCleaning": "Pulizia delle finestre",
-      "constructionCleaning": "Pulizia della costruzione",
+      "constructionCleaning": "Pulizie di fine cantiere",
       "gastroCleaning": "Pulizia gastronomica",
       "transportCompany": "Compagnia di trasporti",
       "disposal": "Smaltimento",
-      "facilityService": "Servizio di struttura",
-      "propertyMaintenance": "Manutenzione della proprietà"
+      "facilityService": "Facility Service & Manutenzione",
+      "propertyMaintenance": "Manutenzione stabili"
     },
     "header": {
       "language": "Lingua"
@@ -14069,5 +14072,6 @@
     "yourPartnerIn": "Il tuo partner a {region}",
     "contactUsNow": "Contattaci ora per un preventivo gratuito e senza impegno.",
     "requestQuoteBtn": "Richiedi preventivo gratuito"
-  }
+  },
+  "Household Cleaning": "Aiuto domestico"
 }

@@ -40,14 +40,18 @@ const config: Config = {
       fontFamily: {
         'inter': ['Inter', 'sans-serif'],
         'montserrat': ['Montserrat', 'sans-serif'],
+        'heading': ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
       },
       borderRadius: {
         xl: '12px',
         '2xl': '16px'
       },
       boxShadow: {
-        soft: '0 8px 24px rgba(17, 17, 17, 0.06)',
-        subtle: '0 1px 2px rgba(17, 17, 17, 0.06)',
+        soft: '0 4px 20px -2px rgba(0, 31, 63, 0.06)',
+        subtle: '0 1px 2px rgba(0, 31, 63, 0.06)',
+        card: '0 10px 30px -5px rgba(0, 31, 63, 0.08), 0 4px 6px -2px rgba(0, 31, 63, 0.03)',
+        floating: '0 20px 40px -10px rgba(0, 31, 63, 0.22)',
+        'glow-red': '0 8px 24px rgba(227, 30, 36, 0.28)',
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',

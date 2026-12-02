@@ -21,43 +21,43 @@
                 extend: {
                     colors: {
                         navy: {
-                            DEFAULT: '#1E3A5F',
-                            primary: '#1E3A5F',
-                            hover: '#294C7A',
-                            dark: '#162C49',
-                            soft: '#EEF2F7',
-                            border: '#CBD5E1',
+                            DEFAULT: '#001f3f',
+                            primary: '#001f3f',
+                            hover: '#003366',
+                            dark: '#00162E',
+                            soft: '#EBF5FF',
+                            border: '#CED4DA',
                         },
                         brandRed: {
-                            DEFAULT: '#C92532',
-                            primary: '#C92532',
-                            hover: '#A51D28',
-                            light: '#DC3B48',
-                            soft: '#FEF2F2',
+                            DEFAULT: '#E31E24',
+                            primary: '#E31E24',
+                            hover: '#B91C1C',
+                            light: '#F03E44',
+                            soft: '#FFE9EA',
                         },
                         ivory: {
-                            DEFAULT: '#F1F5F9',
-                            alt: '#F8FAFC',
+                            DEFAULT: '#F7F9FB',
+                            alt: '#F8F9FA',
                             card: '#FFFFFF',
-                            border: '#E2E8F0',
+                            border: '#E6E8EC',
                         },
                         ink: {
-                            DEFAULT: '#1E3A5F',
-                            primary: '#1E3A5F',
-                            heading: '#1E3A5F',
-                            secondary: '#475569',
-                            muted: '#64748B',
+                            DEFAULT: '#001f3f',
+                            primary: '#001f3f',
+                            heading: '#001f3f',
+                            secondary: '#5A5F66',
+                            muted: '#6C757D',
                         },
                         // Aliases for comprehensive backwards compatibility
-                        swissRed: '#C92532',
-                        swissRedHover: '#A51D28',
-                        swissRedLight: '#FEF2F2',
-                        navyDeep: '#1E3A5F',
-                        navyBlue: '#294C7A',
-                        navyLight: '#334155',
-                        slateBg: '#F1F5F9',
-                        borderSubtle: '#E2E8F0',
-                        emeraldTrust: '#16A34A',
+                        swissRed: '#E31E24',
+                        swissRedHover: '#B91C1C',
+                        swissRedLight: '#FFE9EA',
+                        navyDeep: '#001f3f',
+                        navyBlue: '#003366',
+                        navyLight: '#495057',
+                        slateBg: '#F7F9FB',
+                        borderSubtle: '#E6E8EC',
+                        emeraldTrust: '#00AA44',
                         emeraldLight: '#ECFDF5',
                     },
                     fontFamily: {
@@ -65,10 +65,10 @@
                         sans: ['"Inter"', 'sans-serif'],
                     },
                     boxShadow: {
-                        'soft': '0 4px 20px -2px rgba(30, 58, 95, 0.06)',
-                        'card': '0 10px 30px -5px rgba(30, 58, 95, 0.08), 0 4px 6px -2px rgba(30, 58, 95, 0.03)',
-                        'floating': '0 20px 40px -10px rgba(30, 58, 95, 0.22)',
-                        'glow-red': '0 8px 24px rgba(201, 37, 50, 0.28)',
+                        'soft': '0 4px 20px -2px rgba(0, 31, 63, 0.06)',
+                        'card': '0 10px 30px -5px rgba(0, 31, 63, 0.08), 0 4px 6px -2px rgba(0, 31, 63, 0.03)',
+                        'floating': '0 20px 40px -10px rgba(0, 31, 63, 0.22)',
+                        'glow-red': '0 8px 24px rgba(227, 30, 36, 0.28)',
                     }
                 }
             }
@@ -78,15 +78,15 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            color: #475569;
+            color: #5A5F66;
             background-color: #FFFFFF;
         }
         h1, h2, h3, h4, h5, .font-heading {
             font-family: 'Plus Jakarta Sans', sans-serif;
-            color: #1E3A5F;
+            color: #001f3f;
         }
         .hero-pattern {
-            background: linear-gradient(135deg, #1E3A5F 0%, #294C7A 100%);
+            background: linear-gradient(135deg, #001f3f 0%, #003366 100%);
         }
         .range-slider::-webkit-slider-thumb {
             -webkit-appearance: none;
@@ -94,15 +94,15 @@
             width: 24px;
             height: 24px;
             border-radius: 50%;
-            background: #C92532;
+            background: #E31E24;
             border: 3px solid #FFFFFF;
             cursor: pointer;
-            box-shadow: 0 4px 10px rgba(201, 37, 50, 0.4);
+            box-shadow: 0 4px 10px rgba(227, 30, 36, 0.4);
             transition: transform 0.15s ease, background 0.15s ease;
         }
         .range-slider::-webkit-slider-thumb:hover {
             transform: scale(1.15);
-            background: #A51D28;
+            background: #B91C1C;
         }
         .step-transition {
             transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -111,26 +111,26 @@
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #F1F5F9;
+            background: #F7F9FB;
         }
         ::-webkit-scrollbar-thumb {
-            background: #CBD5E1;
+            background: #CED4DA;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #94A3B8;
+            background: #ADB5BD;
         }
     </style>
 </head>
-<body class="bg-white min-h-screen flex flex-col justify-between selection:bg-red-100 selection:text-[#1E3A5F] pb-20 lg:pb-0">
+<body class="bg-white min-h-screen flex flex-col justify-between selection:bg-red-100 selection:text-[#001f3f] pb-20 lg:pb-0">
 
     <!-- 1. HIGH-TRUST TOP ANNOUNCEMENT BAR (WITH VERIFIED GOOGLE RATING) -->
-    <div class="bg-[#1E3A5F] text-white text-xs py-2.5 px-4 border-b border-[#162C49]">
+    <div class="bg-[#001f3f] text-white text-xs py-2.5 px-4 border-b border-[#00162E]">
         <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3">
             <!-- Left: Swiss Presence & Google Trust Badges -->
             <div class="flex items-center flex-wrap gap-3 sm:gap-5">
                 <span class="inline-flex items-center gap-1.5 font-semibold text-white">
-                    <span class="w-4 h-4 bg-[#C92532] text-white text-[9px] font-black rounded-sm flex items-center justify-center shadow-xs">
+                    <span class="w-4 h-4 bg-[#E31E24] text-white text-[9px] font-black rounded-sm flex items-center justify-center shadow-xs">
                         <i class="fa-solid fa-plus"></i>
                     </span>
                     Schweizweit im Einsatz
@@ -139,7 +139,7 @@
                 
                 <!-- Google Rating Badge -->
                 <a href="#google-reviews" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-white transition">
-                    <div class="flex items-center text-[#FBBF24] text-[11px]">
+                    <div class="flex items-center text-[#FBBC05] text-[11px]">
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star"></i>
                         <i class="fa-solid fa-star"></i>
@@ -152,21 +152,21 @@
 
                 <span class="hidden md:inline text-white/25">|</span>
                 <span class="hidden md:inline-flex items-center gap-1.5 text-slate-200">
-                    <i class="fa-solid fa-shield-halved text-[#C92532]"></i>
+                    <i class="fa-solid fa-shield-halved text-[#E31E24]"></i>
                     <strong class="text-white">Geprüfte Arbeitsqualität</strong> &amp; sorgfältige Übergabe
                 </span>
             </div>
 
             <!-- Right: Direct Phone Hotline & Quick Switch -->
             <div class="flex items-center gap-4">
-                <a href="tel:+41782158030" class="inline-flex items-center gap-2 font-bold text-white bg-white/10 hover:bg-[#C92532] px-3 py-1 rounded-full border border-white/20 transition">
-                    <span class="w-2 h-2 rounded-full bg-[#C92532] animate-pulse"></span>
+                <a href="tel:+41782158030" class="inline-flex items-center gap-2 font-bold text-white bg-white/10 hover:bg-[#E31E24] px-3 py-1 rounded-full border border-white/20 transition">
+                    <span class="w-2 h-2 rounded-full bg-[#E31E24] animate-pulse"></span>
                     <i class="fa-solid fa-phone text-xs text-white"></i>
                     <span>+41 78 215 80 30</span>
                 </a>
                 <span class="text-white/25">|</span>
                 <div class="inline-flex items-center gap-1 text-[11px] font-bold">
-                    <button class="px-1.5 py-0.5 rounded text-white bg-[#C92532]">DE</button>
+                    <button class="px-1.5 py-0.5 rounded text-white bg-[#E31E24]">DE</button>
                     <button class="px-1.5 py-0.5 rounded text-slate-300 hover:text-white transition">FR</button>
                     <button class="px-1.5 py-0.5 rounded text-slate-300 hover:text-white transition">IT</button>
                     <button class="px-1.5 py-0.5 rounded text-slate-300 hover:text-white transition">EN</button>
@@ -176,7 +176,7 @@
     </div>
 
     <!-- 2. STICKY MODERN LIGHT HEADER (WITH ACTUAL SWISSCLEANMOVE LOGO) -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-t-[3px] border-t-[#C92532] border-b border-[#E2E8F0] shadow-sm transition-all duration-300">
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-t-[3px] border-t-[#E31E24] border-b border-[#E6E8EC] shadow-sm transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <!-- Brand Logo: ACTUAL SWISSCLEANMOVE LOGO -->
             <a href="#" class="flex items-center group py-1">
@@ -189,28 +189,27 @@
             </a>
 
             <!-- Navigation Links (Matching Actual Website Data) -->
-            <nav class="hidden lg:flex items-center gap-2.5 xl:gap-4 2xl:gap-5 text-[11px] xl:text-xs 2xl:text-[13px] font-semibold text-[#1E3A5F] whitespace-nowrap">
-                <a href="#" class="hover:text-[#C92532] transition">Startseite</a>
-                <a href="https://www.swisscleanmove.ch/de/about" onclick="event.preventDefault(); redirectToPage('about')" class="hover:text-[#C92532] transition">Über uns</a>
-                <a href="#services" class="hover:text-[#C92532] transition">Dienstleistungen</a>
-                <a href="#regions" class="hover:text-[#C92532] transition">Regionen</a>
-                <a href="#calculator" class="hover:text-[#C92532] transition">Preise</a>
-                <a href="https://www.swisscleanmove.ch/de/gallery" onclick="event.preventDefault(); redirectToPage('gallery')" class="hover:text-[#C92532] transition">Galerie</a>
-                <a href="#quote-funnel" class="hover:text-[#A51D28] transition flex items-center gap-1.5 text-[#C92532] font-bold">
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92532]"></span> Offerte anfordern
+            <nav class="hidden lg:flex items-center gap-2.5 xl:gap-4 2xl:gap-5 text-[11px] xl:text-xs 2xl:text-[13px] font-semibold text-[#001f3f] whitespace-nowrap">
+                <a href="#" class="hover:text-[#E31E24] transition">Startseite</a>
+                <a href="https://www.swisscleanmove.ch/de/about" onclick="event.preventDefault(); redirectToPage('about')" class="hover:text-[#E31E24] transition">Über uns</a>
+                <a href="#services" class="hover:text-[#E31E24] transition">Dienstleistungen</a>
+                <a href="#regions" class="hover:text-[#E31E24] transition">Regionen</a>
+                <a href="#calculator" class="hover:text-[#E31E24] transition">Preise</a>
+                <a href="https://www.swisscleanmove.ch/de/gallery" onclick="event.preventDefault(); redirectToPage('gallery')" class="hover:text-[#E31E24] transition">Galerie</a>
+                <a href="#quote-funnel" class="hover:text-[#B91C1C] transition flex items-center gap-1.5 text-[#E31E24] font-bold">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#E31E24]"></span> Offerte anfordern
                 </a>
-                <a href="https://www.swisscleanmove.ch/de/contact" onclick="event.preventDefault(); redirectToPage('contact')" class="hover:text-[#C92532] transition">Kontakt</a>
             </nav>
 
             <!-- Actions Right -->
             <div class="flex items-center gap-2 xl:gap-3 flex-shrink-0">
-                <a href="https://wa.me/41782158030" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#1E3A5F] border border-[#CBD5E1] font-bold px-3 py-2 rounded-xl text-xs transition whitespace-nowrap">
-                    <i class="fa-brands fa-whatsapp text-[#16A34A] text-sm"></i> WhatsApp
+                <a href="https://wa.me/41782158030" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 bg-[#F7F9FB] hover:bg-[#E6E8EC] text-[#001f3f] border border-[#CED4DA] font-bold px-3 py-2 rounded-xl text-xs transition whitespace-nowrap">
+                    <i class="fa-brands fa-whatsapp text-[#00AA44] text-sm"></i> WhatsApp
                 </a>
-                <button onclick="scrollToFunnel()" class="bg-[#C92532] hover:bg-[#A51D28] text-white font-extrabold px-4 py-2 rounded-xl shadow-md hover:shadow-glow-red transition-all duration-200 flex items-center gap-1.5 text-xs xl:text-sm font-heading whitespace-nowrap">
-                    <i class="fa-solid fa-bolt text-xs"></i>
-                    <span>Kostenlose Offerte</span>
-                </button>
+                <a href="https://www.swisscleanmove.ch/de/contact" onclick="event.preventDefault(); redirectToPage('contact')" class="bg-[#E31E24] hover:bg-[#B91C1C] text-white font-extrabold px-4 py-2 rounded-xl shadow-md hover:shadow-glow-red transition-all duration-200 flex items-center gap-1.5 text-xs xl:text-sm font-heading whitespace-nowrap">
+                    <i class="fa-regular fa-comment-dots text-xs"></i>
+                    <span>Kontaktieren</span>
+                </a>
             </div>
         </div>
     </header>
@@ -218,7 +217,7 @@
     <main class="flex-grow">
 
         <!-- 3. LIGHT HERO SECTION WITH ACTUAL SERVICE-WIZARD LEAD FUNNEL -->
-        <section id="quote-funnel" class="relative w-full py-8 sm:py-12 md:py-16 lg:py-20 overflow-hidden bg-[#F8FAFC] border-b border-[#E2E8F0] z-20" aria-label="Offerten anfordern - SwissCleanMove">
+        <section id="quote-funnel" class="relative w-full py-8 sm:py-12 md:py-16 lg:py-20 overflow-hidden bg-[#F8F9FA] border-b border-[#E6E8EC] z-20" aria-label="Offerten anfordern - SwissCleanMove">
             
             <!-- Right-Side Hero Visual (Desktop Only, Slow Brand Slideshow with Smooth Fade Mask) -->
             <div class="hidden lg:block absolute right-0 top-0 bottom-0 w-full md:w-1/2 lg:w-[48%] h-full overflow-hidden pointer-events-none">
@@ -254,31 +253,31 @@
                          class="hero-slide absolute inset-0 h-full w-full object-cover object-center scale-105 transition-opacity duration-[2000ms] ease-in-out opacity-0"
                          loading="lazy">
                 </div>
-                <div class="absolute inset-0 bg-gradient-to-t from-[#F8FAFC]/80 via-transparent to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#F8F9FA]/80 via-transparent to-transparent"></div>
             </div>
             <!-- Left Gradient Overlays for optimal text contrast -->
-            <div class="hidden lg:block absolute inset-0 bg-gradient-to-r from-white via-[#F8FAFC]/92 to-transparent pointer-events-none" style="width: 58%;"></div>
+            <div class="hidden lg:block absolute inset-0 bg-gradient-to-r from-white via-[#F8F9FA]/92 to-transparent pointer-events-none" style="width: 58%;"></div>
 
             <div class="container mx-auto max-w-7xl px-4 sm:px-6 relative z-10">
                 <div class="max-w-2xl text-left">
                     
                     <!-- Header Info & Headline -->
                     <div class="mb-5">
-                        <div class="inline-flex items-center gap-2 rounded-full border border-[#1E3A5F]/20 bg-white px-3.5 py-1 text-xs font-bold text-[#1E3A5F] shadow-soft mb-3">
-                            <span class="w-2 h-2 rounded-full bg-[#C92532] animate-pulse"></span>
+                        <div class="inline-flex items-center gap-2 rounded-full border border-[#001f3f]/20 bg-white px-3.5 py-1 text-xs font-bold text-[#001f3f] shadow-soft mb-3">
+                            <span class="w-2 h-2 rounded-full bg-[#E31E24] animate-pulse"></span>
                             <span>Offizieller Schweizer Fachbetrieb • Kostenlos &amp; Unverbindlich</span>
                         </div>
 
                         <!-- Relative H1 Container with Starburst Seal (Online-Offerten Style) -->
                         <div class="relative">
-                            <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-black text-[#1E3A5F] font-heading tracking-tight leading-[1.18] break-words pr-28 sm:pr-36">
+                            <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-black text-[#001f3f] font-heading tracking-tight leading-[1.18] break-words pr-28 sm:pr-36">
                                 Professionelle Reinigung, Umzüge, Transporte &amp; Hauswartung
                             </h1>
                             
                             <!-- Starburst Seal / Rotating Badge -->
                             <div class="absolute right-0 -top-2 sm:-top-5 w-24 h-24 sm:w-28 sm:h-28 text-white rotate-[-10deg] flex items-center justify-center shrink-0 drop-shadow-md hover:rotate-0 transition-transform duration-300 cursor-default select-none">
                                 <svg viewBox="0 0 100 100" class="absolute inset-0 w-full h-full" aria-hidden="true">
-                                    <polygon points="50,2 59,12 73,8 79,21 92,23 88,37 98,50 88,63 92,77 79,79 73,92 59,88 50,98 41,88 27,92 21,79 8,77 12,63 2,50 12,37 8,23 21,21 27,8 41,12" fill="#C92532" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"></polygon>
+                                    <polygon points="50,2 59,12 73,8 79,21 92,23 88,37 98,50 88,63 92,77 79,79 73,92 59,88 50,98 41,88 27,92 21,79 8,77 12,63 2,50 12,37 8,23 21,21 27,8 41,12" fill="#E31E24" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"></polygon>
                                 </svg>
                                 <span class="relative z-10 px-1 text-[0.62rem] sm:text-[0.72rem] font-black leading-tight text-center tracking-tight text-white uppercase">
                                     GEPRÜFTE<br />SCHWEIZER<br />QUALITÄT
@@ -287,19 +286,19 @@
                         </div>
 
                         <!-- Subtitle -->
-                        <p class="text-[#475569] text-sm sm:text-base lg:text-lg mt-3 leading-relaxed font-normal">
+                        <p class="text-[#5A5F66] text-sm sm:text-base lg:text-lg mt-3 leading-relaxed font-normal">
                             Zuverlässig aus einer Hand mit garantierter Qualitätsarbeit. Wählen Sie Ihre gewünschte Leistung und fordern Sie Ihre unverbindliche Offerte an.
                         </p>
                     </div>
 
                     <!-- "SERVICE WÄHLEN" Card Container (Exact Online-Offerten Grid & Alignment) -->
-                    <div class="rounded-2xl border border-[#E2E8F0] bg-white p-3.5 sm:p-5 mb-5 shadow-card transition-all">
+                    <div class="rounded-2xl border border-[#E6E8EC] bg-white p-3.5 sm:p-5 mb-5 shadow-card transition-all">
                         <div class="flex items-center justify-between mb-3.5 pb-2.5 border-b border-slate-100">
-                            <h2 class="text-xs sm:text-sm font-black text-[#1E3A5F] tracking-wider uppercase font-heading flex items-center gap-2">
-                                <span class="w-2.5 h-2.5 rounded-full bg-[#C92532]"></span> SERVICE WÄHLEN
+                            <h2 class="text-xs sm:text-sm font-black text-[#001f3f] tracking-wider uppercase font-heading flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#E31E24]"></span> SERVICE WÄHLEN
                             </h2>
-                            <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#1E3A5F] bg-[#F1F5F9] px-2.5 py-1 rounded-full border border-[#CBD5E1]">
-                                <i class="fa-solid fa-bolt text-[#C92532]"></i> In 60 Sek. zum Festpreis
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#001f3f] bg-[#F7F9FB] px-2.5 py-1 rounded-full border border-[#CED4DA]">
+                                <i class="fa-solid fa-bolt text-[#E31E24]"></i> In 60 Sek. zum Festpreis
                             </span>
                         </div>
 
@@ -308,144 +307,144 @@
                             
                             <!-- 1. Kombi-Angebot -->
                             <div onclick="redirectToForm('combo')" 
-                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#C92532]/25 rounded-xl transition-all duration-300 bg-white hover:bg-[#FEF2F2]/70 hover:border-[#C92532] hover:shadow-md group cursor-pointer">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#FEF2F2] border border-[#C92532]/25 text-[#C92532] group-hover:scale-105 transition-transform duration-300 shadow-sm">
+                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E31E24]/25 rounded-xl transition-all duration-300 bg-white hover:bg-[#FFE9EA]/70 hover:border-[#E31E24] hover:shadow-md group cursor-pointer">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#FFE9EA] border border-[#E31E24]/25 text-[#E31E24] group-hover:scale-105 transition-transform duration-300 shadow-sm">
                                     <i class="fa-solid fa-truck-ramp-box text-2xl"></i>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
                                     <div class="flex items-center gap-1.5 flex-wrap">
-                                        <p class="font-bold text-sm sm:text-base text-[#1E3A5F] leading-tight break-words group-hover:text-[#C92532] transition-colors">
+                                        <p class="font-bold text-sm sm:text-base text-[#001f3f] leading-tight break-words group-hover:text-[#E31E24] transition-colors">
                                             Kombi-Angebot
                                         </p>
-                                        <span class="bg-[#C92532] text-white text-[9px] font-black px-1.5 py-0.5 rounded-full uppercase tracking-wider">
+                                        <span class="bg-[#E31E24] text-white text-[9px] font-black px-1.5 py-0.5 rounded-full uppercase tracking-wider">
                                             -25% Bestseller
                                         </span>
                                     </div>
-                                    <p class="text-xs text-[#64748B] leading-snug mt-1">
+                                    <p class="text-xs text-[#6C757D] leading-snug mt-1">
                                         Umzug &amp; Reinigung perfekt koordiniert
                                     </p>
                                 </div>
-                                <span class="inline-flex shrink-0 text-[#CBD5E1] group-hover:text-[#C92532] group-hover:translate-x-1 transition-all duration-300">
+                                <span class="inline-flex shrink-0 text-[#CED4DA] group-hover:text-[#E31E24] group-hover:translate-x-1 transition-all duration-300">
                                     <i class="fa-solid fa-chevron-right text-sm"></i>
                                 </span>
                             </div>
 
                             <!-- 2. Umzugsreinigung -->
                             <div onclick="redirectToForm('cleaning')" 
-                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E2E8F0] rounded-xl transition-all duration-300 bg-white hover:bg-[#F1F5F9] hover:border-[#1E3A5F] hover:shadow-md group cursor-pointer">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F1F5F9] border border-[#1E3A5F]/15 text-[#1E3A5F] group-hover:scale-105 transition-transform duration-300 shadow-sm">
+                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E6E8EC] rounded-xl transition-all duration-300 bg-white hover:bg-[#F7F9FB] hover:border-[#001f3f] hover:shadow-md group cursor-pointer">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F7F9FB] border border-[#001f3f]/15 text-[#001f3f] group-hover:scale-105 transition-transform duration-300 shadow-sm">
                                     <i class="fa-solid fa-sparkles text-2xl"></i>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
                                     <div class="flex items-center gap-1.5 flex-wrap">
-                                        <p class="font-bold text-sm sm:text-base text-[#1E3A5F] leading-tight break-words group-hover:text-[#1E3A5F] transition-colors">
+                                        <p class="font-bold text-sm sm:text-base text-[#001f3f] leading-tight break-words group-hover:text-[#001f3f] transition-colors">
                                             Umzugsreinigung
                                         </p>
-                                        <span class="bg-[#1E3A5F] text-white text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
+                                        <span class="bg-[#001f3f] text-white text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
                                             Qualität
                                         </span>
                                     </div>
-                                    <p class="text-xs text-[#64748B] leading-snug mt-1">
+                                    <p class="text-xs text-[#6C757D] leading-snug mt-1">
                                         Gründliche Ausführung &amp; sorgfältige Übergabe
                                     </p>
                                 </div>
-                                <span class="inline-flex shrink-0 text-[#CBD5E1] group-hover:text-[#1E3A5F] group-hover:translate-x-1 transition-all duration-300">
+                                <span class="inline-flex shrink-0 text-[#CED4DA] group-hover:text-[#001f3f] group-hover:translate-x-1 transition-all duration-300">
                                     <i class="fa-solid fa-chevron-right text-sm"></i>
                                 </span>
                             </div>
 
                             <!-- 3. Umzug & Transport -->
                             <div onclick="redirectToForm('moving')" 
-                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E2E8F0] rounded-xl transition-all duration-300 bg-white hover:bg-[#F1F5F9] hover:border-[#1E3A5F] hover:shadow-md group cursor-pointer">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F1F5F9] border border-[#1E3A5F]/15 text-[#1E3A5F] group-hover:scale-105 transition-transform duration-300 shadow-sm">
+                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E6E8EC] rounded-xl transition-all duration-300 bg-white hover:bg-[#F7F9FB] hover:border-[#001f3f] hover:shadow-md group cursor-pointer">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F7F9FB] border border-[#001f3f]/15 text-[#001f3f] group-hover:scale-105 transition-transform duration-300 shadow-sm">
                                     <i class="fa-solid fa-truck text-2xl"></i>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
                                     <div class="flex items-center gap-1.5 flex-wrap">
-                                        <p class="font-bold text-sm sm:text-base text-[#1E3A5F] leading-tight break-words transition-colors">
+                                        <p class="font-bold text-sm sm:text-base text-[#001f3f] leading-tight break-words transition-colors">
                                             Umzug &amp; Transport
                                         </p>
-                                        <span class="bg-[#F1F5F9] text-[#1E3A5F] border border-[#CBD5E1] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
+                                        <span class="bg-[#F7F9FB] text-[#001f3f] border border-[#CED4DA] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
                                             Versichert
                                         </span>
                                     </div>
-                                    <p class="text-xs text-[#64748B] leading-snug mt-1">
+                                    <p class="text-xs text-[#6C757D] leading-snug mt-1">
                                         Privat-, Firmen- &amp; Spezialtransporte
                                     </p>
                                 </div>
-                                <span class="inline-flex shrink-0 text-[#CBD5E1] group-hover:text-[#1E3A5F] group-hover:translate-x-1 transition-all duration-300">
+                                <span class="inline-flex shrink-0 text-[#CED4DA] group-hover:text-[#001f3f] group-hover:translate-x-1 transition-all duration-300">
                                     <i class="fa-solid fa-chevron-right text-sm"></i>
                                 </span>
                             </div>
 
                             <!-- 4. Räumung & Entsorgung -->
                             <div onclick="redirectToForm('disposal')" 
-                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E2E8F0] rounded-xl transition-all duration-300 bg-white hover:bg-[#F1F5F9] hover:border-[#1E3A5F] hover:shadow-md group cursor-pointer">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F1F5F9] border border-[#1E3A5F]/15 text-[#1E3A5F] group-hover:scale-105 transition-transform duration-300 shadow-sm">
+                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E6E8EC] rounded-xl transition-all duration-300 bg-white hover:bg-[#F7F9FB] hover:border-[#001f3f] hover:shadow-md group cursor-pointer">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F7F9FB] border border-[#001f3f]/15 text-[#001f3f] group-hover:scale-105 transition-transform duration-300 shadow-sm">
                                     <i class="fa-solid fa-couch text-2xl"></i>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
                                     <div class="flex items-center gap-1.5 flex-wrap">
-                                        <p class="font-bold text-sm sm:text-base text-[#1E3A5F] leading-tight break-words transition-colors">
+                                        <p class="font-bold text-sm sm:text-base text-[#001f3f] leading-tight break-words transition-colors">
                                             Räumung &amp; Entsorgung
                                         </p>
-                                        <span class="bg-[#F1F5F9] text-[#1E3A5F] border border-[#CBD5E1] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
+                                        <span class="bg-[#F7F9FB] text-[#001f3f] border border-[#CED4DA] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
                                             Umweltgerecht
                                         </span>
                                     </div>
-                                    <p class="text-xs text-[#64748B] leading-snug mt-1">
+                                    <p class="text-xs text-[#6C757D] leading-snug mt-1">
                                         Wohnungsräumung, Keller &amp; Sperrgut
                                     </p>
                                 </div>
-                                <span class="inline-flex shrink-0 text-[#CBD5E1] group-hover:text-[#1E3A5F] group-hover:translate-x-1 transition-all duration-300">
+                                <span class="inline-flex shrink-0 text-[#CED4DA] group-hover:text-[#001f3f] group-hover:translate-x-1 transition-all duration-300">
                                     <i class="fa-solid fa-chevron-right text-sm"></i>
                                 </span>
                             </div>
 
                             <!-- 5. Hauswartung -->
                             <div onclick="redirectToForm('facility')" 
-                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E2E8F0] rounded-xl transition-all duration-300 bg-white hover:bg-[#F1F5F9] hover:border-[#1E3A5F] hover:shadow-md group cursor-pointer">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F1F5F9] border border-[#1E3A5F]/15 text-[#1E3A5F] group-hover:scale-105 transition-transform duration-300 shadow-sm">
+                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E6E8EC] rounded-xl transition-all duration-300 bg-white hover:bg-[#F7F9FB] hover:border-[#001f3f] hover:shadow-md group cursor-pointer">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F7F9FB] border border-[#001f3f]/15 text-[#001f3f] group-hover:scale-105 transition-transform duration-300 shadow-sm">
                                     <i class="fa-solid fa-building text-2xl"></i>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
                                     <div class="flex items-center gap-1.5 flex-wrap">
-                                        <p class="font-bold text-sm sm:text-base text-[#1E3A5F] leading-tight break-words transition-colors">
+                                        <p class="font-bold text-sm sm:text-base text-[#001f3f] leading-tight break-words transition-colors">
                                             Hauswartung
                                         </p>
-                                        <span class="bg-[#F1F5F9] text-[#1E3A5F] border border-[#CBD5E1] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
+                                        <span class="bg-[#F7F9FB] text-[#001f3f] border border-[#CED4DA] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
                                             Liegenschaften
                                         </span>
                                     </div>
-                                    <p class="text-xs text-[#64748B] leading-snug mt-1">
+                                    <p class="text-xs text-[#6C757D] leading-snug mt-1">
                                         Liegenschaftsunterhalt &amp; Betreuung
                                     </p>
                                 </div>
-                                <span class="inline-flex shrink-0 text-[#CBD5E1] group-hover:text-[#1E3A5F] group-hover:translate-x-1 transition-all duration-300">
+                                <span class="inline-flex shrink-0 text-[#CED4DA] group-hover:text-[#001f3f] group-hover:translate-x-1 transition-all duration-300">
                                     <i class="fa-solid fa-chevron-right text-sm"></i>
                                 </span>
                             </div>
 
                             <!-- 6. Haushaltshilfe -->
                             <div onclick="redirectToForm('household')" 
-                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E2E8F0] rounded-xl transition-all duration-300 bg-white hover:bg-[#F1F5F9] hover:border-[#1E3A5F] hover:shadow-md group cursor-pointer">
-                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F1F5F9] border border-[#1E3A5F]/15 text-[#1E3A5F] group-hover:scale-105 transition-transform duration-300 shadow-sm">
+                                 class="w-full h-full min-h-[96px] sm:min-h-[104px] flex items-center justify-between gap-3.5 p-3 sm:p-4 border border-[#E6E8EC] rounded-xl transition-all duration-300 bg-white hover:bg-[#F7F9FB] hover:border-[#001f3f] hover:shadow-md group cursor-pointer">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center flex-shrink-0 bg-[#F7F9FB] border border-[#001f3f]/15 text-[#001f3f] group-hover:scale-105 transition-transform duration-300 shadow-sm">
                                     <i class="fa-solid fa-hands-holding text-2xl"></i>
                                 </div>
                                 <div class="flex-1 text-left min-w-0">
                                     <div class="flex items-center gap-1.5 flex-wrap">
-                                        <p class="font-bold text-sm sm:text-base text-[#1E3A5F] leading-tight break-words transition-colors">
+                                        <p class="font-bold text-sm sm:text-base text-[#001f3f] leading-tight break-words transition-colors">
                                             Haushaltshilfe
                                         </p>
-                                        <span class="bg-[#F1F5F9] text-[#1E3A5F] border border-[#CBD5E1] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
+                                        <span class="bg-[#F7F9FB] text-[#001f3f] border border-[#CED4DA] text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">
                                             Diskret
                                         </span>
                                     </div>
-                                    <p class="text-xs text-[#64748B] leading-snug mt-1">
+                                    <p class="text-xs text-[#6C757D] leading-snug mt-1">
                                         Regelmässige private Reinigung &amp; Hilfe
                                     </p>
                                 </div>
-                                <span class="inline-flex shrink-0 text-[#CBD5E1] group-hover:text-[#1E3A5F] group-hover:translate-x-1 transition-all duration-300">
+                                <span class="inline-flex shrink-0 text-[#CED4DA] group-hover:text-[#001f3f] group-hover:translate-x-1 transition-all duration-300">
                                     <i class="fa-solid fa-chevron-right text-sm"></i>
                                 </span>
                             </div>
@@ -454,51 +453,51 @@
                     </div>
 
                     <!-- Trust Reassurance Box (Directly from online-offerten.ch) -->
-                    <div class="bg-white rounded-xl p-4 sm:p-5 flex flex-col gap-3 border border-[#E2E8F0] shadow-soft">
+                    <div class="bg-white rounded-xl p-4 sm:p-5 flex flex-col gap-3 border border-[#E6E8EC] shadow-soft">
                         <div class="flex items-center gap-3">
-                            <div class="w-9 h-9 rounded-full bg-[#1E3A5F] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                            <div class="w-9 h-9 rounded-full bg-[#001f3f] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                                 <i class="fa-solid fa-shield-check text-base"></i>
                             </div>
-                            <p class="text-xs sm:text-sm font-semibold text-[#1E3A5F] leading-snug">
+                            <p class="text-xs sm:text-sm font-semibold text-[#001f3f] leading-snug">
                                 Erhalten Sie kostenlos &amp; unverbindlich massgeschneiderte Offerten von geprüften Schweizer Fachkräften aus Ihrer Region.
                             </p>
                         </div>
-                        <div class="border-t border-slate-100 pt-3 flex flex-wrap items-center justify-between gap-3 text-xs text-[#475569]">
+                        <div class="border-t border-slate-100 pt-3 flex flex-wrap items-center justify-between gap-3 text-xs text-[#5A5F66]">
                             <div class="flex items-center gap-2">
-                                <i class="fa-solid fa-circle-check text-[#1E3A5F] text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-[#001f3f] text-sm"></i>
                                 <span class="font-medium">Kostenlos &amp; unverbindlich</span>
                             </div>
                             <div class="flex items-center gap-2">
-                                <i class="fa-solid fa-circle-check text-[#C92532] text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-[#E31E24] text-sm"></i>
                                 <span class="font-medium">Garantierte Arbeitsqualität</span>
                             </div>
                             <div class="flex items-center gap-2">
-                                <i class="fa-solid fa-circle-check text-[#1E3A5F] text-sm"></i>
+                                <i class="fa-solid fa-circle-check text-[#001f3f] text-sm"></i>
                                 <span class="font-medium">Geprüfte Fachfirmen</span>
                             </div>
-                            <a href="https://wa.me/41782158030" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[#1E3A5F] hover:text-[#C92532] font-bold text-xs hover:underline ml-auto">
-                                <i class="fa-brands fa-whatsapp text-[#16A34A] text-sm"></i> Schnellanfrage via WhatsApp
+                            <a href="https://wa.me/41782158030" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-[#001f3f] hover:text-[#E31E24] font-bold text-xs hover:underline ml-auto">
+                                <i class="fa-brands fa-whatsapp text-[#00AA44] text-sm"></i> Schnellanfrage via WhatsApp
                             </a>
                         </div>
                     </div>
 
                     <!-- Additional Google Rating & Phone Micro-bar -->
-                    <div class="mt-4 flex flex-wrap items-center justify-between gap-3 px-1 text-xs text-[#64748B]">
+                    <div class="mt-4 flex flex-wrap items-center justify-between gap-3 px-1 text-xs text-[#6C757D]">
                         <div class="flex items-center gap-2">
-                            <div class="flex items-center text-[#FBBF24] text-xs">
+                            <div class="flex items-center text-[#FBBC05] text-xs">
                                 <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
                             </div>
-                            <span class="font-bold text-[#1E3A5F]">4.6 / 5.0</span>
-                            <span class="text-[#CBD5E1]">·</span>
-                            <span class="text-[#64748B]">42 Google Bewertungen</span>
+                            <span class="font-bold text-[#001f3f]">4.6 / 5.0</span>
+                            <span class="text-[#CED4DA]">·</span>
+                            <span class="text-[#6C757D]">42 Google Bewertungen</span>
                         </div>
                         <div class="flex items-center gap-3">
-                            <a href="tel:+41782158030" class="text-[#1E3A5F] hover:text-[#C92532] font-semibold transition flex items-center gap-1.5">
-                                <i class="fa-solid fa-phone text-[#C92532]"></i> +41 78 215 80 30
+                            <a href="tel:+41782158030" class="text-[#001f3f] hover:text-[#E31E24] font-semibold transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-phone text-[#E31E24]"></i> +41 78 215 80 30
                             </a>
-                            <span class="text-[#CBD5E1]">•</span>
-                            <span class="flex items-center gap-1 text-[#475569]">
-                                <i class="fa-solid fa-location-dot text-[#1E3A5F]"></i> Biel/Bienne &amp; ganze Schweiz
+                            <span class="text-[#CED4DA]">•</span>
+                            <span class="flex items-center gap-1 text-[#5A5F66]">
+                                <i class="fa-solid fa-location-dot text-[#001f3f]"></i> Biel/Bienne &amp; ganze Schweiz
                             </span>
                         </div>
                     </div>
@@ -508,56 +507,56 @@
         </section>
 
         <!-- 4. TRUST STRIP: 4 PILLARS OF SWISSCLEANMOVE -->
-        <section class="bg-white border-b border-[#E2E8F0] py-8">
+        <section class="bg-white border-b border-[#E6E8EC] py-8">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                     <div class="space-y-1">
-                        <div class="w-10 h-10 bg-[#F1F5F9] text-[#C92532] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
+                        <div class="w-10 h-10 bg-[#F7F9FB] text-[#E31E24] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
                             <i class="fa-solid fa-award"></i>
                         </div>
-                        <h4 class="text-sm font-extrabold text-[#1E3A5F] font-heading">Garantierte Arbeitsqualität</h4>
-                        <p class="text-xs text-[#64748B]">Sorgfältige &amp; fachgerechte Ausführung vor Ort</p>
+                        <h4 class="text-sm font-extrabold text-[#001f3f] font-heading">Garantierte Arbeitsqualität</h4>
+                        <p class="text-xs text-[#6C757D]">Sorgfältige &amp; fachgerechte Ausführung vor Ort</p>
                     </div>
 
                     <div class="space-y-1">
-                        <div class="w-10 h-10 bg-[#F1F5F9] text-[#1E3A5F] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
+                        <div class="w-10 h-10 bg-[#F7F9FB] text-[#001f3f] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
                             <i class="fa-solid fa-tag"></i>
                         </div>
-                        <h4 class="text-sm font-extrabold text-[#1E3A5F] font-heading">Klare Fixpreis-Angebote</h4>
-                        <p class="text-xs text-[#64748B]">Transparente Preise ohne Überraschungen</p>
+                        <h4 class="text-sm font-extrabold text-[#001f3f] font-heading">Klare Fixpreis-Angebote</h4>
+                        <p class="text-xs text-[#6C757D]">Transparente Preise ohne Überraschungen</p>
                     </div>
 
                     <div class="space-y-1">
-                        <div class="w-10 h-10 bg-[#F1F5F9] text-[#1E3A5F] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
+                        <div class="w-10 h-10 bg-[#F7F9FB] text-[#001f3f] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
                             <i class="fa-solid fa-truck-fast"></i>
                         </div>
-                        <h4 class="text-sm font-extrabold text-[#1E3A5F] font-heading">Schweizweit flexibel</h4>
-                        <p class="text-xs text-[#64748B]">Schnelle Termine in 16 Kantonen</p>
+                        <h4 class="text-sm font-extrabold text-[#001f3f] font-heading">Schweizweit flexibel</h4>
+                        <p class="text-xs text-[#6C757D]">Schnelle Termine in 16 Kantonen</p>
                     </div>
 
                     <div class="space-y-1">
-                        <div class="w-10 h-10 bg-[#F1F5F9] text-[#1E3A5F] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
+                        <div class="w-10 h-10 bg-[#F7F9FB] text-[#001f3f] rounded-xl flex items-center justify-center mx-auto text-lg mb-2">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
-                        <h4 class="text-sm font-extrabold text-[#1E3A5F] font-heading">Voll versichert</h4>
-                        <p class="text-xs text-[#64748B]">Schweizer Betriebshaftpflicht & Schutz</p>
+                        <h4 class="text-sm font-extrabold text-[#001f3f] font-heading">Voll versichert</h4>
+                        <p class="text-xs text-[#6C757D]">Schweizer Betriebshaftpflicht & Schutz</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- 5. DEDICATED GOOGLE REVIEWS SECTION (VERIFIED REVIEWS FROM GOOGLE MAPS) -->
-        <section id="google-reviews" class="py-16 bg-[#F1F5F9] border-b border-[#E2E8F0]">
+        <section id="google-reviews" class="py-16 bg-[#F7F9FB] border-b border-[#E6E8EC]">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <!-- Google Reviews Header Card -->
-                <div class="bg-white border border-[#E2E8F0] rounded-3xl p-8 sm:p-10 shadow-card mb-10 text-[#1E3A5F]">
+                <div class="bg-white border border-[#E6E8EC] rounded-3xl p-8 sm:p-10 shadow-card mb-10 text-[#001f3f]">
                     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                         
                         <!-- Google Brand & Overall Score -->
                         <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
                             <!-- Google Logo Badge -->
-                            <div class="w-20 h-20 bg-[#F8FAFC] rounded-2xl border border-[#E2E8F0] flex items-center justify-center shadow-soft">
+                            <div class="w-20 h-20 bg-[#F8F9FA] rounded-2xl border border-[#E6E8EC] flex items-center justify-center shadow-soft">
                                 <svg viewBox="0 0 24 24" class="w-10 h-10" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/>
                                     <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
@@ -568,25 +567,25 @@
 
                             <div class="space-y-1">
                                 <div class="flex items-center justify-center sm:justify-start gap-2">
-                                    <span class="text-2xl font-black text-[#1E3A5F] font-heading">
+                                    <span class="text-2xl font-black text-[#001f3f] font-heading">
                                         <span class="text-[#4285F4]">G</span><span class="text-[#EA4335]">o</span><span class="text-[#FBBC05]">o</span><span class="text-[#4285F4]">g</span><span class="text-[#34A853]">l</span><span class="text-[#EA4335]">e</span> Reviews
                                     </span>
-                                    <span class="bg-[#1E3A5F] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">
+                                    <span class="bg-[#001f3f] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">
                                         Verifiziert
                                     </span>
                                 </div>
                                 <div class="flex items-center justify-center sm:justify-start gap-2">
-                                    <span class="text-3xl font-black text-[#1E3A5F] font-heading">4.6</span>
-                                    <div class="flex text-[#FBBF24] text-lg">
+                                    <span class="text-3xl font-black text-[#001f3f] font-heading">4.6</span>
+                                    <div class="flex text-[#FBBC05] text-lg">
                                         <i class="fa-solid fa-star"></i>
                                         <i class="fa-solid fa-star"></i>
                                         <i class="fa-solid fa-star"></i>
                                         <i class="fa-solid fa-star"></i>
                                         <i class="fa-solid fa-star-half-stroke"></i>
                                     </div>
-                                    <span class="text-xs text-[#64748B] font-medium">(42 echte Kundenbewertungen auf Google)</span>
+                                    <span class="text-xs text-[#6C757D] font-medium">(42 echte Kundenbewertungen auf Google)</span>
                                 </div>
-                                <p class="text-xs text-[#64748B]">
+                                <p class="text-xs text-[#6C757D]">
                                     Offizielles Google Unternehmensprofil von SwissCleanMove (Biel/Bienne)
                                 </p>
                             </div>
@@ -594,7 +593,7 @@
 
                         <!-- Write Review Button (Real link to SwissCleanMove Google Business Profile) -->
                         <div class="flex items-center gap-3">
-                            <a href="https://g.page/r/CaR3s0KCpz1O/review" target="_blank" rel="noopener noreferrer" class="bg-[#C92532] hover:bg-[#A51D28] text-white font-bold px-5 py-3 rounded-2xl text-xs transition shadow-md flex items-center gap-2 font-heading">
+                            <a href="https://g.page/r/CaR3s0KCpz1O/review" target="_blank" rel="noopener noreferrer" class="bg-[#E31E24] hover:bg-[#B91C1C] text-white font-bold px-5 py-3 rounded-2xl text-xs transition shadow-md flex items-center gap-2 font-heading">
                                 <i class="fa-solid fa-pen-to-square text-white"></i>
                                 <span>Bewertung auf Google schreiben</span>
                             </a>
@@ -607,22 +606,22 @@
                 <div class="grid md:grid-cols-3 gap-6">
                     
                     <!-- Review 1: Nazret Bahram -->
-                    <div class="bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-card transition flex flex-col justify-between relative group text-[#1E3A5F]">
+                    <div class="bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-card transition flex flex-col justify-between relative group text-[#001f3f]">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-full bg-[#1E3A5F] text-white flex items-center justify-center font-bold text-sm">
+                                    <div class="w-10 h-10 rounded-full bg-[#001f3f] text-white flex items-center justify-center font-bold text-sm">
                                         N
                                     </div>
                                     <div>
-                                        <h4 class="text-sm font-bold text-[#1E3A5F] font-heading">Nazret Bahram</h4>
-                                        <span class="text-[11px] text-[#64748B]">Vor kurzem · Verifizierter Kunde</span>
+                                        <h4 class="text-sm font-bold text-[#001f3f] font-heading">Nazret Bahram</h4>
+                                        <span class="text-[11px] text-[#6C757D]">Vor kurzem · Verifizierter Kunde</span>
                                     </div>
                                 </div>
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="h-4 opacity-70">
                             </div>
 
-                            <div class="flex text-[#FBBF24] text-xs">
+                            <div class="flex text-[#FBBC05] text-xs">
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
@@ -630,34 +629,34 @@
                                 <i class="fa-solid fa-star"></i>
                             </div>
 
-                            <p class="text-xs text-[#475569] leading-relaxed italic">
+                            <p class="text-xs text-[#5A5F66] leading-relaxed italic">
                                 "Ausgezeichnete Erfahrung mit SwissCleanMove. Schnelle Kommunikation, pünktliches Team und sehr sorgfältige Arbeit. Die Wohnung wurde perfekt gereinigt mit Schlüsselübergabe-Garantie. Vielen Dank an das gesamte Team."
                             </p>
                         </div>
 
-                        <div class="pt-4 mt-4 border-t border-[#E2E8F0] flex items-center justify-between text-[11px] text-[#64748B]">
-                            <span class="text-[#1E3A5F] font-semibold"><i class="fa-solid fa-circle-check text-[#C92532]"></i> Sorgfältige Wohnungsübergabe</span>
+                        <div class="pt-4 mt-4 border-t border-[#E6E8EC] flex items-center justify-between text-[11px] text-[#6C757D]">
+                            <span class="text-[#001f3f] font-semibold"><i class="fa-solid fa-circle-check text-[#E31E24]"></i> Sorgfältige Wohnungsübergabe</span>
                             <span>Google Maps</span>
                         </div>
                     </div>
 
                     <!-- Review 2: Boran Aris -->
-                    <div class="bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-card transition flex flex-col justify-between relative group text-[#1E3A5F]">
+                    <div class="bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-card transition flex flex-col justify-between relative group text-[#001f3f]">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-full bg-[#1E3A5F] text-white flex items-center justify-center font-bold text-sm">
+                                    <div class="w-10 h-10 rounded-full bg-[#001f3f] text-white flex items-center justify-center font-bold text-sm">
                                         B
                                     </div>
                                     <div>
-                                        <h4 class="text-sm font-bold text-[#1E3A5F] font-heading">Boran Aris</h4>
-                                        <span class="text-[11px] text-[#64748B]">Verifizierter Kunde</span>
+                                        <h4 class="text-sm font-bold text-[#001f3f] font-heading">Boran Aris</h4>
+                                        <span class="text-[11px] text-[#6C757D]">Verifizierter Kunde</span>
                                     </div>
                                 </div>
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="h-4 opacity-70">
                             </div>
 
-                            <div class="flex text-[#FBBF24] text-xs">
+                            <div class="flex text-[#FBBC05] text-xs">
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
@@ -665,34 +664,34 @@
                                 <i class="fa-solid fa-star"></i>
                             </div>
 
-                            <p class="text-xs text-[#475569] leading-relaxed italic">
+                            <p class="text-xs text-[#5A5F66] leading-relaxed italic">
                                 "Nichts zu beanstanden, die Arbeit ist einwandfrei. Ich empfehle zu 100%."
                             </p>
                         </div>
 
-                        <div class="pt-4 mt-4 border-t border-[#E2E8F0] flex items-center justify-between text-[11px] text-[#64748B]">
-                            <span class="text-[#1E3A5F] font-semibold"><i class="fa-solid fa-circle-check text-[#1E3A5F]"></i> Einwandfreie Ausführung</span>
+                        <div class="pt-4 mt-4 border-t border-[#E6E8EC] flex items-center justify-between text-[11px] text-[#6C757D]">
+                            <span class="text-[#001f3f] font-semibold"><i class="fa-solid fa-circle-check text-[#001f3f]"></i> Einwandfreie Ausführung</span>
                             <span>Google Maps</span>
                         </div>
                     </div>
 
                     <!-- Review 3: Pedro All -->
-                    <div class="bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-card transition flex flex-col justify-between relative group text-[#1E3A5F]">
+                    <div class="bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-card transition flex flex-col justify-between relative group text-[#001f3f]">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-full bg-[#1E3A5F] text-white flex items-center justify-center font-bold text-sm">
+                                    <div class="w-10 h-10 rounded-full bg-[#001f3f] text-white flex items-center justify-center font-bold text-sm">
                                         P
                                     </div>
                                     <div>
-                                        <h4 class="text-sm font-bold text-[#1E3A5F] font-heading">Pedro All</h4>
-                                        <span class="text-[11px] text-[#64748B]">Verifizierter Kunde</span>
+                                        <h4 class="text-sm font-bold text-[#001f3f] font-heading">Pedro All</h4>
+                                        <span class="text-[11px] text-[#6C757D]">Verifizierter Kunde</span>
                                     </div>
                                 </div>
                                 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="h-4 opacity-70">
                             </div>
 
-                            <div class="flex text-[#FBBF24] text-xs">
+                            <div class="flex text-[#FBBC05] text-xs">
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
@@ -700,13 +699,13 @@
                                 <i class="fa-solid fa-star"></i>
                             </div>
 
-                            <p class="text-xs text-[#475569] leading-relaxed italic">
+                            <p class="text-xs text-[#5A5F66] leading-relaxed italic">
                                 "Perfekter Reinigungsservice beim Umzug, tadellos — alles ist sauber. Das Team ist sehr freundlich und professionell. Ich werde nicht zögern, wieder anzurufen. Vielen Dank!"
                             </p>
                         </div>
 
-                        <div class="pt-4 mt-4 border-t border-[#E2E8F0] flex items-center justify-between text-[11px] text-[#64748B]">
-                            <span class="text-[#1E3A5F] font-semibold"><i class="fa-solid fa-circle-check text-[#1E3A5F]"></i> Umzugsreinigung Tadellos</span>
+                        <div class="pt-4 mt-4 border-t border-[#E6E8EC] flex items-center justify-between text-[11px] text-[#6C757D]">
+                            <span class="text-[#001f3f] font-semibold"><i class="fa-solid fa-circle-check text-[#001f3f]"></i> Umzugsreinigung Tadellos</span>
                             <span>Google Maps</span>
                         </div>
                     </div>
@@ -716,26 +715,26 @@
         </section>
 
         <!-- 6. ACTUAL CORE SERVICES LIST (FROM ACTUAL WEBSITE DATA) -->
-        <section id="services" class="py-16 bg-white border-b border-[#E2E8F0]">
+        <section id="services" class="py-16 bg-white border-b border-[#E6E8EC]">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
-                    <span class="text-xs font-black text-[#C92532] uppercase tracking-widest font-heading">Offizieller Leistungskatalog</span>
-                    <h2 class="text-3xl font-black text-[#1E3A5F] font-heading">Wofür benötigen Sie eine Offerte?</h2>
-                    <p class="text-[#64748B] text-sm">Klicken Sie direkt auf eine Dienstleistung, um zum passenden Offert-Formular zu gelangen.</p>
+                    <span class="text-xs font-black text-[#E31E24] uppercase tracking-widest font-heading">Offizieller Leistungskatalog</span>
+                    <h2 class="text-3xl font-black text-[#001f3f] font-heading">Wofür benötigen Sie eine Offerte?</h2>
+                    <p class="text-[#6C757D] text-sm">Klicken Sie direkt auf eine Dienstleistung, um zum passenden Offert-Formular zu gelangen.</p>
                 </div>
 
                 <!-- Interactive Category Filter Tabs -->
                 <div class="flex flex-wrap items-center justify-center gap-2 mb-10">
-                    <button type="button" onclick="filterServicesCatalog('all', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#1E3A5F] text-white transition shadow-sm">
+                    <button type="button" onclick="filterServicesCatalog('all', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#001f3f] text-white transition shadow-sm">
                         Alle Dienstleistungen (6)
                     </button>
-                    <button type="button" onclick="filterServicesCatalog('cleaning', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#1E3A5F] transition">
+                    <button type="button" onclick="filterServicesCatalog('cleaning', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F7F9FB] hover:bg-[#E6E8EC] text-[#001f3f] transition">
                         Reinigung & Abgabe (2)
                     </button>
-                    <button type="button" onclick="filterServicesCatalog('moving', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#1E3A5F] transition">
+                    <button type="button" onclick="filterServicesCatalog('moving', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F7F9FB] hover:bg-[#E6E8EC] text-[#001f3f] transition">
                         Umzug & Kombi (2)
                     </button>
-                    <button type="button" onclick="filterServicesCatalog('facility', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#1E3A5F] transition">
+                    <button type="button" onclick="filterServicesCatalog('facility', this)" class="catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F7F9FB] hover:bg-[#E6E8EC] text-[#001f3f] transition">
                         Liegenschaft & Entsorgung (2)
                     </button>
                 </div>
@@ -743,141 +742,141 @@
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="servicesCatalogGrid">
                     
                     <!-- 1. Reinigung (house-cleaning) -->
-                    <div data-category="cleaning" onclick="redirectToForm('cleaning')" class="service-catalog-card cursor-pointer group bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div data-category="cleaning" onclick="redirectToForm('cleaning')" class="service-catalog-card cursor-pointer group bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                         <div>
-                            <div class="w-12 h-12 bg-[#F1F5F9] text-[#1E3A5F] group-hover:scale-110 group-hover:bg-[#1E3A5F] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
+                            <div class="w-12 h-12 bg-[#F7F9FB] text-[#001f3f] group-hover:scale-110 group-hover:bg-[#001f3f] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
                                 <i class="fa-solid fa-broom"></i>
                             </div>
-                            <span class="text-[10px] font-bold bg-[#FEF2F2] text-[#C92532] px-2.5 py-1 rounded-full uppercase border border-[#FECACA]">Sorgfältige Arbeit</span>
-                            <h3 class="text-xl font-extrabold text-[#1E3A5F] font-heading mt-2.5 group-hover:text-[#C92532] transition-colors">Reinigung</h3>
-                            <p class="text-xs text-[#64748B] mt-2 leading-relaxed">
+                            <span class="text-[10px] font-bold bg-[#FFE9EA] text-[#E31E24] px-2.5 py-1 rounded-full uppercase border border-[#F8B4B6]">Sorgfältige Arbeit</span>
+                            <h3 class="text-xl font-extrabold text-[#001f3f] font-heading mt-2.5 group-hover:text-[#E31E24] transition-colors">Reinigung</h3>
+                            <p class="text-xs text-[#6C757D] mt-2 leading-relaxed">
                                 Umzugsreinigung & Endreinigung für Wohnungen & Häuser mit persönlicher Übergabebegleitung vor Ort.
                             </p>
-                            <ul class="mt-4 space-y-2 text-xs text-[#475569] border-t border-slate-100 pt-3 font-medium">
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#C92532]"></i> Begleitung bei der Wohnungsübergabe</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Gründliche Ausführung mit Qualitätsversprechen</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Küche, Sanitär, Fenster & Lamellen</li>
+                            <ul class="mt-4 space-y-2 text-xs text-[#5A5F66] border-t border-slate-100 pt-3 font-medium">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#E31E24]"></i> Begleitung bei der Wohnungsübergabe</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Gründliche Ausführung mit Qualitätsversprechen</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Küche, Sanitär, Fenster & Lamellen</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="event.stopPropagation(); redirectToForm('cleaning')" class="mt-6 w-full bg-[#C92532] hover:bg-[#A51D28] text-white font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2 shadow-sm">
+                        <button type="button" onclick="event.stopPropagation(); redirectToForm('cleaning')" class="mt-6 w-full bg-[#E31E24] hover:bg-[#B91C1C] text-white font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2 shadow-sm">
                             <span>Reinigungsofferte anfordern</span>
                             <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                         </button>
                     </div>
 
                     <!-- 2. Umzug & Transport (relocation) -->
-                    <div data-category="moving" onclick="redirectToForm('moving')" class="service-catalog-card cursor-pointer group bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div data-category="moving" onclick="redirectToForm('moving')" class="service-catalog-card cursor-pointer group bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                         <div>
-                            <div class="w-12 h-12 bg-[#F1F5F9] text-[#1E3A5F] group-hover:scale-110 group-hover:bg-[#1E3A5F] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
+                            <div class="w-12 h-12 bg-[#F7F9FB] text-[#001f3f] group-hover:scale-110 group-hover:bg-[#001f3f] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
                                 <i class="fa-solid fa-truck"></i>
                             </div>
-                            <span class="text-[10px] font-bold bg-[#F1F5F9] text-[#1E3A5F] px-2.5 py-1 rounded-full uppercase border border-[#CBD5E1]">Sicher & Pünktlich</span>
-                            <h3 class="text-xl font-extrabold text-[#1E3A5F] font-heading mt-2.5 group-hover:text-[#C92532] transition-colors">Umzug & Transport</h3>
-                            <p class="text-xs text-[#64748B] mt-2 leading-relaxed">
+                            <span class="text-[10px] font-bold bg-[#F7F9FB] text-[#001f3f] px-2.5 py-1 rounded-full uppercase border border-[#CED4DA]">Sicher & Pünktlich</span>
+                            <h3 class="text-xl font-extrabold text-[#001f3f] font-heading mt-2.5 group-hover:text-[#E31E24] transition-colors">Umzug & Transport</h3>
+                            <p class="text-xs text-[#6C757D] mt-2 leading-relaxed">
                                 Professionelle Privatumzüge, Firmenumzüge und Möbeltransporte in Biel/Bienne und der gesamten Schweiz.
                             </p>
-                            <ul class="mt-4 space-y-2 text-xs text-[#475569] border-t border-slate-100 pt-3 font-medium">
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> 2 bis 4 Mann Umzugsteams mit LKW</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> De-/Montage von Schränken & Betten</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Schweizer Transportversicherung inklusive</li>
+                            <ul class="mt-4 space-y-2 text-xs text-[#5A5F66] border-t border-slate-100 pt-3 font-medium">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> 2 bis 4 Mann Umzugsteams mit LKW</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> De-/Montage von Schränken & Betten</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Schweizer Transportversicherung inklusive</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="event.stopPropagation(); redirectToForm('moving')" class="mt-6 w-full bg-[#C92532] hover:bg-[#A51D28] text-white font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2 shadow-sm">
+                        <button type="button" onclick="event.stopPropagation(); redirectToForm('moving')" class="mt-6 w-full bg-[#E31E24] hover:bg-[#B91C1C] text-white font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2 shadow-sm">
                             <span>Umzugsofferte anfordern</span>
                             <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                         </button>
                     </div>
 
                     <!-- 3. Kombi-Angebot (Umzug & Reinigung) -->
-                    <div data-category="moving" onclick="redirectToForm('combo')" class="service-catalog-card cursor-pointer group bg-gradient-to-b from-[#FEF2F2]/60 via-white to-white border-2 border-[#C92532] hover:border-[#A51D28] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between relative">
-                        <div class="absolute -top-3 right-6 bg-[#C92532] text-white text-[10px] font-black uppercase px-3 py-1 rounded-full tracking-wider shadow-sm">
+                    <div data-category="moving" onclick="redirectToForm('combo')" class="service-catalog-card cursor-pointer group bg-gradient-to-b from-[#FFE9EA]/60 via-white to-white border-2 border-[#E31E24] hover:border-[#B91C1C] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between relative">
+                        <div class="absolute -top-3 right-6 bg-[#E31E24] text-white text-[10px] font-black uppercase px-3 py-1 rounded-full tracking-wider shadow-sm">
                             Bestseller -25%
                         </div>
                         <div>
-                            <div class="w-12 h-12 bg-[#1E3A5F] text-white group-hover:scale-110 group-hover:bg-[#C92532] rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
+                            <div class="w-12 h-12 bg-[#001f3f] text-white group-hover:scale-110 group-hover:bg-[#E31E24] rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
                                 <i class="fa-solid fa-truck-ramp-box"></i>
                             </div>
-                            <span class="text-[10px] font-bold bg-[#1E3A5F] text-white px-2.5 py-1 rounded-full uppercase">Kombi-Ersparnis</span>
-                            <h3 class="text-xl font-extrabold text-[#1E3A5F] font-heading mt-2.5 group-hover:text-[#C92532] transition-colors">Kombi (Umzug & Reinigung)</h3>
-                            <p class="text-xs text-[#64748B] mt-2 leading-relaxed">
+                            <span class="text-[10px] font-bold bg-[#001f3f] text-white px-2.5 py-1 rounded-full uppercase">Kombi-Ersparnis</span>
+                            <h3 class="text-xl font-extrabold text-[#001f3f] font-heading mt-2.5 group-hover:text-[#E31E24] transition-colors">Kombi (Umzug & Reinigung)</h3>
+                            <p class="text-xs text-[#6C757D] mt-2 leading-relaxed">
                                 Umzug und Endreinigung in geprüfter Qualität perfekt aufeinander abgestimmt – stressfrei aus einer Hand.
                             </p>
-                            <ul class="mt-4 space-y-2 text-xs text-[#475569] border-t border-slate-200 pt-3 font-medium">
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#C92532]"></i> Bis zu 25% Kombi-Ersparnis</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#1E3A5F]"></i> Nahtloser Übergang von Auszug zu Abgabe</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#C92532]"></i> Garantierte Qualität bei jedem Schritt</li>
+                            <ul class="mt-4 space-y-2 text-xs text-[#5A5F66] border-t border-slate-200 pt-3 font-medium">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#E31E24]"></i> Bis zu 25% Kombi-Ersparnis</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#001f3f]"></i> Nahtloser Übergang von Auszug zu Abgabe</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#E31E24]"></i> Garantierte Qualität bei jedem Schritt</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="event.stopPropagation(); redirectToForm('combo')" class="mt-6 w-full bg-[#C92532] hover:bg-[#A51D28] text-white font-black py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2 shadow-md">
+                        <button type="button" onclick="event.stopPropagation(); redirectToForm('combo')" class="mt-6 w-full bg-[#E31E24] hover:bg-[#B91C1C] text-white font-black py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2 shadow-md">
                             <span>Kombi-Offerte anfordern</span>
                             <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                         </button>
                     </div>
 
                     <!-- 4. Entsorgung & Räumung (disposal) -->
-                    <div data-category="facility" onclick="redirectToForm('disposal')" class="service-catalog-card cursor-pointer group bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div data-category="facility" onclick="redirectToForm('disposal')" class="service-catalog-card cursor-pointer group bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                         <div>
-                            <div class="w-12 h-12 bg-[#F1F5F9] text-[#1E3A5F] group-hover:scale-110 group-hover:bg-[#1E3A5F] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
+                            <div class="w-12 h-12 bg-[#F7F9FB] text-[#001f3f] group-hover:scale-110 group-hover:bg-[#001f3f] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
                                 <i class="fa-solid fa-trash-can"></i>
                             </div>
-                            <span class="text-[10px] font-bold bg-[#F1F5F9] text-[#1E3A5F] px-2.5 py-1 rounded-full uppercase border border-[#CBD5E1]">Umweltgerecht</span>
-                            <h3 class="text-xl font-extrabold text-[#1E3A5F] font-heading mt-2.5 group-hover:text-[#C92532] transition-colors">Entsorgung & Räumung</h3>
-                            <p class="text-xs text-[#64748B] mt-2 leading-relaxed">
+                            <span class="text-[10px] font-bold bg-[#F7F9FB] text-[#001f3f] px-2.5 py-1 rounded-full uppercase border border-[#CED4DA]">Umweltgerecht</span>
+                            <h3 class="text-xl font-extrabold text-[#001f3f] font-heading mt-2.5 group-hover:text-[#E31E24] transition-colors">Entsorgung & Räumung</h3>
+                            <p class="text-xs text-[#6C757D] mt-2 leading-relaxed">
                                 Fachgerechte Möbelentsorgung, Sperrgut, Keller-, Estrich- und Wohnungsräumungen mit besenreiner Übergabe.
                             </p>
-                            <ul class="mt-4 space-y-2 text-xs text-[#475569] border-t border-slate-100 pt-3 font-medium">
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Entsorgung nach Schweizer Umweltnormen</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Besenreine Räumung von Kellern & Dachböden</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Faire Verrechnung nach m³ oder Festpreis</li>
+                            <ul class="mt-4 space-y-2 text-xs text-[#5A5F66] border-t border-slate-100 pt-3 font-medium">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Entsorgung nach Schweizer Umweltnormen</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Besenreine Räumung von Kellern & Dachböden</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Faire Verrechnung nach m³ oder Festpreis</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="event.stopPropagation(); redirectToForm('disposal')" class="mt-6 w-full border-2 border-[#1E3A5F] group-hover:border-[#C92532] group-hover:bg-[#C92532] group-hover:text-white text-[#1E3A5F] font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2">
+                        <button type="button" onclick="event.stopPropagation(); redirectToForm('disposal')" class="mt-6 w-full border-2 border-[#001f3f] group-hover:border-[#E31E24] group-hover:bg-[#E31E24] group-hover:text-white text-[#001f3f] font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2">
                             <span>Entsorgung anfragen</span>
                             <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                         </button>
                     </div>
 
                     <!-- 5. Hauswartung & Gebäudeunterhalt (facilityServices) -->
-                    <div data-category="facility" onclick="redirectToForm('facility')" class="service-catalog-card cursor-pointer group bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div data-category="facility" onclick="redirectToForm('facility')" class="service-catalog-card cursor-pointer group bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                         <div>
-                            <div class="w-12 h-12 bg-[#F1F5F9] text-[#1E3A5F] group-hover:scale-110 group-hover:bg-[#1E3A5F] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
+                            <div class="w-12 h-12 bg-[#F7F9FB] text-[#001f3f] group-hover:scale-110 group-hover:bg-[#001f3f] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
                                 <i class="fa-solid fa-building"></i>
                             </div>
-                            <span class="text-[10px] font-bold bg-[#F1F5F9] text-[#1E3A5F] px-2.5 py-1 rounded-full uppercase border border-[#CBD5E1]">Liegenschaftsservice</span>
-                            <h3 class="text-xl font-extrabold text-[#1E3A5F] font-heading mt-2.5 group-hover:text-[#C92532] transition-colors">Hauswartung & Gebäudeunterhalt</h3>
-                            <p class="text-xs text-[#64748B] mt-2 leading-relaxed">
+                            <span class="text-[10px] font-bold bg-[#F7F9FB] text-[#001f3f] px-2.5 py-1 rounded-full uppercase border border-[#CED4DA]">Liegenschaftsservice</span>
+                            <h3 class="text-xl font-extrabold text-[#001f3f] font-heading mt-2.5 group-hover:text-[#E31E24] transition-colors">Hauswartung & Gebäudeunterhalt</h3>
+                            <p class="text-xs text-[#6C757D] mt-2 leading-relaxed">
                                 Zuverlässige Liegenschaftsbetreuung, regelmässige Treppenhausreinigung und technischer Unterhalt für Immobilien.
                             </p>
-                            <ul class="mt-4 space-y-2 text-xs text-[#475569] border-t border-slate-100 pt-3 font-medium">
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Regelmässige Treppenhausreinigung</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Technischer Unterhalt & Pikett-Service</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Gartenpflege & Umgebungsarbeiten</li>
+                            <ul class="mt-4 space-y-2 text-xs text-[#5A5F66] border-t border-slate-100 pt-3 font-medium">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Regelmässige Treppenhausreinigung</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Technischer Unterhalt & Pikett-Service</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Gartenpflege & Umgebungsarbeiten</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="event.stopPropagation(); redirectToForm('facility')" class="mt-6 w-full border-2 border-[#1E3A5F] group-hover:border-[#C92532] group-hover:bg-[#C92532] group-hover:text-white text-[#1E3A5F] font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2">
+                        <button type="button" onclick="event.stopPropagation(); redirectToForm('facility')" class="mt-6 w-full border-2 border-[#001f3f] group-hover:border-[#E31E24] group-hover:bg-[#E31E24] group-hover:text-white text-[#001f3f] font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2">
                             <span>Hauswartung anfragen</span>
                             <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                         </button>
                     </div>
 
                     <!-- 6. Haushaltshilfe (householdHelping) -->
-                    <div data-category="cleaning" onclick="redirectToForm('household')" class="service-catalog-card cursor-pointer group bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div data-category="cleaning" onclick="redirectToForm('household')" class="service-catalog-card cursor-pointer group bg-white border border-[#E6E8EC] hover:border-[#001f3f] rounded-3xl p-7 shadow-soft hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
                         <div>
-                            <div class="w-12 h-12 bg-[#F1F5F9] text-[#1E3A5F] group-hover:scale-110 group-hover:bg-[#1E3A5F] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
+                            <div class="w-12 h-12 bg-[#F7F9FB] text-[#001f3f] group-hover:scale-110 group-hover:bg-[#001f3f] group-hover:text-white rounded-2xl flex items-center justify-center text-xl mb-4 font-black transition-all">
                                 <i class="fa-solid fa-house-user"></i>
                             </div>
-                            <span class="text-[10px] font-bold bg-[#F1F5F9] text-[#1E3A5F] px-2.5 py-1 rounded-full uppercase border border-[#CBD5E1]">Privathaushalte</span>
-                            <h3 class="text-xl font-extrabold text-[#1E3A5F] font-heading mt-2.5 group-hover:text-[#C92532] transition-colors">Haushaltshilfe</h3>
-                            <p class="text-xs text-[#64748B] mt-2 leading-relaxed">
+                            <span class="text-[10px] font-bold bg-[#F7F9FB] text-[#001f3f] px-2.5 py-1 rounded-full uppercase border border-[#CED4DA]">Privathaushalte</span>
+                            <h3 class="text-xl font-extrabold text-[#001f3f] font-heading mt-2.5 group-hover:text-[#E31E24] transition-colors">Haushaltshilfe</h3>
+                            <p class="text-xs text-[#6C757D] mt-2 leading-relaxed">
                                 Regelmässige Wohnungsreinigung, Bügelservice und Unterstützung im Alltag mit festen, vertrauenswürdigen Fachkräften.
                             </p>
-                            <ul class="mt-4 space-y-2 text-xs text-[#475569] border-t border-slate-100 pt-3 font-medium">
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Wöchentlicher oder 14-täglicher Rhythmus</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Vertrauensvolle, feste Reinigungskraft</li>
-                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#1E3A5F]"></i> Vollständig legal & versichert</li>
+                            <ul class="mt-4 space-y-2 text-xs text-[#5A5F66] border-t border-slate-100 pt-3 font-medium">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Wöchentlicher oder 14-täglicher Rhythmus</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Vertrauensvolle, feste Reinigungskraft</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#001f3f]"></i> Vollständig legal & versichert</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="event.stopPropagation(); redirectToForm('household')" class="mt-6 w-full border-2 border-[#1E3A5F] group-hover:border-[#C92532] group-hover:bg-[#C92532] group-hover:text-white text-[#1E3A5F] font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2">
+                        <button type="button" onclick="event.stopPropagation(); redirectToForm('household')" class="mt-6 w-full border-2 border-[#001f3f] group-hover:border-[#E31E24] group-hover:bg-[#E31E24] group-hover:text-white text-[#001f3f] font-bold py-3.5 rounded-xl text-xs transition font-heading flex items-center justify-center gap-2">
                             <span>Haushaltshilfe anfragen</span>
                             <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
                         </button>
@@ -886,24 +885,24 @@
                 </div>
 
                 <!-- Individual Inquiry / Contact Us CTA (Matching Main Page) -->
-                <div class="mt-8 bg-[#F8FAFC] border border-[#E2E8F0] rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-soft">
+                <div class="mt-8 bg-[#F8F9FA] border border-[#E6E8EC] rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-soft">
                     <div class="flex items-center gap-4 text-center md:text-left flex-col sm:flex-row">
-                        <div class="w-14 h-14 bg-white border border-[#E2E8F0] text-[#1E3A5F] rounded-2xl flex items-center justify-center text-2xl flex-shrink-0 shadow-xs">
-                            <i class="fa-regular fa-comment-dots text-[#C92532]"></i>
+                        <div class="w-14 h-14 bg-white border border-[#E6E8EC] text-[#001f3f] rounded-2xl flex items-center justify-center text-2xl flex-shrink-0 shadow-xs">
+                            <i class="fa-regular fa-comment-dots text-[#E31E24]"></i>
                         </div>
                         <div>
-                            <h3 class="text-lg font-extrabold text-[#1E3A5F] font-heading">Individuelle Anfrage</h3>
-                            <p class="text-xs sm:text-sm text-[#64748B] mt-1">
+                            <h3 class="text-lg font-extrabold text-[#001f3f] font-heading">Individuelle Anfrage</h3>
+                            <p class="text-xs sm:text-sm text-[#6C757D] mt-1">
                                 Direkte Nachricht, Spezialwünsche oder persönliche Fragen ohne Formular
                             </p>
                         </div>
                     </div>
                     <div class="flex flex-col items-center md:items-end gap-2 flex-shrink-0 w-full md:w-auto">
-                        <button type="button" onclick="redirectToPage('contact')" class="w-full md:w-auto bg-[#C92532] hover:bg-[#A51D28] text-white font-bold px-8 py-3.5 rounded-xl text-sm transition font-heading flex items-center justify-center gap-2 shadow-md hover:shadow-glow-red">
+                        <button type="button" onclick="redirectToPage('contact')" class="w-full md:w-auto bg-[#E31E24] hover:bg-[#B91C1C] text-white font-bold px-8 py-3.5 rounded-xl text-sm transition font-heading flex items-center justify-center gap-2 shadow-md hover:shadow-glow-red">
                             <span>Kontaktieren</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </button>
-                        <a href="https://www.swisscleanmove.ch/de/contact" onclick="event.preventDefault(); redirectToPage('contact')" class="text-xs font-bold text-[#64748B] hover:text-[#C92532] transition hover:underline">
+                        <a href="https://www.swisscleanmove.ch/de/contact" onclick="event.preventDefault(); redirectToPage('contact')" class="text-xs font-bold text-[#6C757D] hover:text-[#E31E24] transition hover:underline">
                             Persönliche Beratung &amp; Kontakt
                         </a>
                     </div>
@@ -912,39 +911,39 @@
         </section>
 
         <!-- 7. LIVE INTERACTIVE RICHTPREIS CALCULATOR -->
-        <section id="calculator" class="py-16 bg-[#F1F5F9] border-b border-[#E2E8F0]">
+        <section id="calculator" class="py-16 bg-[#F7F9FB] border-b border-[#E6E8EC]">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
-                    <span class="text-xs font-black text-[#C92532] uppercase tracking-widest font-heading">Sofort-Orientierung</span>
-                    <h2 class="text-3xl font-black text-[#1E3A5F] font-heading">Interaktiver Preis-Rechner für die Schweiz</h2>
-                    <p class="text-[#64748B] text-sm">Ermitteln Sie in wenigen Klicks einen realistischen Richtwert für alle unsere Dienstleistungen.</p>
+                    <span class="text-xs font-black text-[#E31E24] uppercase tracking-widest font-heading">Sofort-Orientierung</span>
+                    <h2 class="text-3xl font-black text-[#001f3f] font-heading">Interaktiver Preis-Rechner für die Schweiz</h2>
+                    <p class="text-[#6C757D] text-sm">Ermitteln Sie in wenigen Klicks einen realistischen Richtwert für alle unsere Dienstleistungen.</p>
                 </div>
 
-                <div class="bg-white border border-[#E2E8F0] rounded-3xl p-6 sm:p-10 shadow-card grid md:grid-cols-12 gap-8 items-center">
+                <div class="bg-white border border-[#E6E8EC] rounded-3xl p-6 sm:p-10 shadow-card grid md:grid-cols-12 gap-8 items-center">
                     
                     <!-- Controls Left -->
                     <div class="md:col-span-7 space-y-6">
                         
                         <!-- Category Switcher (All 6 Services) -->
                         <div>
-                            <label class="block text-xs font-bold text-[#1E3A5F] uppercase tracking-wider mb-2 font-heading">Dienstleistungs-Typ:</label>
+                            <label class="block text-xs font-bold text-[#001f3f] uppercase tracking-wider mb-2 font-heading">Dienstleistungs-Typ:</label>
                             <div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="calcTypeGroup">
-                                <button type="button" onclick="setCalcCategory('reinigung')" id="calcBtnReinigung" class="py-2.5 px-3 rounded-xl text-xs font-extrabold border-2 border-[#1E3A5F] bg-[#1E3A5F] text-white font-heading transition">
+                                <button type="button" onclick="setCalcCategory('reinigung')" id="calcBtnReinigung" class="py-2.5 px-3 rounded-xl text-xs font-extrabold border-2 border-[#001f3f] bg-[#001f3f] text-white font-heading transition">
                                     Umzugsreinigung
                                 </button>
-                                <button type="button" onclick="setCalcCategory('umzug')" id="calcBtnUmzug" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E2E8F0] text-[#475569] hover:border-[#1E3A5F] font-heading transition">
+                                <button type="button" onclick="setCalcCategory('umzug')" id="calcBtnUmzug" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E6E8EC] text-[#5A5F66] hover:border-[#001f3f] font-heading transition">
                                     Umzug &amp; Transport
                                 </button>
-                                <button type="button" onclick="setCalcCategory('kombi')" id="calcBtnKombi" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E2E8F0] text-[#475569] hover:border-[#1E3A5F] font-heading transition">
+                                <button type="button" onclick="setCalcCategory('kombi')" id="calcBtnKombi" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E6E8EC] text-[#5A5F66] hover:border-[#001f3f] font-heading transition">
                                     Kombi (Rabatt)
                                 </button>
-                                <button type="button" onclick="setCalcCategory('entsorgung')" id="calcBtnEntsorgung" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E2E8F0] text-[#475569] hover:border-[#1E3A5F] font-heading transition">
+                                <button type="button" onclick="setCalcCategory('entsorgung')" id="calcBtnEntsorgung" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E6E8EC] text-[#5A5F66] hover:border-[#001f3f] font-heading transition">
                                     Entsorgung &amp; Räumung
                                 </button>
-                                <button type="button" onclick="setCalcCategory('hauswartung')" id="calcBtnHauswartung" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E2E8F0] text-[#475569] hover:border-[#1E3A5F] font-heading transition">
+                                <button type="button" onclick="setCalcCategory('hauswartung')" id="calcBtnHauswartung" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E6E8EC] text-[#5A5F66] hover:border-[#001f3f] font-heading transition">
                                     Hauswartung
                                 </button>
-                                <button type="button" onclick="setCalcCategory('haushalt')" id="calcBtnHaushalt" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E2E8F0] text-[#475569] hover:border-[#1E3A5F] font-heading transition">
+                                <button type="button" onclick="setCalcCategory('haushalt')" id="calcBtnHaushalt" class="py-2.5 px-3 rounded-xl text-xs font-bold border-2 border-[#E6E8EC] text-[#5A5F66] hover:border-[#001f3f] font-heading transition">
                                     Haushaltshilfe
                                 </button>
                             </div>
@@ -953,8 +952,8 @@
                         <!-- Dynamic Slider 1 -->
                         <div>
                             <div class="flex justify-between items-center mb-2">
-                                <label class="text-xs font-bold text-[#1E3A5F] uppercase tracking-wider font-heading" id="calcSlider1Title">Zimmeranzahl:</label>
-                                <span class="text-sm font-black text-[#1E3A5F] font-heading" id="calcRoomLabel">3.5 Zimmer</span>
+                                <label class="text-xs font-bold text-[#001f3f] uppercase tracking-wider font-heading" id="calcSlider1Title">Zimmeranzahl:</label>
+                                <span class="text-sm font-black text-[#001f3f] font-heading" id="calcRoomLabel">3.5 Zimmer</span>
                             </div>
                             <input type="range" id="calcRoomRange" min="1" max="6" step="0.5" value="3.5" class="range-slider w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer" oninput="recalculateEstimate()">
                             <div class="flex justify-between text-[10px] text-slate-400 font-bold mt-1" id="calcSlider1Ticks">
@@ -969,8 +968,8 @@
                         <!-- Dynamic Slider 2 -->
                         <div>
                             <div class="flex justify-between items-center mb-2">
-                                <label class="text-xs font-bold text-[#1E3A5F] uppercase tracking-wider font-heading" id="calcSlider2Title">Wohnfläche (ca. m²):</label>
-                                <span class="text-sm font-black text-[#1E3A5F] font-heading" id="calcAreaLabel">85 m²</span>
+                                <label class="text-xs font-bold text-[#001f3f] uppercase tracking-wider font-heading" id="calcSlider2Title">Wohnfläche (ca. m²):</label>
+                                <span class="text-sm font-black text-[#001f3f] font-heading" id="calcAreaLabel">85 m²</span>
                             </div>
                             <input type="range" id="calcAreaRange" min="30" max="220" step="5" value="85" class="range-slider w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer" oninput="recalculateEstimate()">
                             <div class="flex justify-between text-[10px] text-slate-400 font-bold mt-1" id="calcSlider2Ticks">
@@ -984,20 +983,20 @@
 
                         <!-- Dynamic Optional Toggles -->
                         <div class="grid grid-cols-2 gap-3 text-xs">
-                            <label class="flex items-center gap-2.5 border border-slate-200 bg-slate-50 hover:bg-slate-100 p-3 rounded-xl font-medium cursor-pointer transition text-[#1E3A5F]">
-                                <input type="checkbox" id="calcLift" checked onchange="recalculateEstimate()" class="w-4 h-4 rounded text-[#1E3A5F] focus:ring-[#1E3A5F] accent-[#1E3A5F]">
+                            <label class="flex items-center gap-2.5 border border-slate-200 bg-slate-50 hover:bg-slate-100 p-3 rounded-xl font-medium cursor-pointer transition text-[#001f3f]">
+                                <input type="checkbox" id="calcLift" checked onchange="recalculateEstimate()" class="w-4 h-4 rounded text-[#001f3f] focus:ring-[#001f3f] accent-[#001f3f]">
                                 <span id="calcOpt1Label">Lift vorhanden</span>
                             </label>
-                            <label class="flex items-center gap-2.5 border border-slate-200 bg-slate-50 hover:bg-slate-100 p-3 rounded-xl font-medium cursor-pointer transition text-[#1E3A5F]">
-                                <input type="checkbox" id="calcBalcony" checked onchange="recalculateEstimate()" class="w-4 h-4 rounded text-[#1E3A5F] focus:ring-[#1E3A5F] accent-[#1E3A5F]">
+                            <label class="flex items-center gap-2.5 border border-slate-200 bg-slate-50 hover:bg-slate-100 p-3 rounded-xl font-medium cursor-pointer transition text-[#001f3f]">
+                                <input type="checkbox" id="calcBalcony" checked onchange="recalculateEstimate()" class="w-4 h-4 rounded text-[#001f3f] focus:ring-[#001f3f] accent-[#001f3f]">
                                 <span id="calcOpt2Label">Balkon / Keller inkl.</span>
                             </label>
                         </div>
                     </div>
 
                     <!-- Output Card Right -->
-                    <div class="md:col-span-5 bg-[#1E3A5F] text-white p-7 sm:p-8 rounded-3xl text-center space-y-4 shadow-floating relative overflow-hidden">
-                        <div class="absolute -right-10 -bottom-10 w-32 h-32 bg-[#C92532]/20 rounded-full blur-2xl pointer-events-none"></div>
+                    <div class="md:col-span-5 bg-[#001f3f] text-white p-7 sm:p-8 rounded-3xl text-center space-y-4 shadow-floating relative overflow-hidden">
+                        <div class="absolute -right-10 -bottom-10 w-32 h-32 bg-[#E31E24]/20 rounded-full blur-2xl pointer-events-none"></div>
 
                         <span class="inline-block bg-white/10 text-slate-200 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
                             Unverbindlicher Schweizer Richtwert
@@ -1011,17 +1010,17 @@
 
                         <div class="border-t border-white/15 pt-4 space-y-2 text-[11px] text-slate-200 text-left">
                             <div class="flex items-center gap-2">
-                                <i class="fa-solid fa-check text-[#C92532]"></i> Kostenlose Vorab-Besichtigung auf Wunsch
+                                <i class="fa-solid fa-check text-[#E31E24]"></i> Kostenlose Vorab-Besichtigung auf Wunsch
                             </div>
                             <div class="flex items-center gap-2">
-                                <i class="fa-solid fa-check text-[#C92532]"></i> Keine versteckten Anfahrtskosten
+                                <i class="fa-solid fa-check text-[#E31E24]"></i> Keine versteckten Anfahrtskosten
                             </div>
                             <div class="flex items-center gap-2">
-                                <i class="fa-solid fa-check text-[#C92532]"></i> Verbindliches Fixpreis-Angebot in 24h
+                                <i class="fa-solid fa-check text-[#E31E24]"></i> Verbindliches Fixpreis-Angebot in 24h
                             </div>
                         </div>
 
-                        <button onclick="applyEstimateToFunnel()" class="w-full bg-[#C92532] hover:bg-[#A51D28] text-white font-black py-4 rounded-2xl shadow-lg hover:shadow-glow-red transition text-xs sm:text-sm font-heading">
+                        <button onclick="applyEstimateToFunnel()" class="w-full bg-[#E31E24] hover:bg-[#B91C1C] text-white font-black py-4 rounded-2xl shadow-lg hover:shadow-glow-red transition text-xs sm:text-sm font-heading">
                             DIESEN RICHTPREIS ALS OFFERTE SICHERN
                         </button>
                     </div>
@@ -1031,117 +1030,117 @@
         </section>
 
         <!-- 8. INTERACTIVE CANTON & REGION FINDER -->
-        <section id="regions" class="py-16 bg-[#F1F5F9] border-b border-[#E2E8F0]">
+        <section id="regions" class="py-16 bg-[#F7F9FB] border-b border-[#E6E8EC]">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
-                    <span class="text-xs font-black text-[#C92532] uppercase tracking-widest font-heading">Lokale Teams</span>
-                    <h2 class="text-3xl font-black text-[#1E3A5F] font-heading">In 16 Schweizer Kantonen & Regionen aktiv</h2>
-                    <p class="text-[#64748B] text-sm">Finden Sie direkt Ihren regionalen Ansprechpartner für Umzug und Reinigung.</p>
+                    <span class="text-xs font-black text-[#E31E24] uppercase tracking-widest font-heading">Lokale Teams</span>
+                    <h2 class="text-3xl font-black text-[#001f3f] font-heading">In 16 Schweizer Kantonen & Regionen aktiv</h2>
+                    <p class="text-[#6C757D] text-sm">Finden Sie direkt Ihren regionalen Ansprechpartner für Umzug und Reinigung.</p>
                 </div>
 
                 <!-- Search Input for Regions -->
                 <div class="max-w-md mx-auto mb-8 relative">
-                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-3.5 text-[#64748B] text-xs"></i>
-                    <input type="text" id="regionSearchInput" oninput="filterRegions()" placeholder="Kanton oder Stadt suchen (z.B. Bern, Zürich, Basel, Lyss...)" class="w-full border border-[#CBD5E1] rounded-2xl pl-10 pr-4 py-3 text-xs font-medium text-[#1E3A5F] bg-white focus:ring-2 focus:ring-[#1E3A5F] focus:outline-none shadow-soft">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-3.5 text-[#6C757D] text-xs"></i>
+                    <input type="text" id="regionSearchInput" oninput="filterRegions()" placeholder="Kanton oder Stadt suchen (z.B. Bern, Zürich, Basel, Lyss...)" class="w-full border border-[#CED4DA] rounded-2xl pl-10 pr-4 py-3 text-xs font-medium text-[#001f3f] bg-white focus:ring-2 focus:ring-[#001f3f] focus:outline-none shadow-soft">
                 </div>
 
                 <!-- Cantons Grid -->
                 <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4" id="cantonGrid">
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('2504 Biel/Bienne')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('2504 Biel/Bienne')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Biel/Bienne & Seeland</h4>
-                            <span class="text-xs text-[#C92532]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Biel/Bienne & Seeland</h4>
+                            <span class="text-xs text-[#E31E24]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Hauptstandort · Biel, Nidau, Lyss, Brügg</p>
+                        <p class="text-[10px] text-[#6C757D]">Hauptstandort · Biel, Nidau, Lyss, Brügg</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('3000 Bern')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('3000 Bern')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Bern</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Bern</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Bern, Thun, Burgdorf, Langenthal</p>
+                        <p class="text-[10px] text-[#6C757D]">Bern, Thun, Burgdorf, Langenthal</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('8000 Zürich')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('8000 Zürich')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Zürich</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Zürich</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Zürich, Winterthur, Uster, Dietikon</p>
+                        <p class="text-[10px] text-[#6C757D]">Zürich, Winterthur, Uster, Dietikon</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('4000 Basel')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('4000 Basel')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Basel</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Basel</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Basel-Stadt, Allschwil, Riehen, Binningen</p>
+                        <p class="text-[10px] text-[#6C757D]">Basel-Stadt, Allschwil, Riehen, Binningen</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('5000 Aarau')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('5000 Aarau')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Aargau</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Aargau</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Aarau, Baden, Wettingen, Brugg</p>
+                        <p class="text-[10px] text-[#6C757D]">Aarau, Baden, Wettingen, Brugg</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('4500 Solothurn')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('4500 Solothurn')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Solothurn</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Solothurn</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Solothurn, Olten, Grenchen, Zuchwil</p>
+                        <p class="text-[10px] text-[#6C757D]">Solothurn, Olten, Grenchen, Zuchwil</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('6000 Luzern')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('6000 Luzern')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Luzern</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Luzern</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Luzern, Emmen, Kriens, Horw</p>
+                        <p class="text-[10px] text-[#6C757D]">Luzern, Emmen, Kriens, Horw</p>
                     </div>
 
-                    <div class="canton-card bg-white border border-[#E2E8F0] hover:border-[#1E3A5F] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('6300 Zug')">
+                    <div class="canton-card bg-white border border-[#E6E8EC] hover:border-[#001f3f] p-4 rounded-2xl shadow-soft transition group cursor-pointer" onclick="selectRegionForFunnel('6300 Zug')">
                         <div class="flex items-center justify-between mb-1.5">
-                            <h4 class="font-bold text-[#1E3A5F] text-xs font-heading group-hover:text-[#C92532] transition">Kanton Zug</h4>
-                            <span class="text-xs text-[#1E3A5F]"><i class="fa-solid fa-location-dot"></i></span>
+                            <h4 class="font-bold text-[#001f3f] text-xs font-heading group-hover:text-[#E31E24] transition">Kanton Zug</h4>
+                            <span class="text-xs text-[#001f3f]"><i class="fa-solid fa-location-dot"></i></span>
                         </div>
-                        <p class="text-[10px] text-[#64748B]">Zug, Baar, Cham, Hünenberg</p>
+                        <p class="text-[10px] text-[#6C757D]">Zug, Baar, Cham, Hünenberg</p>
                     </div>
                 </div>
 
                 <div class="text-center mt-6">
-                    <p class="text-xs text-[#64748B]">Ihre Region nicht dabei? Wir sind in der gesamten Schweiz für Sie unterwegs. <a href="tel:+41782158030" class="text-[#C92532] font-bold hover:underline">Telefonisch anfragen: +41 78 215 80 30</a></p>
+                    <p class="text-xs text-[#6C757D]">Ihre Region nicht dabei? Wir sind in der gesamten Schweiz für Sie unterwegs. <a href="tel:+41782158030" class="text-[#E31E24] font-bold hover:underline">Telefonisch anfragen: +41 78 215 80 30</a></p>
                 </div>
             </div>
         </section>
 
         <!-- 11. HIGH-CONVERTING BOTTOM CALLOUT BANNER -->
-        <section class="bg-gradient-to-b from-[#F8FAFC] to-[#F1F5F9] border-t border-b border-[#E2E8F0] py-14">
+        <section class="bg-gradient-to-b from-[#F8F9FA] to-[#F7F9FB] border-t border-b border-[#E6E8EC] py-14">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
                     <div class="space-y-3 max-w-2xl">
-                        <span class="inline-flex items-center gap-2 bg-white text-[#1E3A5F] text-xs font-bold px-3.5 py-1.5 rounded-full border border-[#CBD5E1] shadow-xs">
-                            <i class="fa-solid fa-bolt text-[#C92532]"></i> Schnell & Flexibel verfügbar
+                        <span class="inline-flex items-center gap-2 bg-white text-[#001f3f] text-xs font-bold px-3.5 py-1.5 rounded-full border border-[#CED4DA] shadow-xs">
+                            <i class="fa-solid fa-bolt text-[#E31E24]"></i> Schnell & Flexibel verfügbar
                         </span>
-                        <h2 class="text-2xl sm:text-3xl font-black text-[#1E3A5F] font-heading leading-tight">
+                        <h2 class="text-2xl sm:text-3xl font-black text-[#001f3f] font-heading leading-tight">
                             Bereit für einen entspannten Umzug ohne Sorgen?
                         </h2>
-                        <p class="text-[#475569] text-xs sm:text-sm">
+                        <p class="text-[#5A5F66] text-xs sm:text-sm">
                             Fordern Sie jetzt Ihre kostenlose Offerte an oder rufen Sie uns direkt an. Unser Team in Biel/Bienne freut sich darauf, Ihnen zu helfen!
                         </p>
                     </div>
 
                     <div class="flex flex-col sm:flex-row flex-wrap items-center gap-3.5">
-                        <button onclick="scrollToFunnel()" class="w-full sm:w-auto bg-[#C92532] hover:bg-[#A51D28] text-white font-black px-7 py-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-200 text-sm font-heading flex items-center justify-center gap-2 whitespace-nowrap">
+                        <button onclick="scrollToFunnel()" class="w-full sm:w-auto bg-[#E31E24] hover:bg-[#B91C1C] text-white font-black px-7 py-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-200 text-sm font-heading flex items-center justify-center gap-2 whitespace-nowrap">
                             <i class="fa-solid fa-calculator text-xs"></i> Kostenlose Offerte berechnen
                         </button>
-                        <a href="tel:+41782158030" class="w-full sm:w-auto bg-white hover:bg-[#F8FAFC] text-[#1E3A5F] border border-[#CBD5E1] font-bold px-6 py-4 rounded-2xl transition text-sm flex items-center justify-center gap-2 shadow-xs hover:border-[#1E3A5F] whitespace-nowrap">
-                            <i class="fa-solid fa-phone text-[#C92532]"></i> +41 78 215 80 30
+                        <a href="tel:+41782158030" class="w-full sm:w-auto bg-white hover:bg-[#F8F9FA] text-[#001f3f] border border-[#CED4DA] font-bold px-6 py-4 rounded-2xl transition text-sm flex items-center justify-center gap-2 shadow-xs hover:border-[#001f3f] whitespace-nowrap">
+                            <i class="fa-solid fa-phone text-[#E31E24]"></i> +41 78 215 80 30
                         </a>
-                        <a href="https://www.swisscleanmove.ch/de/contact" onclick="event.preventDefault(); redirectToPage('contact')" class="w-full sm:w-auto bg-[#1E3A5F] hover:bg-[#294C7A] text-white font-bold px-6 py-4 rounded-2xl transition text-sm font-heading flex items-center justify-center gap-2 shadow-sm whitespace-nowrap">
+                        <a href="https://www.swisscleanmove.ch/de/contact" onclick="event.preventDefault(); redirectToPage('contact')" class="w-full sm:w-auto bg-[#001f3f] hover:bg-[#003366] text-white font-bold px-6 py-4 rounded-2xl transition text-sm font-heading flex items-center justify-center gap-2 shadow-sm whitespace-nowrap">
                             <i class="fa-regular fa-comment-dots text-white"></i> Kontaktieren
                         </a>
                     </div>
@@ -1150,22 +1149,22 @@
         </section>
 
         <!-- FLOATING LIVE PROOF TOAST (INTERACTIVE SOCIAL PROOF) -->
-    <div id="liveProofToast" class="fixed bottom-20 sm:bottom-6 left-4 sm:left-6 z-40 bg-white/95 backdrop-blur-md border border-[#CBD5E1] rounded-2xl p-3.5 shadow-2xl max-w-sm transition-all duration-500 transform translate-y-0 opacity-100 flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-[#FEF2F2] text-[#C92532] flex items-center justify-center flex-shrink-0 text-base shadow-xs">
-            <i class="fa-solid fa-bell text-[#C92532]"></i>
+    <div id="liveProofToast" class="fixed bottom-20 sm:bottom-6 left-4 sm:left-6 z-40 bg-white/95 backdrop-blur-md border border-[#CED4DA] rounded-2xl p-3.5 shadow-2xl max-w-sm transition-all duration-500 transform translate-y-0 opacity-100 flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-[#FFE9EA] text-[#E31E24] flex items-center justify-center flex-shrink-0 text-base shadow-xs">
+            <i class="fa-solid fa-bell text-[#E31E24]"></i>
         </div>
         <div class="flex-grow min-w-0 pr-2">
-            <div class="flex items-center gap-1.5 text-[10px] text-[#64748B] font-semibold">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#C92532] animate-pulse"></span>
+            <div class="flex items-center gap-1.5 text-[10px] text-[#6C757D] font-semibold">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#E31E24] animate-pulse"></span>
                 <span id="toastTime">Vor 3 Minuten</span>
                 <span>•</span>
-                <span id="toastCity" class="text-[#1E3A5F] font-bold">Biel/Bienne</span>
+                <span id="toastCity" class="text-[#001f3f] font-bold">Biel/Bienne</span>
             </div>
-            <div id="toastMessage" class="text-xs font-bold text-[#1E3A5F] truncate">
+            <div id="toastMessage" class="text-xs font-bold text-[#001f3f] truncate">
                 Neue Kombi-Offerte (Umzug & Reinigung) angefragt
             </div>
         </div>
-        <button type="button" onclick="dismissLiveToast()" class="text-[#64748B] hover:text-[#1E3A5F] p-1 text-xs" title="Schliessen">
+        <button type="button" onclick="dismissLiveToast()" class="text-[#6C757D] hover:text-[#001f3f] p-1 text-xs" title="Schliessen">
             <i class="fa-solid fa-xmark"></i>
         </button>
     </div>
@@ -1178,13 +1177,13 @@
                 type="button"
                 onclick="document.getElementById('floatingWhatsApp')?.remove()"
                 aria-label="WhatsApp schliessen"
-                class="absolute -top-2 -right-2 w-6 h-6 bg-[#475569] hover:bg-[#1E3A5F] text-white rounded-full flex items-center justify-center transition-colors z-30 shadow-xs text-[10px]"
+                class="absolute -top-2 -right-2 w-6 h-6 bg-[#5A5F66] hover:bg-[#001f3f] text-white rounded-full flex items-center justify-center transition-colors z-30 shadow-xs text-[10px]"
             >
                 <i class="fa-solid fa-xmark"></i>
             </button>
 
             <!-- Pulse ring -->
-            <span class="absolute inset-0 bg-[#22C55E] rounded-full animate-ping opacity-75 pointer-events-none"></span>
+            <span class="absolute inset-0 bg-[#25D366] rounded-full animate-ping opacity-75 pointer-events-none"></span>
 
             <!-- Round WhatsApp button -->
             <a
@@ -1192,14 +1191,14 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp kontaktieren"
-                class="relative z-20 w-14 h-14 bg-[#22C55E] hover:bg-[#16A34A] text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 flex items-center justify-center group"
+                class="relative z-20 w-14 h-14 bg-[#25D366] hover:bg-[#00AA44] text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 flex items-center justify-center group"
             >
                 <i class="fa-brands fa-whatsapp text-2xl"></i>
 
                 <!-- Hover Tooltip -->
-                <span class="absolute bottom-full right-0 mb-2.5 px-3 py-1.5 bg-[#1E3A5F] text-white text-xs font-semibold rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 whitespace-nowrap pointer-events-none shadow-md">
+                <span class="absolute bottom-full right-0 mb-2.5 px-3 py-1.5 bg-[#001f3f] text-white text-xs font-semibold rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 whitespace-nowrap pointer-events-none shadow-md">
                     WhatsApp Chat
-                    <span class="absolute top-full right-5 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-[#1E3A5F]"></span>
+                    <span class="absolute top-full right-5 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-[#001f3f]"></span>
                 </span>
             </a>
         </div>
@@ -1208,20 +1207,20 @@
 </main>
 
     <!-- 12. MOBILE FIXED BOTTOM ACTION BAR -->
-    <div class="fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#E2E8F0] p-3 lg:hidden shadow-floating flex items-center justify-between gap-3">
-        <a href="tel:+41782158030" class="flex-1 bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#1E3A5F] font-bold py-3 rounded-xl text-center text-xs flex items-center justify-center gap-1.5 transition border border-[#CBD5E1]">
-            <i class="fa-solid fa-phone text-[#C92532]"></i> Anrufen
+    <div class="fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#E6E8EC] p-3 lg:hidden shadow-floating flex items-center justify-between gap-3">
+        <a href="tel:+41782158030" class="flex-1 bg-[#F7F9FB] hover:bg-[#E6E8EC] text-[#001f3f] font-bold py-3 rounded-xl text-center text-xs flex items-center justify-center gap-1.5 transition border border-[#CED4DA]">
+            <i class="fa-solid fa-phone text-[#E31E24]"></i> Anrufen
         </a>
-        <a href="https://wa.me/41782158030" target="_blank" rel="noopener noreferrer" class="flex-1 bg-white hover:bg-[#F8FAFC] text-[#1E3A5F] font-bold py-3 rounded-xl text-center text-xs flex items-center justify-center gap-1.5 border border-[#CBD5E1] transition">
-            <i class="fa-brands fa-whatsapp text-[#16A34A] text-sm"></i> WhatsApp
+        <a href="https://wa.me/41782158030" target="_blank" rel="noopener noreferrer" class="flex-1 bg-white hover:bg-[#F8F9FA] text-[#001f3f] font-bold py-3 rounded-xl text-center text-xs flex items-center justify-center gap-1.5 border border-[#CED4DA] transition">
+            <i class="fa-brands fa-whatsapp text-[#00AA44] text-sm"></i> WhatsApp
         </a>
-        <button onclick="scrollToFunnel()" class="flex-1 bg-[#C92532] hover:bg-[#A51D28] text-white font-extrabold py-3 rounded-xl text-center text-xs shadow-md font-heading flex items-center justify-center gap-1">
+        <button onclick="scrollToFunnel()" class="flex-1 bg-[#E31E24] hover:bg-[#B91C1C] text-white font-extrabold py-3 rounded-xl text-center text-xs shadow-md font-heading flex items-center justify-center gap-1">
             <i class="fa-solid fa-bolt text-[10px]"></i> Offerte
         </button>
     </div>
 
     <!-- 13. MODERN PROFESSIONAL FOOTER (WITH ACTUAL SWISSCLEANMOVE LOGO) -->
-    <footer class="bg-[#1E3A5F] text-slate-300 text-xs py-14 border-t-[3px] border-t-[#C92532]">
+    <footer class="bg-[#001f3f] text-slate-300 text-xs py-14 border-t-[3px] border-t-[#E31E24]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
             <!-- Brand Col: ACTUAL SWISSCLEANMOVE LOGO -->
             <div class="space-y-4">
@@ -1238,11 +1237,11 @@
                 </p>
                 <div class="pt-2 text-slate-300 space-y-1.5 text-xs">
                     <div class="flex items-center gap-2">
-                        <i class="fa-solid fa-location-dot text-[#DC3B48]"></i> Orpundstrasse 31, 2504 Biel/Bienne
+                        <i class="fa-solid fa-location-dot text-[#F03E44]"></i> Orpundstrasse 31, 2504 Biel/Bienne
                     </div>
                     <div class="flex items-center gap-2">
-                        <i class="fa-solid fa-phone text-[#DC3B48]"></i>
-                        <a href="tel:+41782158030" class="text-white font-bold hover:text-[#DC3B48] transition">+41 78 215 80 30</a>
+                        <i class="fa-solid fa-phone text-[#F03E44]"></i>
+                        <a href="tel:+41782158030" class="text-white font-bold hover:text-[#F03E44] transition">+41 78 215 80 30</a>
                     </div>
                     <div class="flex items-center gap-2">
                         <i class="fa-solid fa-envelope text-slate-300"></i>
@@ -1281,13 +1280,13 @@
             <div>
                 <h5 class="text-white font-bold mb-3 font-heading text-sm">Sicherheit & Zeiten</h5>
                 <p class="mb-2 text-xs text-slate-200 font-medium flex items-center gap-2">
-                    <i class="fa-solid fa-check text-[#DC3B48]"></i> Garantierte Qualitätsarbeit
+                    <i class="fa-solid fa-check text-[#F03E44]"></i> Garantierte Qualitätsarbeit
                 </p>
                 <p class="mb-2 text-xs text-slate-200 font-medium flex items-center gap-2">
                     <i class="fa-solid fa-check text-slate-200"></i> Schweizer Betriebshaftpflicht
                 </p>
                 <p class="mb-2 text-xs text-slate-200 font-medium flex items-center gap-2">
-                    <i class="fa-solid fa-star text-[#FBBF24]"></i> 4.6 / 5 Sterne auf Google
+                    <i class="fa-solid fa-star text-[#FBBC05]"></i> 4.6 / 5 Sterne auf Google
                 </p>
                 <div class="mt-4 pt-3 border-t border-white/15 text-[11px] text-slate-400 space-y-1">
                     <div>Öffnungszeiten:</div>
@@ -1432,9 +1431,9 @@
         // Services Catalog Category Filter
         function filterServicesCatalog(cat, btn) {
             document.querySelectorAll('.catalog-filter-btn').forEach(b => {
-                b.className = 'catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#1E3A5F] transition';
+                b.className = 'catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#F7F9FB] hover:bg-[#E6E8EC] text-[#001f3f] transition';
             });
-            btn.className = 'catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#1E3A5F] text-white transition shadow-sm';
+            btn.className = 'catalog-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-[#001f3f] text-white transition shadow-sm';
 
             const cards = document.querySelectorAll('.service-catalog-card');
             cards.forEach(card => {
@@ -1587,15 +1586,15 @@
             Object.values(calcConfigs).forEach(item => {
                 const btn = document.getElementById(item.btnId);
                 if (btn) {
-                    btn.classList.remove('border-[#1E3A5F]', 'bg-[#1E3A5F]', 'text-white', 'font-extrabold');
-                    btn.classList.add('border-[#E2E8F0]', 'text-[#475569]', 'font-bold');
+                    btn.classList.remove('border-[#001f3f]', 'bg-[#001f3f]', 'text-white', 'font-extrabold');
+                    btn.classList.add('border-[#E6E8EC]', 'text-[#5A5F66]', 'font-bold');
                 }
             });
 
             const activeBtn = document.getElementById(cfg.btnId);
             if (activeBtn) {
-                activeBtn.classList.add('border-[#1E3A5F]', 'bg-[#1E3A5F]', 'text-white', 'font-extrabold');
-                activeBtn.classList.remove('border-[#E2E8F0]', 'text-[#475569]', 'font-bold');
+                activeBtn.classList.add('border-[#001f3f]', 'bg-[#001f3f]', 'text-white', 'font-extrabold');
+                activeBtn.classList.remove('border-[#E6E8EC]', 'text-[#5A5F66]', 'font-bold');
             }
 
             const s1 = document.getElementById('calcRoomRange');

@@ -5,8 +5,15 @@ import { trackPhoneClick, trackWhatsAppClick } from '@/lib/gtag';
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
-import { Phone, MessageCircle, ClipboardList } from 'lucide-react';
+import { Phone, MessageCircle, Mail } from 'lucide-react';
 import { useEffect, useState } from 'react';
+
+const CONTACT_LABELS: Record<string, string> = {
+  de: 'Kontaktieren',
+  fr: 'Nous contacter',
+  it: 'Contattaci',
+  en: 'Contact us',
+};
 
 export default function MobileCTABar() {
   const t = useTranslations();
@@ -44,37 +51,36 @@ export default function MobileCTABar() {
 
   return (
     <div 
-      className={`fixed bottom-0 left-0 right-0 z-[9998] bg-white border-t border-swiss-border shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] md:hidden transition-transform duration-300 ${
+      className={`fixed bottom-0 left-0 right-0 z-[9998] bg-white/95 backdrop-blur-md border-t border-[#E6E8EC] shadow-floating md:hidden transition-transform duration-300 ${
         isVisible ? 'translate-y-0' : 'translate-y-full'
       }`}
     >
-      <div className="flex justify-around items-center p-2 pb-safe">
+      <div className="flex justify-around items-center p-2 pb-safe gap-2">
         {/* Call Button */}
         <a 
           onClick={trackPhoneClick} href="tel:+41782158030"
-          className="flex flex-col items-center justify-center p-2 w-1/3 text-swiss-text hover:text-swiss-red transition-colors"
+          className="flex flex-col items-center justify-center p-2 w-1/3 bg-[#F7F9FB] hover:bg-[#E6E8EC] border border-[#CED4DA] rounded-xl text-[#001f3f] transition-colors"
         >
-          <Phone className="w-5 h-5 mb-1 text-swiss-red" />
-          <span className="text-[10px] font-semibold">{t('contact.quickContact.call')}</span>
+          <Phone className="w-4 h-4 mb-0.5 text-[#E31E24]" />
+          <span className="text-[10px] font-bold">{t('contact.quickContact.call')}</span>
         </a>
 
         {/* WhatsApp Button */}
         <button 
           onClick={handleWhatsAppClick}
-          className="flex flex-col items-center justify-center p-2 w-1/3 text-swiss-text hover:text-[#25D366] transition-colors relative"
+          className="flex flex-col items-center justify-center p-2 w-1/3 bg-white hover:bg-[#F8F9FA] border border-[#CED4DA] rounded-xl text-[#001f3f] transition-colors relative"
         >
-          <div className="absolute inset-0 bg-[#25D366] rounded-full animate-ping opacity-20 pointer-events-none w-10 h-10 top-1 left-1/2 -translate-x-1/2"></div>
-          <MessageCircle className="w-5 h-5 mb-1 text-[#25D366] relative z-10" />
-          <span className="text-[10px] font-semibold relative z-10">WhatsApp</span>
+          <MessageCircle className="w-4 h-4 mb-0.5 text-[#00AA44] relative z-10" />
+          <span className="text-[10px] font-bold relative z-10">WhatsApp</span>
         </button>
 
-        {/* Offer Button */}
+        {/* Contact Us Button */}
         <Link 
-          href={`/${locale}/free-offer`}
-          className="flex flex-col items-center justify-center p-2 w-1/3 text-swiss-text hover:text-swiss-red transition-colors"
+          href={`/${locale}/contact`}
+          className="flex flex-col items-center justify-center p-2 w-1/3 bg-[#E31E24] hover:bg-[#B91C1C] rounded-xl text-white shadow-sm transition-colors"
         >
-          <ClipboardList className="w-5 h-5 mb-1 text-swiss-red" />
-          <span className="text-[10px] font-semibold">{t('home.cta.button')}</span>
+          <Mail className="w-4 h-4 mb-0.5 text-white" />
+          <span className="text-[10px] font-extrabold">{CONTACT_LABELS[locale] || CONTACT_LABELS.de}</span>
         </Link>
       </div>
     </div>

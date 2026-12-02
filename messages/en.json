@@ -14,9 +14,9 @@
     "yes": "Yes",
     "no": "No",
     "notSpecified": "Not specified",
-    "readMore": "Weiterlesen",
-    "getQuote": "Angebot",
-    "contactUs": "Kontakt"
+    "readMore": "Read more",
+    "getQuote": "Get quote",
+    "contactUs": "Contact us"
   },
   "navigation": {
     "home": "Home",
@@ -31,7 +31,7 @@
     "login": "Login",
     "language": "Language",
     "gallery": "Gallery",
-    "householdHelping": "Household Cleaning"
+    "householdHelping": "Household Help"
   },
   "home": {
     "services": {
@@ -44,7 +44,7 @@
       "viewAll": "View all services",
       "customSolution": "Need a custom solution? We tailor our service to your needs.",
       "houseCleaning": {
-        "title": "Move-out cleaning & end-of-tenancy cleaning with handover guarantee",
+        "title": "Move-out & End-of-Tenancy Cleaning",
         "description": "Comprehensive house cleaning services for residential properties with attention to every detail"
       },
       "apartmentCleaning": {
@@ -68,7 +68,7 @@
         "description": "Professional window cleaning services for residential and commercial properties"
       },
       "relocation": {
-        "title": "Transportation + moving",
+        "title": "Moving & Transport",
         "description": "Complete relocation services with experienced team and professional equipment"
       },
       "disposal": {
@@ -96,7 +96,7 @@
         "description": "Specialized cleaning for unique needs and situations"
       },
       "comboService": {
-        "title": "Cleaning",
+        "title": "Combo Package (Moving & Cleaning)",
         "description": "Combined moving service with final cleaning and handover guarantee"
       },
       "householdHelping": {
@@ -104,28 +104,28 @@
         "description": "Professional household assistance including cleaning, cooking, laundry, shopping, and care services"
       },
       "umzugsreinigung": {
-        "title": "Umzugsreinigung",
-        "description": "Professionelle Endreinigung für Wohnungen und Häuser mit Abnahmegarantie"
+        "title": "Move-Out Cleaning",
+        "description": "Professional end-of-lease cleaning for apartments and houses with handover guarantee"
       },
       "gastronomie": {
-        "title": "Gastronomie Reinigung",
-        "description": "Spezialisierte Reinigung für Restaurants und Gastronomiebetriebe"
+        "title": "Gastronomy Cleaning",
+        "description": "Specialized cleaning for restaurants and hospitality businesses"
       },
       "buero": {
-        "title": "Büro Reinigung",
-        "description": "Regelmässige und gründliche Büroreinigung für ein professionelles Arbeitsumfeld"
+        "title": "Office Cleaning",
+        "description": "Regular and thorough office cleaning for a professional working environment"
       },
       "hauswartung": {
-        "title": "Hauswartung",
-        "description": "Umfassende Hauswartungsdienstleistungen für Immobilien"
+        "title": "Property Maintenance",
+        "description": "Comprehensive caretaking and property maintenance services"
       },
       "entsorgung": {
-        "title": "Entsorgung",
-        "description": "Fachgerechte Entsorgung von Möbeln und Haushaltsgegenständen"
+        "title": "Disposal",
+        "description": "Professional disposal of furniture and household items"
       },
       "umzug": {
-        "title": "Umzug",
-        "description": "Komplette Umzugsdienstleistungen mit erfahrenem Team"
+        "title": "Moving",
+        "description": "Complete moving services with an experienced crew"
       }
     },
     "hero": {
@@ -888,11 +888,11 @@
       "liabilityText1": "The contents of our pages have been created with the greatest care. However, we cannot guarantee the accuracy, completeness and timeliness of the content.",
       "liabilityText2": "As a service provider, we are responsible for our own content on these pages according to general laws. However, we are not obligated to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.",
       "copyrightText": "The content and works created by the site operators on these pages are subject to Swiss copyright law. Reproduction, editing, distribution and any kind of exploitation outside the limits of copyright law require the written consent of the respective author or creator.",
-      "companyInfo": "Firmeninformationen",
-      "legalInfo": "Rechtliche Angaben",
-      "liability": "Haftungsausschluss",
-      "copyright": "Urheberrecht",
-      "companyName": "Firmenname",
+      "companyInfo": "Company Information",
+      "legalInfo": "Legal Information",
+      "liability": "Liability Disclaimer",
+      "copyright": "Copyright",
+      "companyName": "Company Name",
       "vatStatus": "Not registered for VAT",
       "owner": "Owner / responsible person"
     },
@@ -952,10 +952,10 @@
       "manageText": "You can change your cookie settings in your browser at any time. However, please note that deactivating certain cookies may affect the functionality of our website."
     },
     "navigation": {
-      "impressum": "Impressum",
-      "datenschutz": "Datenschutz",
-      "agb": "AGB",
-      "cookies": "Cookie-Richtlinie"
+      "impressum": "Legal Notice",
+      "datenschutz": "Privacy Policy",
+      "agb": "Terms & Conditions",
+      "cookies": "Cookie Policy"
     },
     "sections": {
       "impressum": "Legal Notice",
@@ -5845,7 +5845,7 @@
   },
   "regions": {
     "title": "Service Regions",
-    "subtitle": "SwissCleanMove provides professional Umzug, Reinigung und Facility Services in Biel/Bienne, Bern, Zürich und in der ganzen Schweiz.",
+    "subtitle": "SwissCleanMove provides professional moving, cleaning, and facility services in Biel/Bienne, Bern, Zurich, and throughout Switzerland.",
     "coverageAreas": "Our Coverage Areas",
     "citiesCount": "50+ Cities",
     "citiesDesc": "We serve over 50 cities across Switzerland",

@@ -36,6 +36,7 @@ export function generateStaticParams() {
 }
 
 import { Toaster } from 'react-hot-toast';
+import HtmlLangSync from '@/components/HtmlLangSync';
 
 export default async function LocaleLayout({
   children,
@@ -47,17 +48,12 @@ export default async function LocaleLayout({
   // Validate that the incoming `locale` parameter is valid
   if (!locales.includes(locale as any)) notFound();
 
-  // Providing all messages to the client
-  // side is the easiest way to get started
-  const messages = await getMessages();
+  // Providing all messages to the client for the active locale
+  const messages = await getMessages({ locale });
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `document.documentElement.lang = ${JSON.stringify(locale)};`,
-        }}
-      />
+      <HtmlLangSync locale={locale} />
       <Toaster position="top-right" />
       {children}
     </NextIntlClientProvider>

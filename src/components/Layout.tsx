@@ -11,7 +11,7 @@ export default function Layout({ children }: LayoutProps) {
   return (
     <div className="min-h-screen flex flex-col pb-16 md:pb-0">
       <Header />
-      <main className="flex-grow pt-16">
+      <main className="flex-grow">
         {children}
       </main>
       <Footer />
