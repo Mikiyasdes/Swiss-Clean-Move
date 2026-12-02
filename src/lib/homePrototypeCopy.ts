@@ -12,6 +12,8 @@ export type WizardServiceId =
   | 'combo'
   | 'cleaning'
   | 'moving'
+  | 'window'
+  | 'gastronomy'
   | 'disposal'
   | 'facility'
   | 'household';
@@ -168,23 +170,23 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardTimeBadge: 'In 60 Sek. zum Festpreis',
       wizardCards: [
         {
-          id: 'combo',
-          title: 'Kombi-Angebot',
-          badge: '-25% Bestseller',
-          desc: 'Umzug & Reinigung perfekt koordiniert',
-          featured: true,
-        },
-        {
           id: 'cleaning',
           title: 'Umzugsreinigung',
           badge: 'Qualität',
           desc: 'Gründliche Ausführung & sorgfältige Übergabe',
+          featured: true,
         },
         {
           id: 'moving',
           title: 'Umzug & Transport',
           badge: 'Versichert',
           desc: 'Privat-, Firmen- & Spezialtransporte',
+        },
+        {
+          id: 'window',
+          title: 'Fensterreinigung',
+          badge: 'Streifenfrei',
+          desc: 'Fenster, Glasfassaden, Wintergärten & Storen',
         },
         {
           id: 'disposal',
@@ -273,19 +275,18 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         {
           id: 'combo',
           category: 'moving',
-          badge: 'Kombi-Ersparnis',
+          badge: 'Aus einer Hand',
           title: 'Kombi (Umzug & Reinigung)',
           desc: 'Umzug und Endreinigung in geprüfter Qualität perfekt aufeinander abgestimmt – stressfrei aus einer Hand.',
           bullets: [
-            'Bis zu 25% Kombi-Ersparnis',
+            'Koordinierter Umzug & Endreinigung',
             'Nahtloser Übergang von Auszug zu Abgabe',
             'Garantierte Qualität bei jedem Schritt',
           ],
           btnText: 'Kombi-Offerte anfordern',
           featured: true,
-          featuredRibbon: 'Bestseller -25%',
-          seoSlug: 'free-offer',
-          seoLinkText: 'Kombi-Angebot & Vorteile ansehen',
+          seoSlug: 'form?service=combo',
+          seoLinkText: 'Direkt zum Kombi-Formular',
         },
         {
           id: 'disposal',
@@ -487,23 +488,23 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardTimeBadge: 'Prix fixe en 60 sec.',
       wizardCards: [
         {
-          id: 'combo',
-          title: 'Offre Combinée',
-          badge: '-25% Best-seller',
-          desc: 'Déménagement & nettoyage parfaitement coordonnés',
-          featured: true,
-        },
-        {
           id: 'cleaning',
           title: 'Nettoyage de fin de bail',
           badge: 'Qualité',
           desc: 'Travail approfondi & remise des clés sereine',
+          featured: true,
         },
         {
           id: 'moving',
           title: 'Déménagement & Transport',
           badge: 'Assuré',
           desc: 'Déménagements privés, entreprises & spéciaux',
+        },
+        {
+          id: 'window',
+          title: 'Nettoyage de vitres',
+          badge: 'Sans traces',
+          desc: 'Fenêtres, vérandas, vitrines & stores',
         },
         {
           id: 'disposal',
@@ -592,19 +593,18 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         {
           id: 'combo',
           category: 'moving',
-          badge: 'Économie Duo',
+          badge: 'Tout-en-un',
           title: 'Offre Duo (Déménagement & Nettoyage)',
           desc: 'Déménagement et nettoyage de fin de bail coordonnés parfaitement – sans stress auprès d’un seul prestataire.',
           bullets: [
-            'Jusqu’à 25% d’économie combinée',
+            'Déménagement & nettoyage coordonnés',
             'Transition fluide du départ à la remise',
             'Qualité garantie à chaque étape',
           ],
           btnText: 'Demander l’offre combinée',
           featured: true,
-          featuredRibbon: 'Best-seller -25%',
-          seoSlug: 'free-offer',
-          seoLinkText: 'Voir l’offre combinée & ses avantages',
+          seoSlug: 'form?service=combo',
+          seoLinkText: 'Accéder au formulaire combiné',
         },
         {
           id: 'disposal',
@@ -806,23 +806,23 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardTimeBadge: 'Prezzo fisso in 60 sec.',
       wizardCards: [
         {
-          id: 'combo',
-          title: 'Offerta Combinata',
-          badge: '-25% Bestseller',
-          desc: 'Trasloco & pulizia perfettamente coordinati',
-          featured: true,
-        },
-        {
           id: 'cleaning',
           title: 'Pulizia di fine locazione',
           badge: 'Qualità',
           desc: 'Pulizia accurata & consegna senza pensieri',
+          featured: true,
         },
         {
           id: 'moving',
           title: 'Trasloco & Trasporto',
           badge: 'Assicurato',
           desc: 'Traslochi privati, aziendali & speciali',
+        },
+        {
+          id: 'window',
+          title: 'Pulizia vetri e finestre',
+          badge: 'Senza aloni',
+          desc: 'Finestre, giardini d’inverno, vetrine & lamelle',
         },
         {
           id: 'disposal',
@@ -911,19 +911,18 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         {
           id: 'combo',
           category: 'moving',
-          badge: 'Risparmio Combo',
+          badge: 'Tutto in uno',
           title: 'Combo (Trasloco & Pulizia)',
           desc: 'Trasloco e pulizia finale di alta qualità perfettamente coordinati: zero stress da un unico partner.',
           bullets: [
-            'Fino al 25% di risparmio combinato',
+            'Trasloco & pulizia finale coordinati',
             'Passaggio fluido dall’uscita alla consegna',
             'Qualità garantita in ogni fase',
           ],
           btnText: 'Richiedi offerta Combo',
           featured: true,
-          featuredRibbon: 'Bestseller -25%',
-          seoSlug: 'free-offer',
-          seoLinkText: 'Scopri l’offerta combinata & vantaggi',
+          seoSlug: 'form?service=combo',
+          seoLinkText: 'Vai al modulo combinato',
         },
         {
           id: 'disposal',
@@ -1125,23 +1124,23 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
       wizardTimeBadge: 'Fixed price in 60 sec.',
       wizardCards: [
         {
-          id: 'combo',
-          title: 'Combo Package',
-          badge: '-25% Bestseller',
-          desc: 'Moving & cleaning seamlessly coordinated',
-          featured: true,
-        },
-        {
           id: 'cleaning',
           title: 'End-of-Lease Cleaning',
           badge: 'Quality',
           desc: 'Thorough execution & careful handover',
+          featured: true,
         },
         {
           id: 'moving',
           title: 'Moving & Transport',
           badge: 'Insured',
           desc: 'Private, commercial & special transports',
+        },
+        {
+          id: 'window',
+          title: 'Window Cleaning',
+          badge: 'Streak-free',
+          desc: 'Windows, conservatories, storefronts & blinds',
         },
         {
           id: 'disposal',
@@ -1230,19 +1229,18 @@ export const HOME_PROTOTYPE_COPY: Record<SupportedLocale, HomePrototypeCopy> = {
         {
           id: 'combo',
           category: 'moving',
-          badge: 'Combo Savings',
+          badge: 'All-in-One',
           title: 'Combo (Moving & Cleaning)',
           desc: 'Moving and certified end-of-lease cleaning perfectly coordinated — stress-free from a single provider.',
           bullets: [
-            'Save up to 25% with the combo package',
+            'Coordinated moving & final cleaning',
             'Seamless transition from move-out to handover',
             'Guaranteed quality at every step',
           ],
           btnText: 'Request Combo Quote',
           featured: true,
-          featuredRibbon: 'Bestseller -25%',
-          seoSlug: 'free-offer',
-          seoLinkText: 'Explore Combo Offer & Savings',
+          seoSlug: 'form?service=combo',
+          seoLinkText: 'Open Combo Service Form',
         },
         {
           id: 'disposal',

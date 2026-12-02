@@ -20,7 +20,7 @@ import { FormStepProps } from './FormControls'
 
 export type ServiceSlug =
   | 'house-cleaning' | 'window-cleaning'
-  | 'relocation' | 'disposal'
+  | 'relocation' | 'combo' | 'disposal'
   | 'household-helping'
   | 'facility-services'
   // Legacy slugs that redirect to facility-services
@@ -53,8 +53,8 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
   const [images, setImages] = useState<File[]>([])
   const fileInputRef = useRef<HTMLInputElement>(null)
   
-  const isUnified = ['relocation', 'house-cleaning'].includes(service);
-  const reqType = (d.requestType as string) || (['relocation'].includes(service) ? 'moving' : 'cleaning');
+  const isUnified = ['relocation', 'house-cleaning', 'combo'].includes(service);
+  const reqType = (d.requestType as string) || (service === 'combo' ? 'combo' : service === 'relocation' ? 'moving' : 'cleaning');
   
   const baseSteps = useMemo(() => {
     if (isUnified) {

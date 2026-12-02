@@ -11,6 +11,7 @@ const allowedServices: ServiceSlug[] = [
   'house-cleaning',
   'window-cleaning',
   'relocation',
+  'combo',
   'disposal',
   'household-helping',
   'facility-services',
@@ -36,6 +37,8 @@ function getServiceName(t: ReturnType<typeof useTranslations>, service: ServiceS
       return t('home.services.windowCleaning.title')
     case 'relocation':
       return t('home.services.relocation.title')
+    case 'combo':
+      return t('home.services.comboService.title')
     case 'disposal':
       return t('home.services.disposal.title')
     case 'household-helping':

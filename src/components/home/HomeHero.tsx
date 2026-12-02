@@ -17,6 +17,8 @@ import {
   MapPin,
   MessageCircle,
   Package,
+  LayoutGrid,
+  UtensilsCrossed,
 } from 'lucide-react';
 import { HomePrototypeCopy, WizardServiceId } from '@/lib/homePrototypeCopy';
 import { trackPhoneClick, trackWhatsAppClick } from '@/lib/gtag';
@@ -38,6 +40,8 @@ const WIZARD_ICONS: Record<WizardServiceId, typeof Package> = {
   combo: Package,
   cleaning: Sparkles,
   moving: Truck,
+  window: LayoutGrid,
+  gastronomy: UtensilsCrossed,
   disposal: Sofa,
   facility: Building2,
   household: Heart,

@@ -5,12 +5,13 @@ export function UnifiedMovingCleaningForm({ step, d, set, tl, v, arrHas, toggleA
   // Initialize default requestType based on the URL context if it hasn't been set yet
   useEffect(() => {
     if (!v('requestType')) {
-      if (service === 'relocation') set('requestType', 'moving');
+      if (service === 'combo') set('requestType', 'combo');
+      else if (service === 'relocation') set('requestType', 'moving');
       else set('requestType', 'cleaning');
     }
   }, [service, v, set]);
 
-  const reqType = v('requestType') || 'cleaning';
+  const reqType = v('requestType') || (service === 'combo' ? 'combo' : service === 'relocation' ? 'moving' : 'cleaning');
 
   // Determine the dynamic step order
   // Mapping logic:
@@ -55,6 +56,7 @@ export function UnifiedMovingCleaningForm({ step, d, set, tl, v, arrHas, toggleA
       ].filter(opt => {
         if (service === 'house-cleaning') return opt.value === 'cleaning';
         if (service === 'relocation') return opt.value === 'moving' || opt.value === 'transport';
+        if (service === 'combo') return opt.value === 'combo';
         return true;
       });
 

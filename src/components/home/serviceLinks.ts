@@ -1,7 +1,7 @@
 import { WizardServiceId } from '@/lib/homePrototypeCopy';
 
 /**
- * Resolves a Next.js App Router href for any prototype service ID and optional query string.
+ * Resolves a Next.js App Router href directly to the dedicated service form route.
  */
 export function getServiceOfferHref(
   locale: string,
@@ -15,16 +15,21 @@ export function getServiceOfferHref(
     }
   }
 
-  let basePath = `/${locale}/form`;
   switch (serviceId) {
     case 'combo':
-      basePath = `/${locale}/free-offer`;
+      query.set('service', 'combo');
       break;
     case 'cleaning':
       query.set('service', 'house-cleaning');
       break;
     case 'moving':
       query.set('service', 'relocation');
+      break;
+    case 'window':
+      query.set('service', 'window-cleaning');
+      break;
+    case 'gastronomy':
+      query.set('service', 'gastronomy-cleaning');
       break;
     case 'disposal':
       query.set('service', 'disposal');
@@ -37,6 +42,5 @@ export function getServiceOfferHref(
       break;
   }
 
-  const qs = query.toString();
-  return qs ? `${basePath}?${qs}` : basePath;
+  return `/${locale}/form?${query.toString()}`;
 }
