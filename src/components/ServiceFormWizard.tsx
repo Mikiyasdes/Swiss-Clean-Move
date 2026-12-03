@@ -248,10 +248,10 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
            }
         }
 
-        let mappedServiceType = serviceName;
-        if (d.unifiedRequestType) {
+        let mappedServiceType = activeServiceMeta.label || serviceName;
+        if ((service === 'relocation' || service === 'combo' || (service === 'house-cleaning' && cleaningSubType === 'umzugsreinigung')) && d.unifiedRequestType) {
             mappedServiceType = d.unifiedRequestType === 'combo' ? 'Moving + Cleaning' :
-                                d.unifiedRequestType === 'moving' ? 'Moving' : 'Moving cleaning';
+                                d.unifiedRequestType === 'moving' ? 'Moving' : activeServiceMeta.label || 'Umzugsreinigung';
         }
 
         let rawBuildingType = d.sharedPropertyType || d.objectType || d.currentLiving || 'Other';
@@ -384,7 +384,7 @@ export default function ServiceFormWizard({ service, serviceName, locale, isAdmi
         <div>
           <h3 className="text-xl font-bold text-[#003366] mb-6">{tl("admin.finalizingProjectSetup")}</h3>
 
-          {service === 'household-helping' && (
+          {(service === 'household-helping' || (service === 'house-cleaning' && cleaningSubType === 'householdHelping')) && (
             <div className="mb-6 p-4 border-2 border-blue-200 bg-blue-50 rounded-lg">
               <h4 className="font-bold text-[#003366] mb-4 flex items-center gap-2">
                 <span className="text-lg">🧮</span> Household Price Calculator

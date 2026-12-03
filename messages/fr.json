@@ -4439,22 +4439,23 @@
       },
       "services": {
         "maintenanceCleaning": "Nettoyage d'entretien",
-        "houseCleaning": "Nettoyage de maison",
+        "houseCleaning": "Nettoyage",
         "apartmentCleaning": "Nettoyage d'appartement",
         "stairwellCleaning": "Nettoyage de cage d'escalier",
         "officeCleaning": "Nettoyage de bureau",
-        "finalCleaning": "Nettoyage de fin de bail",
+        "finalCleaning": "Nettoyage de déménagement",
         "windowCleaning": "Nettoyage de vitres",
-        "relocation": "Déménagement",
-        "disposal": "Évacuation",
+        "relocation": "Déménagement & Transport",
+        "disposal": "Débarras & Élimination",
         "gastronomyCleaning": "Nettoyage restauration",
-        "medicalCleaning": "Nettoyage médical",
+        "medicalCleaning": "Nettoyage de pharmacies & cabinets",
         "constructionCleaning": "Nettoyage de chantier",
         "propertyMaintenance": "Entretien de propriété",
+        "shopRetail": "Nettoyage de magasins & surfaces de vente",
         "specialCleaning": "Nettoyage spécial",
         "comboService": "Service combiné",
-        "householdHelping": "Aide ménagère",
-        "facilityServices": "Facility Services"
+        "householdHelping": "Aide ménagère & Femme de ménage",
+        "facilityServices": "Conciergerie & entretien"
       },
       "actions": {
         "addNewClient": "Ajouter un nouveau client",
@@ -4811,22 +4812,23 @@
       "selectService": "Sélectionnez un service",
       "changeService": "Changer de service",
       "services": {
-        "houseCleaning": "Nettoyage de déménagement & nettoyage de fin de bail avec garantie de remise",
+        "houseCleaning": "Nettoyage",
         "apartmentCleaning": "Nettoyage d'appartement",
         "stairwellCleaning": "Nettoyage de cage d'escalier",
         "officeCleaning": "Nettoyage de bureau",
-        "finalCleaning": "Nettoyage de fin de bail",
+        "finalCleaning": "Nettoyage de déménagement",
         "windowCleaning": "Nettoyage de vitres",
-        "relocation": "Transport",
-        "disposal": "Élimination",
+        "relocation": "Déménagement & Transport",
+        "disposal": "Débarras & Élimination",
         "gastronomyCleaning": "Nettoyage gastronomique",
-        "medicalCleaning": "Nettoyage médical",
+        "medicalCleaning": "Nettoyage de pharmacies & cabinets",
         "constructionCleaning": "Nettoyage de chantier",
         "propertyMaintenance": "Entretien de propriété",
+        "shopRetail": "Nettoyage de magasins & surfaces de vente",
         "specialCleaning": "Nettoyage spécial",
         "comboService": "Service combiné",
-        "householdHelping": "Aide ménagère",
-        "facilityServices": "Facility Services"
+        "householdHelping": "Aide ménagère & Femme de ménage",
+        "facilityServices": "Conciergerie & entretien"
       }
     },
     "sidebar": {
@@ -4839,7 +4841,7 @@
       "emailCommunication": "Communication e-mail",
       "gallery": "Galerie",
       "calendar": "Calendrier",
-      "householdHelping": "Aide ménagère"
+      "householdHelping": "Aide ménagère & Femme de ménage"
     },
     "topbar": {
       "searchPlaceholder": "Recherche rapide...",

@@ -69,23 +69,24 @@ export default function ClientModal({ isOpen, onClose, client, onSuccess }: Clie
     if (client) {
       // Complete mapping to catch German/French DB values and map back to English
       const serviceMap: Record<string, string[]> = {
-        'House Cleaning': ['house cleaning', 'hausreinigung', 'nettoyage de maison'],
+        'House Cleaning': ['house cleaning', 'hausreinigung', 'nettoyage de maison', 'reinigung', 'nettoyage', 'pulizia', 'cleaning'],
         'Apartment cleaning': ['apartment cleaning', 'wohnungsreinigung', "nettoyage d'appartement"],
         'Stairwell Cleaning': ['stairwell cleaning', 'treppenhausreinigung', "nettoyage de cage d'escalier"],
         'Office Cleaning': ['office cleaning', 'büroreinigung', 'nettoyage de bureau'],
-        'Final Cleaning': ['final cleaning', 'endreinigung / umzugsreinigung', 'nettoyage de fin de bail', 'endreinigung', 'umzugsreinigung'],
-        'Window Cleaning': ['window cleaning', 'fensterreinigung', 'nettoyage de vitres'],
-        'Relocation': ['relocation', 'umzug', 'déménagement'],
-        'Combo Service': ['combo service', 'kombi-angebot', 'offre combinée'],
-        'Disposal': ['disposal', 'räumung / entsorgung', 'débarras / élimination', 'räumung', 'entsorgung'],
-        'Gastronomy Cleaning': ['gastronomy cleaning', 'gastronomiereinigung', 'nettoyage gastronomique'],
-        'Medical Cleaning': ['medical cleaning', 'praxisreinigung', 'nettoyage de cabinet médical'],
-        'Construction Cleaning': ['construction cleaning', 'baureinigung', 'nettoyage de fin de chantier'],
-        'Property Maintenance': ['property maintenance', 'hauswartung', 'conciergerie / entretien', 'conciergerie', 'entretien'],
-        'Special Cleaning': ['special cleaning', 'spezialreinigung', 'nettoyage spécial'],
-        'Household Helping': ['household helping', 'haushaltshilfe', 'aide ménagère'],
-        'Maintenance Cleaning': ['maintenance cleaning', 'unterhaltsreinigung', "nettoyage d'entretien"],
-        'Facility Services': ['facility services', 'facility services', 'services généraux']
+        'Final Cleaning': ['final cleaning', 'umzugsreinigung', 'move-out cleaning', 'nettoyage de déménagement', 'pulizia di trasloco', 'endreinigung / umzugsreinigung', 'nettoyage de fin de bail', 'endreinigung'],
+        'Window Cleaning': ['window cleaning', 'fensterreinigung', 'nettoyage de vitres', 'pulizia delle finestre'],
+        'Relocation': ['relocation', 'umzug', 'umzug & transport', 'déménagement', 'déménagement & transport', 'trasloco & trasporto', 'moving & transport'],
+        'Combo Service': ['combo service', 'kombi-angebot', 'offre combinée', 'kombi (umzug & reinigung)'],
+        'Disposal': ['disposal', 'räumung / entsorgung', 'räumung & entsorgung', 'débarras / élimination', 'débarras & élimination', 'sgombero & smaltimento', 'clearance & disposal', 'räumung', 'entsorgung'],
+        'Gastronomy Cleaning': ['gastronomy cleaning', 'gastronomiereinigung', 'gastronomiereinigung (restaurant, küche)', 'nettoyage gastronomique'],
+        'Medical Cleaning': ['medical cleaning', 'praxisreinigung', 'apotheken- & praxisreinigung', 'apotheken- & praxisreinigung (hygienereinigung)', 'nettoyage médical', 'nettoyage de pharmacies & cabinets', 'pharmacy & medical practice cleaning'],
+        'Construction Cleaning': ['construction cleaning', 'baureinigung', 'nettoyage de fin de chantier', 'pulizia di fine cantiere'],
+        'Property Maintenance': ['property maintenance', 'hauswartung', 'conciergerie / entretien', 'conciergerie', 'portineria', 'entretien'],
+        'Shop & Retail Cleaning': ['shop & retail cleaning', 'shop & retail space cleaning', 'laden- / verkaufsflächenreinigung', 'nettoyage de magasins & surfaces de vente', 'pulizia di negozi & aree vendita'],
+        'Special Cleaning': ['special cleaning', 'spezialreinigung', 'nettoyage spécial', 'pulizie speciali'],
+        'Household Helping': ['household helping', 'haushaltshilfe', 'haushaltshilfe & putzfrau', 'aide ménagère', 'aide ménagère & femme de ménage', 'aiuto domestico & donna delle pulizie', 'household help & cleaner'],
+        'Maintenance Cleaning': ['maintenance cleaning', 'unterhaltsreinigung', 'unterhaltsreinigung (regelmäßig)', "nettoyage d'entretien", 'pulizia di manutenzione'],
+        'Facility Services': ['facility services', 'hauswartung & gebäudeunterhalt', 'services généraux', 'conciergerie & entretien']
       };
 
       const buildingMap: Record<string, string[]> = {
@@ -413,10 +414,27 @@ export default function ClientModal({ isOpen, onClose, client, onSuccess }: Clie
                         </label>
                         <input
                           type="text"
+                          list="adminServiceTypeOptions"
                           {...register('serviceType', { required: 'Service type is required' })}
                           className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                          placeholder="e.g. Move-out Cleaning, Window Cleaning"
+                          placeholder="e.g. Reinigung, Umzugsreinigung, Haushaltshilfe & Putzfrau"
                         />
+                        <datalist id="adminServiceTypeOptions">
+                          <option value="Reinigung" />
+                          <option value="Umzugsreinigung" />
+                          <option value="Unterhaltsreinigung (regelmäßig)" />
+                          <option value="Fensterreinigung" />
+                          <option value="Haushaltshilfe & Putzfrau" />
+                          <option value="Gastronomiereinigung (Restaurant, Küche)" />
+                          <option value="Apotheken- & Praxisreinigung (Hygienereinigung)" />
+                          <option value="Laden- / Verkaufsflächenreinigung" />
+                          <option value="Spezialreinigung" />
+                          <option value="Umzug & Transport" />
+                          <option value="Räumung & Entsorgung" />
+                          <option value="Hauswartung" />
+                          <option value="Hauswartung & Gebäudeunterhalt" />
+                          <option value="Baureinigung" />
+                        </datalist>
                         {errors.serviceType && (
                           <p className="mt-1 text-sm text-red-600">{errors.serviceType.message}</p>
                         )}

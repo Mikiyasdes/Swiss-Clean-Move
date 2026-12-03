@@ -4651,22 +4651,23 @@
       },
       "services": {
         "maintenanceCleaning": "Pulizia di manutenzione",
-        "houseCleaning": "Pulizia della casa",
+        "houseCleaning": "Pulizia",
         "apartmentCleaning": "Pulizia dell'appartamento",
         "stairwellCleaning": "Pulizia delle scale",
         "officeCleaning": "Pulizie d'ufficio",
-        "finalCleaning": "Pulizia finale",
+        "finalCleaning": "Pulizia di trasloco",
         "windowCleaning": "Pulizia delle finestre",
-        "relocation": "Trasferimento",
-        "disposal": "Smaltimento",
+        "relocation": "Trasloco & Trasporto",
+        "disposal": "Sgombero & Smaltimento",
         "gastronomyCleaning": "Pulizia della gastronomia",
-        "medicalCleaning": "Pulizia medica",
-        "constructionCleaning": "Pulizia della costruzione",
+        "medicalCleaning": "Pulizia di farmacie & studi medici",
+        "constructionCleaning": "Pulizia di fine cantiere",
         "propertyMaintenance": "Manutenzione della proprietà",
+        "shopRetail": "Pulizia di negozi & aree vendita",
         "specialCleaning": "Pulizie speciali",
         "comboService": "Servizio combinato",
-        "householdHelping": "Aiuto domestico",
-        "facilityServices": "Servizi della struttura"
+        "householdHelping": "Aiuto domestico & Donna delle pulizie",
+        "facilityServices": "Portineria & manutenzione"
       },
       "actions": {
         "addNewClient": "Aggiungi nuovo cliente",
@@ -5023,22 +5024,23 @@
       "selectService": "Seleziona un servizio",
       "changeService": "Cambia servizio",
       "services": {
-        "houseCleaning": "Pulizie di trasloco e di fine locazione con garanzia di consegna",
+        "houseCleaning": "Pulizia",
         "apartmentCleaning": "Pulizia dell'appartamento",
         "stairwellCleaning": "Pulizia delle scale",
         "officeCleaning": "Pulizie d'ufficio",
-        "finalCleaning": "Pulizia finale",
+        "finalCleaning": "Pulizia di trasloco",
         "windowCleaning": "Pulizia delle finestre",
-        "relocation": "Trasporti",
-        "disposal": "Smaltimento",
+        "relocation": "Trasloco & Trasporto",
+        "disposal": "Sgombero & Smaltimento",
         "gastronomyCleaning": "Pulizia della gastronomia",
-        "medicalCleaning": "Pulizia medica",
-        "constructionCleaning": "Pulizia della costruzione",
+        "medicalCleaning": "Pulizia di farmacie & studi medici",
+        "constructionCleaning": "Pulizia di fine cantiere",
         "propertyMaintenance": "Manutenzione della proprietà",
+        "shopRetail": "Pulizia di negozi & aree vendita",
         "specialCleaning": "Pulizie speciali",
         "comboService": "Servizio combinato",
-        "householdHelping": "Aiuto domestico",
-        "facilityServices": "Servizi della struttura"
+        "householdHelping": "Aiuto domestico & Donna delle pulizie",
+        "facilityServices": "Portineria & manutenzione"
       }
     },
     "sidebar": {
@@ -5051,7 +5053,7 @@
       "emailCommunication": "Comunicazione e-mail",
       "gallery": "Galleria",
       "calendar": "Calendario",
-      "householdHelping": "Aiuto domestico"
+      "householdHelping": "Aiuto domestico & Donna delle pulizie"
     },
     "topbar": {
       "searchPlaceholder": "Ricerca rapida...",

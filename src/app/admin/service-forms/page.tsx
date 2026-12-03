@@ -330,15 +330,17 @@ export default function ServiceFormsPage() {
   }
 
   const getServiceColor = (serviceName: string) => {
-    const colors: { [key: string]: string } = {
-      'House Cleaning': 'bg-blue-100 text-blue-800',
-      'Window Cleaning': 'bg-cyan-100 text-cyan-800',
-      'Relocation': 'bg-indigo-100 text-indigo-800',
-      'Disposal': 'bg-red-100 text-red-800',
-      'Household Helping': 'bg-emerald-100 text-emerald-800',
-      'Facility Services': 'bg-purple-100 text-purple-800',
-    }
-    return colors[serviceName] || 'bg-gray-100 text-gray-800'
+    const lower = (serviceName || '').toLowerCase()
+    if (lower.includes('window') || lower.includes('fenster') || lower.includes('vitres') || lower.includes('vetr')) return 'bg-cyan-100 text-cyan-800'
+    if (lower.includes('gastro') || lower.includes('restaurant')) return 'bg-amber-100 text-amber-800'
+    if (lower.includes('apothek') || lower.includes('praxis') || lower.includes('medical') || lower.includes('pharm') || lower.includes('hygien')) return 'bg-teal-100 text-teal-800'
+    if (lower.includes('laden') || lower.includes('verkauf') || lower.includes('shop') || lower.includes('retail') || lower.includes('magasin')) return 'bg-pink-100 text-pink-800'
+    if (lower.includes('household') || lower.includes('haushalt') || lower.includes('putzfrau') || lower.includes('ménag') || lower.includes('domest')) return 'bg-emerald-100 text-emerald-800'
+    if (lower.includes('facility') || lower.includes('hauswart') || lower.includes('concierg') || lower.includes('portiner') || lower.includes('property')) return 'bg-purple-100 text-purple-800'
+    if (lower.includes('relocation') || lower.includes('moving') || lower.includes('umzug') && !lower.includes('reinigung') || lower.includes('trasloc') && !lower.includes('puliz')) return 'bg-indigo-100 text-indigo-800'
+    if (lower.includes('disposal') || lower.includes('entsorg') || lower.includes('räumung') || lower.includes('débarras') || lower.includes('sgomb')) return 'bg-red-100 text-red-800'
+    if (lower.includes('clean') || lower.includes('reinig') || lower.includes('nettoy') || lower.includes('puliz')) return 'bg-blue-100 text-blue-800'
+    return 'bg-gray-100 text-gray-800'
   }
 
   // --- Quote Editing Helpers ---

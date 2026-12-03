@@ -8,11 +8,10 @@ import { useState, useEffect } from 'react'
 
 const SERVICES: { slug: ServiceSlug; tKey: string }[] = [
   { slug: 'house-cleaning', tKey: 'houseCleaning' },
-  { slug: 'window-cleaning', tKey: 'windowCleaning' },
   { slug: 'relocation', tKey: 'relocation' },
   { slug: 'disposal', tKey: 'disposal' },
-  { slug: 'household-helping', tKey: 'householdHelping' },
   { slug: 'facility-services', tKey: 'facilityServices' },
+  { slug: 'household-helping', tKey: 'householdHelping' },
 ]
 
 export default function NewProjectPage() {

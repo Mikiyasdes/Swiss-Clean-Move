@@ -553,11 +553,28 @@ export default function CalendarPage() {
                       <div>
                         <label className="block text-sm font-medium text-gray-700 mb-1">{t("serviceType")}</label>
                         <input
+                          list="calendarServiceTypeOptions"
                           value={newAppointment.serviceType}
                           onChange={(e) => setNewAppointment(prev => ({ ...prev, serviceType: e.target.value }))}
                           className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                          placeholder="e.g. Apartment cleaning"
+                          placeholder="e.g. Reinigung, Umzugsreinigung, Haushaltshilfe & Putzfrau"
                         />
+                        <datalist id="calendarServiceTypeOptions">
+                          <option value="Reinigung" />
+                          <option value="Umzugsreinigung" />
+                          <option value="Unterhaltsreinigung (regelmäßig)" />
+                          <option value="Fensterreinigung" />
+                          <option value="Haushaltshilfe & Putzfrau" />
+                          <option value="Gastronomiereinigung (Restaurant, Küche)" />
+                          <option value="Apotheken- & Praxisreinigung (Hygienereinigung)" />
+                          <option value="Laden- / Verkaufsflächenreinigung" />
+                          <option value="Spezialreinigung" />
+                          <option value="Umzug & Transport" />
+                          <option value="Räumung & Entsorgung" />
+                          <option value="Hauswartung" />
+                          <option value="Hauswartung & Gebäudeunterhalt" />
+                          <option value="Baureinigung" />
+                        </datalist>
                       </div>
                     </div>
 

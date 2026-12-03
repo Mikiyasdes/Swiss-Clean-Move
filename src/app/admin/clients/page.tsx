@@ -290,6 +290,7 @@ export default function ClientsPage() {
     { value: 'Medical Cleaning', label: t('services.medicalCleaning') },
     { value: 'Construction Cleaning', label: t('services.constructionCleaning') },
     { value: 'Property Maintenance', label: t('services.propertyMaintenance') },
+    { value: 'Shop & Retail Cleaning', label: t('services.shopRetail') },
     { value: 'Special Cleaning', label: t('services.specialCleaning') },
     { value: 'Combo Service', label: t('services.comboService') },
     { value: 'Maintenance Cleaning', label: t('services.maintenanceCleaning') },
